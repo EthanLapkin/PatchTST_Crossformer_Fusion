@@ -269,7 +269,6 @@ class TwoStageAttentionLayer(nn.Module):
         #Cross Time Stage: Directly apply MSA to each dimension
         scores = prev
         batch = x.shape[0]
-        print("TSAL input shape", x.shape)
         time_in = rearrange(x, 'b ts_d seg_num d_model -> (b ts_d) seg_num d_model')
         if self.res_attention:
             time_enc, attn, scores = self.time_attention(time_in, time_in, time_in, prev=scores, key_padding_mask=key_padding_mask, attn_mask=attn_mask)
@@ -286,7 +285,6 @@ class TwoStageAttentionLayer(nn.Module):
             dim_send = rearrange(dim_in, '(b ts_d) seg_num d_model -> (b seg_num) ts_d d_model', b = batch)
             batch_router = repeat(self.router, 'seg_num factor d_model -> (repeat seg_num) factor d_model', repeat = batch)
             scores_rearranged = rearrange(scores, '(b ts_d) n_heads seg_num d_model -> (b seg_num) n_heads ts_d d_model', b = batch)
-            print("dim send shape", dim_send.shape, "scores shape", scores.shape, "scores reaaranged shape", scores_rearranged.shape)
             dim_buffer, attn2, scores = self.dim_sender(batch_router, dim_send, dim_send, prev=None, key_padding_mask=key_padding_mask, attn_mask=attn_mask)#had to remove residual here due to shape change
             dim_receive, attn3, scores = self.dim_receiver(dim_send, dim_buffer, dim_buffer, prev=scores_rearranged, key_padding_mask=key_padding_mask, attn_mask=attn_mask)
             dim_enc = dim_send + self.dropout(dim_receive)
@@ -478,7 +476,6 @@ class _ScaledDotProductAttention(nn.Module):
 
         # Add pre-softmax attention scores from the previous layer (optional)
         if prev is not None: 
-            #print("attention scores", attn_scores.shape, "prev", prev.shape)
             if(attn_scores.shape == prev.shape):
                 attn_scores = attn_scores + prev
 
