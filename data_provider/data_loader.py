@@ -402,15 +402,19 @@ class Dataset_Pred(Dataset):
 #NEW CODE
 
 #this is a new data reader function since my dataset has context data that needs to be handled
-#and also the date goes down to seconds so that needed to be changed too
+#Works very similarly to the others, but with added functionality to deal with context
+#inputs: 
+# data file and path
+# flag for (training, testing, prediction)
+# target for use only in single variate prediction
+# features: S = univariate all the way, MS means multi to single, M means multivariate all the way
+# timeenc is for whether the date is in a format that pd.to_datetime can read
+# scale and freq 
 
-#NOTE to self, need to actually fix this to translate context into vectors using vocab I think
-#also need to go through all the number nonsense and make sure I know what this actually does
-#because SOMEONE doesn't comment their code!!!!!!!!!!!!!!
 class Dataset_Crossformer_Fusion(Dataset):
     def __init__(self, root_path, flag='train', size=None,
                  features='S', data_path='nlr_data_cleaned.csv',
-                 target='gpu0_mW', scale=True, timeenc=0, freq='h'):
+                 target='gpu0_mW', scale=True, timeenc=0, freq='s'):
         # size [seq_len, label_len, pred_len]
         # info
         if size == None:

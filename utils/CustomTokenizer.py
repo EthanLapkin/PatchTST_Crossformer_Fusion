@@ -31,7 +31,7 @@ class CustomTokenizer:
             #filters: list = ['!', "'", '"', '#', '$', '%', '&', '(', ')', '*', '+', ',', '-', '.', '/', ':', ';', '<', '=', '>', '?', '@', '[', '\\', ']', '^', '_', '`', '{', '|', '}', '~', '\t', '\n'],
             filters: list = [],#had to replace this due to it trying to tokenize stable_diffusion as multiple tokens
             filter_nums: bool = True,
-            start: int=0,#changed to 0 to try and fix the letters being cut off the front of tokens, it doesn't work and I am not sure what is causing the issue
+            start: int=0,#changed to 0 to try and fix the letters being cut off the front of tokens
         ) -> None:
         self.split = split
         self.char_level = char_level
@@ -176,7 +176,7 @@ class CustomTokenizer:
             if include_start_end:
                 sequence = [self.word_index[self.start_token]] + sequence + [self.word_index[self.end_token]]
             else:
-                sequence = sequence[0]#hacky solution to it giving me lists I came up with
+                sequence = sequence[0]#hacky solution to it giving me lists instead of numbers
 
             sequences.append(sequence)
 
