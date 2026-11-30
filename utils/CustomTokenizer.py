@@ -109,7 +109,6 @@ class CustomTokenizer:
 
             for token in line_tokens:
                 if token not in self.word_index:
-                    print(token)
                     self.word_index[token] = len(self.word_index)
 
         self.sort()
@@ -127,7 +126,6 @@ class CustomTokenizer:
             self.max_length = max(self.max_length, len(line_tokens) +2) # +2 for start and end tokens
             for token in line_tokens:
                 if token not in self.word_index:
-                    print(token)
                     self.word_index[token] = len(self.word_index)
                     new_tokens += 1
 
