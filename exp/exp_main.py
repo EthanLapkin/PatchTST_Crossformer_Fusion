@@ -1,4 +1,5 @@
 #THIS FILE WAS ALTERED
+#just changed outdated functions and such
 from data_provider.data_factory import data_provider
 from exp.exp_basic import Exp_Basic
 from models import Informer, Autoformer, Transformer, DLinear, Linear, NLinear, PatchTST

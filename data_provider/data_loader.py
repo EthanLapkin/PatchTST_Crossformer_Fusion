@@ -1,4 +1,5 @@
 #THIS FILE HAS BEEN ALTERED
+#whole new loader function
 import os
 import numpy as np
 import pandas as pd
@@ -409,7 +410,10 @@ class Dataset_Pred(Dataset):
 # target for use only in single variate prediction
 # features: S = univariate all the way, MS means multi to single, M means multivariate all the way
 # timeenc is for whether the date is in a format that pd.to_datetime can read
-# scale and freq 
+# freq determines frequency of time features, only goes down to seconds
+# scale is for whether or not features will be scaled, probably don't want that off ever
+#outputs:
+# the three sets in a 70 20 10 split, scaled, context translated into ints
 
 class Dataset_Crossformer_Fusion(Dataset):
     def __init__(self, root_path, flag='train', size=None,

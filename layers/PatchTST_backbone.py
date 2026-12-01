@@ -1,4 +1,5 @@
 #THIS FILE WAS ALTERED
+#serious changes to encoder setup and shape changing, TSAL replaces 
 __all__ = ['PatchTST_backbone']
 
 # Cell
@@ -164,15 +165,13 @@ class TSTiEncoder(nn.Module):  #i means channel-independent
         x = x.permute(0,1,3,2)                                                   # x: [bs x nvars x patch_num x patch_len]
         x = self.W_P(x)                                                          # x: [bs x nvars x patch_num x d_model]
 
-        #this is where the channels become independant
-        #combines batch size and number of variables
-        #I also got rid of the reshape
+        #ALTERED CODE
+        #this is where the channels used to become independant, but I removed the reshape
         #seg_num/patch num, bs, and d_model seem to be the same between models
-        #u = torch.reshape(x, (x.shape[0]*x.shape[1],x.shape[2],x.shape[3]))      # u: [bs * nvars x patch_num x d_model]
-        x = self.dropout(x + self.W_pos)                                         # u: [bs * nvars x patch_num x d_model]
+        #u = torch.reshape(x, (x.shape[0]*x.shape[1],x.shape[2],x.shape[3]))      # u: [bs * nvars x patch_num x d_model] (it doesnt take this shape)
+        x = self.dropout(x + self.W_pos)                                         # u: [bs x nvars x patch_num x d_model]
 
         # Encoder
-        #ALTERED CODE
         #I got rid of the reshape altogether
         #z = torch.reshape(u, (-1,n_vars,u.shape[-2],u.shape[-1]))                # z: [bs x nvars x patch_num x d_model]
         x = self.encoder(x)                                                      # z: [bs x nvars x patch_num x d_model]
@@ -195,7 +194,9 @@ class TSTEncoder(nn.Module):
         #                                               pre_norm=pre_norm, store_attn=store_attn) for i in range(n_layers)])
         #NEW CODE
         #q len is patch num, and I believe patch num is the same as seg num
-        #factor is hard coded to 10 in crossformer but to work with the patchTST variable size I made it the patch_num, may cause performance to be a bit worse
+        #pre_norm variable discarded as this function norms multiple times, no real translation
+        #norm variable also discarded, has to use layer norm for dimension wise attention
+        #factor is hard coded to 10 in crossformer but to work with the patchTST variable size I made it the patch_num
         self.layers = nn.ModuleList([TwoStageAttentionLayer(seg_num=q_len, d_model=d_model, factor=q_len, n_heads=n_heads, d_k=d_k, d_v=d_v, d_ff=d_ff, 
                                                             attn_dropout=attn_dropout, dropout=dropout, res_attention=res_attention,
                                                             store_attn=store_attn) for i in range(n_layers)])
@@ -216,19 +217,23 @@ class TSTEncoder(nn.Module):
 #NEW CODE
 
 #this is from crossformer, it is the method by which the other model achieves relationships between channels, which is what we want
-#I have also altered it to fit into PatchTST by adding several variables to fit with PatchTST
-#d_k, d_v, attn_dropout, res_attention, store_attn
-#this does triple the amount of computation per layer due to the additional connection, hopefully this is not too expensive
-
-#NOTE to self, need to make serious alterations, this is different from what I thought
-#only this file and PatchTST need to be altered (I think)
+#I have also altered it to fit into PatchTST by adding several variables to fit with PatchTST and making it use the MHA function
+#new variables: d_k, d_v, attn_dropout, res_attention, store_attn
+#also now passes masks in forward
+#this seems like it does triple the amount of computation per layer due to the additional connection, hopefully this is not too expensive
+#inputs:
+# data, 4 dimensions as shown below
+# several flags and optional variables like res_attention and d_k that are just passed on to the actual attention mechanism
+# key_padding_mask and attn_mask are also optional variables that are passed on, but these are matrices
+# seg_num, factor, d_model, n_heads are the dimensions of the data being passed so that it can be reshaped
+#outputs:
+# final_out: the output from the layer
+# scores: the attention values
 class TwoStageAttentionLayer(nn.Module):
     '''
     The Two Stage Attention (TSA) Layer
     input/output shape: [batch_size, Data_dim(D), Seg_num(L), d_model]
     '''
-    #pre_norm variable discarded as this function norms multiple times, no real translation
-    #norm variable also discarded, has to use layer norm for dimension wise attention
     def __init__(self, seg_num, factor, d_model, n_heads, d_k = None, d_v = None, d_ff = None, dropout=0.1, attn_dropout=0.0, res_attention=False, store_attn=False):
         super(TwoStageAttentionLayer, self).__init__()
         d_ff = d_ff or 4*d_model
@@ -263,7 +268,6 @@ class TwoStageAttentionLayer(nn.Module):
         self.store_attn = store_attn
         self.res_attention = res_attention
 
-    #need this to somehow deal with the prev and attn mask and such, maybe just pass them along?
     #prev is the previous scores, need to distribute prev to each attention stage
     def forward(self, x:Tensor, prev:Optional[Tensor]=None, key_padding_mask:Optional[Tensor]=None, attn_mask:Optional[Tensor]=None) -> Tensor:
         #Cross Time Stage: Directly apply MSA to each dimension

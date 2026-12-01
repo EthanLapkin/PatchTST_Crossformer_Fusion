@@ -20,7 +20,7 @@ model_id_name=NLR
 data_name=NLR
 
 random_seed=2021
-for pred_len in 192 336 720
+for pred_len in 48 72 96
 do
     python -u run_longExp.py \
       --random_seed $random_seed \
