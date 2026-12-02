@@ -1,0 +1,3597 @@
+Args in experiment:
+Namespace(random_seed=2021, is_training=1, model_id='336_48', model='PatchTST', data='NLR', root_path='/content/', data_path='nlr_data_cleaned.csv', features='M', target='cpu1_core_W', freq='s', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=48, fc_dropout=0.3, head_dropout=0.0, patch_len=16, stride=8, padding_patch='end', revin=1, affine=0, subtract_last=0, decomposition=0, kernel_size=25, individual=0, embed_type=0, enc_in=7, dec_in=7, c_out=7, d_model=16, n_heads=2, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.3, embed='timeF', activation='gelu', output_attention=False, do_predict=False, num_workers=10, itr=1, train_epochs=5, batch_size=128, patience=100, learning_rate=0.0001, des='Exp', loss='mse', lradj='type3', pct_start=0.3, use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', test_flop=False)
+Use GPU: cuda:0
+>>>>>>>start training : 336_48_PatchTST_NLR_ftM_sl336_ll48_pl48_dm16_nh2_el2_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+Added 3 new tokens
+Added 63 new tokens
+train 4557714
+Added 3 new tokens
+Added 63 new tokens
+val 651111
+Added 3 new tokens
+Added 63 new tokens
+test 1302266
+	iters: 100, epoch: 1 | loss: 0.7474635
+	speed: 0.1608s/iter; left time: 28614.5658s
+	iters: 200, epoch: 1 | loss: 0.6107226
+	speed: 0.0850s/iter; left time: 15111.9833s
+	iters: 300, epoch: 1 | loss: 0.4351903
+	speed: 0.0853s/iter; left time: 15155.5876s
+	iters: 400, epoch: 1 | loss: 0.3407445
+	speed: 0.0855s/iter; left time: 15187.9825s
+	iters: 500, epoch: 1 | loss: 0.3591554
+	speed: 0.0858s/iter; left time: 15239.2604s
+	iters: 600, epoch: 1 | loss: 0.2793489
+	speed: 0.0859s/iter; left time: 15244.3417s
+	iters: 700, epoch: 1 | loss: 0.3371691
+	speed: 0.0860s/iter; left time: 15254.0127s
+	iters: 800, epoch: 1 | loss: 0.2853227
+	speed: 0.0861s/iter; left time: 15262.5738s
+	iters: 900, epoch: 1 | loss: 0.2980441
+	speed: 0.0862s/iter; left time: 15274.0106s
+	iters: 1000, epoch: 1 | loss: 0.4771118
+	speed: 0.0862s/iter; left time: 15254.3785s
+	iters: 1100, epoch: 1 | loss: 0.3621554
+	speed: 0.0863s/iter; left time: 15274.8299s
+	iters: 1200, epoch: 1 | loss: 0.2944878
+	speed: 0.0864s/iter; left time: 15283.7898s
+	iters: 1300, epoch: 1 | loss: 0.2972187
+	speed: 0.0866s/iter; left time: 15310.8038s
+	iters: 1400, epoch: 1 | loss: 0.3329552
+	speed: 0.0867s/iter; left time: 15307.2124s
+	iters: 1500, epoch: 1 | loss: 0.3485698
+	speed: 0.0866s/iter; left time: 15294.4255s
+	iters: 1600, epoch: 1 | loss: 0.3159633
+	speed: 0.0866s/iter; left time: 15286.1736s
+	iters: 1700, epoch: 1 | loss: 0.2890311
+	speed: 0.0867s/iter; left time: 15283.7841s
+	iters: 1800, epoch: 1 | loss: 0.3072594
+	speed: 0.0868s/iter; left time: 15293.5210s
+	iters: 1900, epoch: 1 | loss: 0.2924928
+	speed: 0.0868s/iter; left time: 15284.7129s
+	iters: 2000, epoch: 1 | loss: 0.2570779
+	speed: 0.0867s/iter; left time: 15267.8547s
+	iters: 2100, epoch: 1 | loss: 0.3841162
+	speed: 0.0870s/iter; left time: 15298.8457s
+	iters: 2200, epoch: 1 | loss: 0.3083893
+	speed: 0.0873s/iter; left time: 15351.0308s
+	iters: 2300, epoch: 1 | loss: 0.2265270
+	speed: 0.0874s/iter; left time: 15356.9487s
+	iters: 2400, epoch: 1 | loss: 0.2119998
+	speed: 0.0872s/iter; left time: 15313.4513s
+	iters: 2500, epoch: 1 | loss: 0.2835737
+	speed: 0.0872s/iter; left time: 15301.8983s
+	iters: 2600, epoch: 1 | loss: 0.2794506
+	speed: 0.0871s/iter; left time: 15275.0181s
+	iters: 2700, epoch: 1 | loss: 0.2574168
+	speed: 0.0871s/iter; left time: 15271.3414s
+	iters: 2800, epoch: 1 | loss: 0.5456589
+	speed: 0.0870s/iter; left time: 15250.9580s
+	iters: 2900, epoch: 1 | loss: 0.3901454
+	speed: 0.0870s/iter; left time: 15238.8744s
+	iters: 3000, epoch: 1 | loss: 0.3051893
+	speed: 0.0871s/iter; left time: 15246.5141s
+	iters: 3100, epoch: 1 | loss: 0.2627399
+	speed: 0.0871s/iter; left time: 15236.6329s
+	iters: 3200, epoch: 1 | loss: 0.2561045
+	speed: 0.0873s/iter; left time: 15258.1078s
+	iters: 3300, epoch: 1 | loss: 0.2584561
+	speed: 0.0873s/iter; left time: 15261.6963s
+	iters: 3400, epoch: 1 | loss: 0.1941481
+	speed: 0.0873s/iter; left time: 15244.6632s
+	iters: 3500, epoch: 1 | loss: 0.2239273
+	speed: 0.0873s/iter; left time: 15234.0941s
+	iters: 3600, epoch: 1 | loss: 0.2254456
+	speed: 0.0873s/iter; left time: 15236.9158s
+	iters: 3700, epoch: 1 | loss: 0.2364462
+	speed: 0.0874s/iter; left time: 15231.8140s
+	iters: 3800, epoch: 1 | loss: 0.2778303
+	speed: 0.0874s/iter; left time: 15235.3100s
+	iters: 3900, epoch: 1 | loss: 0.2113929
+	speed: 0.0874s/iter; left time: 15217.2437s
+	iters: 4000, epoch: 1 | loss: 0.3401834
+	speed: 0.0875s/iter; left time: 15234.8885s
+	iters: 4100, epoch: 1 | loss: 0.2342400
+	speed: 0.0877s/iter; left time: 15255.6709s
+	iters: 4200, epoch: 1 | loss: 0.1860939
+	speed: 0.0876s/iter; left time: 15226.7231s
+	iters: 4300, epoch: 1 | loss: 0.2786513
+	speed: 0.0877s/iter; left time: 15237.1194s
+	iters: 4400, epoch: 1 | loss: 0.2181821
+	speed: 0.0877s/iter; left time: 15230.9961s
+	iters: 4500, epoch: 1 | loss: 0.1711825
+	speed: 0.0875s/iter; left time: 15184.8357s
+	iters: 4600, epoch: 1 | loss: 0.2620962
+	speed: 0.0876s/iter; left time: 15193.8160s
+	iters: 4700, epoch: 1 | loss: 0.1854826
+	speed: 0.0874s/iter; left time: 15149.0684s
+	iters: 4800, epoch: 1 | loss: 0.1593650
+	speed: 0.0874s/iter; left time: 15148.6801s
+	iters: 4900, epoch: 1 | loss: 0.2403080
+	speed: 0.0874s/iter; left time: 15136.4983s
+	iters: 5000, epoch: 1 | loss: 0.1747262
+	speed: 0.0872s/iter; left time: 15087.6204s
+	iters: 5100, epoch: 1 | loss: 0.2307768
+	speed: 0.0874s/iter; left time: 15112.7234s
+	iters: 5200, epoch: 1 | loss: 0.2202249
+	speed: 0.0874s/iter; left time: 15114.1211s
+	iters: 5300, epoch: 1 | loss: 0.2395298
+	speed: 0.0873s/iter; left time: 15087.1806s
+	iters: 5400, epoch: 1 | loss: 0.7889054
+	speed: 0.0876s/iter; left time: 15123.7895s
+	iters: 5500, epoch: 1 | loss: 0.1975780
+	speed: 0.0875s/iter; left time: 15100.8630s
+	iters: 5600, epoch: 1 | loss: 0.4654369
+	speed: 0.0874s/iter; left time: 15078.9380s
+	iters: 5700, epoch: 1 | loss: 0.2600028
+	speed: 0.0874s/iter; left time: 15061.7761s
+	iters: 5800, epoch: 1 | loss: 0.5194654
+	speed: 0.0874s/iter; left time: 15060.0809s
+	iters: 5900, epoch: 1 | loss: 0.2004699
+	speed: 0.0874s/iter; left time: 15050.9180s
+	iters: 6000, epoch: 1 | loss: 0.2917864
+	speed: 0.0874s/iter; left time: 15034.4222s
+	iters: 6100, epoch: 1 | loss: 0.2143740
+	speed: 0.0875s/iter; left time: 15037.8276s
+	iters: 6200, epoch: 1 | loss: 0.2203695
+	speed: 0.0875s/iter; left time: 15042.0608s
+	iters: 6300, epoch: 1 | loss: 0.1830857
+	speed: 0.0875s/iter; left time: 15025.2741s
+	iters: 6400, epoch: 1 | loss: 0.2405299
+	speed: 0.0873s/iter; left time: 14988.8598s
+	iters: 6500, epoch: 1 | loss: 0.2269717
+	speed: 0.0874s/iter; left time: 14993.7302s
+	iters: 6600, epoch: 1 | loss: 0.1915919
+	speed: 0.0873s/iter; left time: 14971.3608s
+	iters: 6700, epoch: 1 | loss: 0.2266254
+	speed: 0.0874s/iter; left time: 14968.2893s
+	iters: 6800, epoch: 1 | loss: 0.2012384
+	speed: 0.0875s/iter; left time: 14976.4586s
+	iters: 6900, epoch: 1 | loss: 0.1547134
+	speed: 0.0873s/iter; left time: 14946.9031s
+	iters: 7000, epoch: 1 | loss: 0.3402186
+	speed: 0.0874s/iter; left time: 14946.6829s
+	iters: 7100, epoch: 1 | loss: 0.2420051
+	speed: 0.0874s/iter; left time: 14933.2474s
+	iters: 7200, epoch: 1 | loss: 0.2014279
+	speed: 0.0874s/iter; left time: 14934.6185s
+	iters: 7300, epoch: 1 | loss: 0.1710614
+	speed: 0.0875s/iter; left time: 14947.5027s
+	iters: 7400, epoch: 1 | loss: 0.2888076
+	speed: 0.0875s/iter; left time: 14935.1292s
+	iters: 7500, epoch: 1 | loss: 0.2002471
+	speed: 0.0875s/iter; left time: 14914.4269s
+	iters: 7600, epoch: 1 | loss: 0.2236703
+	speed: 0.0875s/iter; left time: 14921.1051s
+	iters: 7700, epoch: 1 | loss: 0.2116715
+	speed: 0.0876s/iter; left time: 14916.0388s
+	iters: 7800, epoch: 1 | loss: 0.1825447
+	speed: 0.0876s/iter; left time: 14905.0062s
+	iters: 7900, epoch: 1 | loss: 0.2118721
+	speed: 0.0874s/iter; left time: 14876.6463s
+	iters: 8000, epoch: 1 | loss: 0.1757717
+	speed: 0.0873s/iter; left time: 14841.6744s
+	iters: 8100, epoch: 1 | loss: 0.1415693
+	speed: 0.0874s/iter; left time: 14856.3498s
+	iters: 8200, epoch: 1 | loss: 0.1853670
+	speed: 0.0874s/iter; left time: 14845.6829s
+	iters: 8300, epoch: 1 | loss: 0.3737724
+	speed: 0.0873s/iter; left time: 14821.2991s
+	iters: 8400, epoch: 1 | loss: 0.1747607
+	speed: 0.0874s/iter; left time: 14818.1161s
+	iters: 8500, epoch: 1 | loss: 0.1875775
+	speed: 0.0874s/iter; left time: 14818.1978s
+	iters: 8600, epoch: 1 | loss: 0.2339069
+	speed: 0.0874s/iter; left time: 14812.9505s
+	iters: 8700, epoch: 1 | loss: 0.2178536
+	speed: 0.0873s/iter; left time: 14784.1564s
+	iters: 8800, epoch: 1 | loss: 0.2062085
+	speed: 0.0873s/iter; left time: 14767.7800s
+	iters: 8900, epoch: 1 | loss: 0.1968946
+	speed: 0.0874s/iter; left time: 14775.3287s
+	iters: 9000, epoch: 1 | loss: 0.2703188
+	speed: 0.0874s/iter; left time: 14781.9643s
+	iters: 9100, epoch: 1 | loss: 0.1839467
+	speed: 0.0874s/iter; left time: 14767.6365s
+	iters: 9200, epoch: 1 | loss: 0.1625063
+	speed: 0.0874s/iter; left time: 14761.7313s
+	iters: 9300, epoch: 1 | loss: 0.1920311
+	speed: 0.0874s/iter; left time: 14742.6711s
+	iters: 9400, epoch: 1 | loss: 0.2257120
+	speed: 0.0874s/iter; left time: 14746.3777s
+	iters: 9500, epoch: 1 | loss: 0.2697966
+	speed: 0.0874s/iter; left time: 14738.1644s
+	iters: 9600, epoch: 1 | loss: 0.2282703
+	speed: 0.0875s/iter; left time: 14740.0109s
+	iters: 9700, epoch: 1 | loss: 0.1806093
+	speed: 0.0875s/iter; left time: 14725.4757s
+	iters: 9800, epoch: 1 | loss: 0.2083236
+	speed: 0.0875s/iter; left time: 14721.9528s
+	iters: 9900, epoch: 1 | loss: 1.5750259
+	speed: 0.0874s/iter; left time: 14692.2242s
+	iters: 10000, epoch: 1 | loss: 0.1278346
+	speed: 0.0873s/iter; left time: 14676.8323s
+	iters: 10100, epoch: 1 | loss: 0.1837827
+	speed: 0.0875s/iter; left time: 14692.6058s
+	iters: 10200, epoch: 1 | loss: 0.2031963
+	speed: 0.0875s/iter; left time: 14688.8760s
+	iters: 10300, epoch: 1 | loss: 0.1506426
+	speed: 0.0875s/iter; left time: 14679.0283s
+	iters: 10400, epoch: 1 | loss: 0.3069866
+	speed: 0.0874s/iter; left time: 14654.9271s
+	iters: 10500, epoch: 1 | loss: 0.1776233
+	speed: 0.0874s/iter; left time: 14647.3342s
+	iters: 10600, epoch: 1 | loss: 0.1165054
+	speed: 0.0874s/iter; left time: 14636.7439s
+	iters: 10700, epoch: 1 | loss: 0.2517016
+	speed: 0.0875s/iter; left time: 14636.1350s
+	iters: 10800, epoch: 1 | loss: 0.3944042
+	speed: 0.0875s/iter; left time: 14631.3721s
+	iters: 10900, epoch: 1 | loss: 0.2183325
+	speed: 0.0875s/iter; left time: 14617.7832s
+	iters: 11000, epoch: 1 | loss: 0.4072772
+	speed: 0.0876s/iter; left time: 14624.0406s
+	iters: 11100, epoch: 1 | loss: 4.5295959
+	speed: 0.0875s/iter; left time: 14604.2501s
+	iters: 11200, epoch: 1 | loss: 0.1644998
+	speed: 0.0874s/iter; left time: 14586.2496s
+	iters: 11300, epoch: 1 | loss: 0.2107769
+	speed: 0.0874s/iter; left time: 14565.2393s
+	iters: 11400, epoch: 1 | loss: 0.1755644
+	speed: 0.0874s/iter; left time: 14558.8498s
+	iters: 11500, epoch: 1 | loss: 4.8509636
+	speed: 0.0874s/iter; left time: 14550.4429s
+	iters: 11600, epoch: 1 | loss: 0.2309413
+	speed: 0.0875s/iter; left time: 14555.8962s
+	iters: 11700, epoch: 1 | loss: 0.2123973
+	speed: 0.0874s/iter; left time: 14545.9478s
+	iters: 11800, epoch: 1 | loss: 0.1997820
+	speed: 0.0874s/iter; left time: 14534.6548s
+	iters: 11900, epoch: 1 | loss: 0.1345406
+	speed: 0.0876s/iter; left time: 14546.2955s
+	iters: 12000, epoch: 1 | loss: 0.2043625
+	speed: 0.0876s/iter; left time: 14550.4718s
+	iters: 12100, epoch: 1 | loss: 0.1573250
+	speed: 0.0875s/iter; left time: 14511.1240s
+	iters: 12200, epoch: 1 | loss: 0.1937528
+	speed: 0.0874s/iter; left time: 14496.5206s
+	iters: 12300, epoch: 1 | loss: 1.3303941
+	speed: 0.0875s/iter; left time: 14494.4748s
+	iters: 12400, epoch: 1 | loss: 0.1412275
+	speed: 0.0875s/iter; left time: 14497.0931s
+	iters: 12500, epoch: 1 | loss: 0.2091653
+	speed: 0.0874s/iter; left time: 14474.7989s
+	iters: 12600, epoch: 1 | loss: 0.1572867
+	speed: 0.0873s/iter; left time: 14450.0164s
+	iters: 12700, epoch: 1 | loss: 0.1582843
+	speed: 0.0874s/iter; left time: 14448.7467s
+	iters: 12800, epoch: 1 | loss: 0.1350898
+	speed: 0.0874s/iter; left time: 14443.4252s
+	iters: 12900, epoch: 1 | loss: 0.2067675
+	speed: 0.0873s/iter; left time: 14419.8812s
+	iters: 13000, epoch: 1 | loss: 0.3647650
+	speed: 0.0873s/iter; left time: 14414.9930s
+	iters: 13100, epoch: 1 | loss: 0.9830926
+	speed: 0.0874s/iter; left time: 14418.5390s
+	iters: 13200, epoch: 1 | loss: 0.2529032
+	speed: 0.0874s/iter; left time: 14409.3117s
+	iters: 13300, epoch: 1 | loss: 0.1943047
+	speed: 0.0874s/iter; left time: 14391.8995s
+	iters: 13400, epoch: 1 | loss: 0.2622112
+	speed: 0.0873s/iter; left time: 14367.7884s
+	iters: 13500, epoch: 1 | loss: 0.1949318
+	speed: 0.0875s/iter; left time: 14402.1923s
+	iters: 13600, epoch: 1 | loss: 0.1611436
+	speed: 0.0874s/iter; left time: 14376.7948s
+	iters: 13700, epoch: 1 | loss: 0.2299347
+	speed: 0.0873s/iter; left time: 14354.3443s
+	iters: 13800, epoch: 1 | loss: 0.1948050
+	speed: 0.0875s/iter; left time: 14366.3929s
+	iters: 13900, epoch: 1 | loss: 0.1542870
+	speed: 0.0875s/iter; left time: 14362.0338s
+	iters: 14000, epoch: 1 | loss: 0.2198732
+	speed: 0.0875s/iter; left time: 14353.8856s
+	iters: 14100, epoch: 1 | loss: 0.2402136
+	speed: 0.0875s/iter; left time: 14346.5970s
+	iters: 14200, epoch: 1 | loss: 0.7137520
+	speed: 0.0876s/iter; left time: 14344.3279s
+	iters: 14300, epoch: 1 | loss: 0.1711123
+	speed: 0.0876s/iter; left time: 14351.3852s
+	iters: 14400, epoch: 1 | loss: 0.2565081
+	speed: 0.0876s/iter; left time: 14332.1532s
+	iters: 14500, epoch: 1 | loss: 0.1938227
+	speed: 0.0874s/iter; left time: 14297.2488s
+	iters: 14600, epoch: 1 | loss: 0.2530647
+	speed: 0.0874s/iter; left time: 14291.6964s
+	iters: 14700, epoch: 1 | loss: 0.6625032
+	speed: 0.0874s/iter; left time: 14274.5714s
+	iters: 14800, epoch: 1 | loss: 0.1773811
+	speed: 0.0873s/iter; left time: 14254.8278s
+	iters: 14900, epoch: 1 | loss: 0.2010218
+	speed: 0.0874s/iter; left time: 14257.0238s
+	iters: 15000, epoch: 1 | loss: 0.2399142
+	speed: 0.0874s/iter; left time: 14253.0982s
+	iters: 15100, epoch: 1 | loss: 0.1993850
+	speed: 0.0874s/iter; left time: 14237.0589s
+	iters: 15200, epoch: 1 | loss: 0.5830662
+	speed: 0.0873s/iter; left time: 14216.8151s
+	iters: 15300, epoch: 1 | loss: 0.2546301
+	speed: 0.0873s/iter; left time: 14208.0533s
+	iters: 15400, epoch: 1 | loss: 0.1989582
+	speed: 0.0874s/iter; left time: 14210.5942s
+	iters: 15500, epoch: 1 | loss: 0.1944324
+	speed: 0.0874s/iter; left time: 14207.2077s
+	iters: 15600, epoch: 1 | loss: 0.1872939
+	speed: 0.0873s/iter; left time: 14182.0787s
+	iters: 15700, epoch: 1 | loss: 0.1740611
+	speed: 0.0873s/iter; left time: 14172.2804s
+	iters: 15800, epoch: 1 | loss: 0.1729511
+	speed: 0.0874s/iter; left time: 14175.5708s
+	iters: 15900, epoch: 1 | loss: 0.1411766
+	speed: 0.0873s/iter; left time: 14155.3229s
+	iters: 16000, epoch: 1 | loss: 0.2001217
+	speed: 0.0873s/iter; left time: 14147.4964s
+	iters: 16100, epoch: 1 | loss: 0.1895764
+	speed: 0.0873s/iter; left time: 14139.2197s
+	iters: 16200, epoch: 1 | loss: 0.1433335
+	speed: 0.0874s/iter; left time: 14137.1372s
+	iters: 16300, epoch: 1 | loss: 0.2244488
+	speed: 0.0874s/iter; left time: 14130.4309s
+	iters: 16400, epoch: 1 | loss: 0.1855396
+	speed: 0.0874s/iter; left time: 14123.8830s
+	iters: 16500, epoch: 1 | loss: 0.1995269
+	speed: 0.0874s/iter; left time: 14118.5649s
+	iters: 16600, epoch: 1 | loss: 0.2030966
+	speed: 0.0874s/iter; left time: 14104.5771s
+	iters: 16700, epoch: 1 | loss: 0.1827608
+	speed: 0.0873s/iter; left time: 14089.4372s
+	iters: 16800, epoch: 1 | loss: 0.5688302
+	speed: 0.0876s/iter; left time: 14120.1196s
+	iters: 16900, epoch: 1 | loss: 0.3088090
+	speed: 0.0875s/iter; left time: 14105.5891s
+	iters: 17000, epoch: 1 | loss: 0.1673182
+	speed: 0.0875s/iter; left time: 14084.9788s
+	iters: 17100, epoch: 1 | loss: 1.3309826
+	speed: 0.0875s/iter; left time: 14078.8795s
+	iters: 17200, epoch: 1 | loss: 0.2577478
+	speed: 0.0876s/iter; left time: 14084.7279s
+	iters: 17300, epoch: 1 | loss: 0.2186973
+	speed: 0.0879s/iter; left time: 14131.5839s
+	iters: 17400, epoch: 1 | loss: 0.1828563
+	speed: 0.0879s/iter; left time: 14113.6739s
+	iters: 17500, epoch: 1 | loss: 0.1258678
+	speed: 0.0878s/iter; left time: 14090.6660s
+	iters: 17600, epoch: 1 | loss: 0.2189722
+	speed: 0.0878s/iter; left time: 14085.0674s
+	iters: 17700, epoch: 1 | loss: 0.1513467
+	speed: 0.0878s/iter; left time: 14078.3054s
+	iters: 17800, epoch: 1 | loss: 0.1757135
+	speed: 0.0878s/iter; left time: 14075.3528s
+	iters: 17900, epoch: 1 | loss: 0.1474227
+	speed: 0.0878s/iter; left time: 14064.8205s
+	iters: 18000, epoch: 1 | loss: 0.1976791
+	speed: 0.0878s/iter; left time: 14047.4845s
+	iters: 18100, epoch: 1 | loss: 0.1943528
+	speed: 0.0877s/iter; left time: 14027.1715s
+	iters: 18200, epoch: 1 | loss: 0.4353767
+	speed: 0.0877s/iter; left time: 14016.7761s
+	iters: 18300, epoch: 1 | loss: 0.1693348
+	speed: 0.0877s/iter; left time: 14008.7223s
+	iters: 18400, epoch: 1 | loss: 0.1438476
+	speed: 0.0879s/iter; left time: 14026.5922s
+	iters: 18500, epoch: 1 | loss: 0.1999768
+	speed: 0.0878s/iter; left time: 14008.9693s
+	iters: 18600, epoch: 1 | loss: 0.1285374
+	speed: 0.0878s/iter; left time: 13999.4311s
+	iters: 18700, epoch: 1 | loss: 0.2244057
+	speed: 0.0878s/iter; left time: 13984.2714s
+	iters: 18800, epoch: 1 | loss: 0.1718955
+	speed: 0.0877s/iter; left time: 13967.7572s
+	iters: 18900, epoch: 1 | loss: 0.1961391
+	speed: 0.0878s/iter; left time: 13965.3785s
+	iters: 19000, epoch: 1 | loss: 0.1656736
+	speed: 0.0878s/iter; left time: 13961.7406s
+	iters: 19100, epoch: 1 | loss: 0.1334322
+	speed: 0.0878s/iter; left time: 13950.1525s
+	iters: 19200, epoch: 1 | loss: 0.1751304
+	speed: 0.0878s/iter; left time: 13941.8790s
+	iters: 19300, epoch: 1 | loss: 0.3017844
+	speed: 0.0877s/iter; left time: 13915.1937s
+	iters: 19400, epoch: 1 | loss: 0.2470768
+	speed: 0.0877s/iter; left time: 13906.9274s
+	iters: 19500, epoch: 1 | loss: 0.2006958
+	speed: 0.0877s/iter; left time: 13898.0448s
+	iters: 19600, epoch: 1 | loss: 0.1627081
+	speed: 0.0877s/iter; left time: 13890.2314s
+	iters: 19700, epoch: 1 | loss: 0.1168555
+	speed: 0.0878s/iter; left time: 13909.7313s
+	iters: 19800, epoch: 1 | loss: 0.2042071
+	speed: 0.0877s/iter; left time: 13881.9877s
+	iters: 19900, epoch: 1 | loss: 0.6255143
+	speed: 0.0877s/iter; left time: 13866.7857s
+	iters: 20000, epoch: 1 | loss: 0.1327451
+	speed: 0.0878s/iter; left time: 13872.3599s
+	iters: 20100, epoch: 1 | loss: 0.1697151
+	speed: 0.0878s/iter; left time: 13872.4128s
+	iters: 20200, epoch: 1 | loss: 0.1745595
+	speed: 0.0878s/iter; left time: 13856.4071s
+	iters: 20300, epoch: 1 | loss: 0.1631342
+	speed: 0.0878s/iter; left time: 13856.6922s
+	iters: 20400, epoch: 1 | loss: 0.1510022
+	speed: 0.0878s/iter; left time: 13846.4684s
+	iters: 20500, epoch: 1 | loss: 0.1681523
+	speed: 0.0878s/iter; left time: 13828.8825s
+	iters: 20600, epoch: 1 | loss: 0.1820243
+	speed: 0.0879s/iter; left time: 13835.3253s
+	iters: 20700, epoch: 1 | loss: 0.2194683
+	speed: 0.0878s/iter; left time: 13819.2369s
+	iters: 20800, epoch: 1 | loss: 0.1965659
+	speed: 0.0878s/iter; left time: 13811.7001s
+	iters: 20900, epoch: 1 | loss: 0.2594827
+	speed: 0.0879s/iter; left time: 13808.6552s
+	iters: 21000, epoch: 1 | loss: 0.1936454
+	speed: 0.0878s/iter; left time: 13793.0881s
+	iters: 21100, epoch: 1 | loss: 1.2635914
+	speed: 0.0879s/iter; left time: 13787.8088s
+	iters: 21200, epoch: 1 | loss: 0.1634422
+	speed: 0.0878s/iter; left time: 13766.4768s
+	iters: 21300, epoch: 1 | loss: 0.1342019
+	speed: 0.0878s/iter; left time: 13763.1797s
+	iters: 21400, epoch: 1 | loss: 0.1786574
+	speed: 0.0878s/iter; left time: 13756.7681s
+	iters: 21500, epoch: 1 | loss: 0.2063214
+	speed: 0.0878s/iter; left time: 13749.5504s
+	iters: 21600, epoch: 1 | loss: 0.1846861
+	speed: 0.0878s/iter; left time: 13728.6481s
+	iters: 21700, epoch: 1 | loss: 0.1540535
+	speed: 0.0878s/iter; left time: 13722.5279s
+	iters: 21800, epoch: 1 | loss: 0.1454503
+	speed: 0.0879s/iter; left time: 13726.8503s
+	iters: 21900, epoch: 1 | loss: 0.2002396
+	speed: 0.0878s/iter; left time: 13706.4022s
+	iters: 22000, epoch: 1 | loss: 0.1347871
+	speed: 0.0874s/iter; left time: 13629.8315s
+	iters: 22100, epoch: 1 | loss: 0.1649134
+	speed: 0.0874s/iter; left time: 13628.5201s
+	iters: 22200, epoch: 1 | loss: 0.3300909
+	speed: 0.0874s/iter; left time: 13625.8866s
+	iters: 22300, epoch: 1 | loss: 0.1305210
+	speed: 0.0874s/iter; left time: 13609.0392s
+	iters: 22400, epoch: 1 | loss: 0.1941100
+	speed: 0.0873s/iter; left time: 13580.2231s
+	iters: 22500, epoch: 1 | loss: 0.1518465
+	speed: 0.0874s/iter; left time: 13601.3913s
+	iters: 22600, epoch: 1 | loss: 0.1540346
+	speed: 0.0874s/iter; left time: 13582.7880s
+	iters: 22700, epoch: 1 | loss: 0.1537456
+	speed: 0.0873s/iter; left time: 13563.9682s
+	iters: 22800, epoch: 1 | loss: 0.1906452
+	speed: 0.0874s/iter; left time: 13570.7653s
+	iters: 22900, epoch: 1 | loss: 0.1699372
+	speed: 0.0874s/iter; left time: 13555.6804s
+	iters: 23000, epoch: 1 | loss: 0.1380150
+	speed: 0.0874s/iter; left time: 13543.5466s
+	iters: 23100, epoch: 1 | loss: 1.1221682
+	speed: 0.0874s/iter; left time: 13544.7960s
+	iters: 23200, epoch: 1 | loss: 0.1617369
+	speed: 0.0874s/iter; left time: 13528.0564s
+	iters: 23300, epoch: 1 | loss: 0.1605113
+	speed: 0.0874s/iter; left time: 13526.6343s
+	iters: 23400, epoch: 1 | loss: 0.1668728
+	speed: 0.0874s/iter; left time: 13511.0926s
+	iters: 23500, epoch: 1 | loss: 0.1596332
+	speed: 0.0874s/iter; left time: 13506.5651s
+	iters: 23600, epoch: 1 | loss: 0.2084231
+	speed: 0.0874s/iter; left time: 13494.3237s
+	iters: 23700, epoch: 1 | loss: 0.1967915
+	speed: 0.0876s/iter; left time: 13517.1198s
+	iters: 23800, epoch: 1 | loss: 0.1647640
+	speed: 0.0878s/iter; left time: 13543.0162s
+	iters: 23900, epoch: 1 | loss: 0.1607145
+	speed: 0.0878s/iter; left time: 13535.7488s
+	iters: 24000, epoch: 1 | loss: 0.1613449
+	speed: 0.0878s/iter; left time: 13531.9243s
+	iters: 24100, epoch: 1 | loss: 0.1743314
+	speed: 0.0879s/iter; left time: 13526.8737s
+	iters: 24200, epoch: 1 | loss: 0.1538975
+	speed: 0.0878s/iter; left time: 13506.2843s
+	iters: 24300, epoch: 1 | loss: 0.2076857
+	speed: 0.0878s/iter; left time: 13497.3504s
+	iters: 24400, epoch: 1 | loss: 0.1593304
+	speed: 0.0879s/iter; left time: 13505.4838s
+	iters: 24500, epoch: 1 | loss: 0.1986943
+	speed: 0.0879s/iter; left time: 13493.5235s
+	iters: 24600, epoch: 1 | loss: 0.1559459
+	speed: 0.0878s/iter; left time: 13472.8587s
+	iters: 24700, epoch: 1 | loss: 0.2241460
+	speed: 0.0878s/iter; left time: 13464.6592s
+	iters: 24800, epoch: 1 | loss: 0.1801878
+	speed: 0.0877s/iter; left time: 13439.3477s
+	iters: 24900, epoch: 1 | loss: 0.1495654
+	speed: 0.0876s/iter; left time: 13418.2230s
+	iters: 25000, epoch: 1 | loss: 0.1875781
+	speed: 0.0873s/iter; left time: 13365.0889s
+	iters: 25100, epoch: 1 | loss: 0.1537224
+	speed: 0.0873s/iter; left time: 13349.5717s
+	iters: 25200, epoch: 1 | loss: 0.1387032
+	speed: 0.0874s/iter; left time: 13361.9942s
+	iters: 25300, epoch: 1 | loss: 0.1712711
+	speed: 0.0874s/iter; left time: 13349.9064s
+	iters: 25400, epoch: 1 | loss: 0.1662200
+	speed: 0.0873s/iter; left time: 13330.1008s
+	iters: 25500, epoch: 1 | loss: 0.1979467
+	speed: 0.0874s/iter; left time: 13328.5185s
+	iters: 25600, epoch: 1 | loss: 0.1408098
+	speed: 0.0874s/iter; left time: 13316.5994s
+	iters: 25700, epoch: 1 | loss: 0.1732958
+	speed: 0.0873s/iter; left time: 13296.7039s
+	iters: 25800, epoch: 1 | loss: 0.2126338
+	speed: 0.0873s/iter; left time: 13297.7847s
+	iters: 25900, epoch: 1 | loss: 0.2714124
+	speed: 0.0873s/iter; left time: 13282.0862s
+	iters: 26000, epoch: 1 | loss: 0.4506201
+	speed: 0.0874s/iter; left time: 13283.2211s
+	iters: 26100, epoch: 1 | loss: 0.1864350
+	speed: 0.0873s/iter; left time: 13263.7517s
+	iters: 26200, epoch: 1 | loss: 0.2270829
+	speed: 0.0873s/iter; left time: 13257.1656s
+	iters: 26300, epoch: 1 | loss: 0.1471469
+	speed: 0.0874s/iter; left time: 13264.7338s
+	iters: 26400, epoch: 1 | loss: 0.2338548
+	speed: 0.0873s/iter; left time: 13243.3701s
+	iters: 26500, epoch: 1 | loss: 0.1757461
+	speed: 0.0873s/iter; left time: 13225.9438s
+	iters: 26600, epoch: 1 | loss: 0.1449191
+	speed: 0.0873s/iter; left time: 13221.1698s
+	iters: 26700, epoch: 1 | loss: 0.1702386
+	speed: 0.0873s/iter; left time: 13217.4376s
+	iters: 26800, epoch: 1 | loss: 0.1589414
+	speed: 0.0873s/iter; left time: 13210.2719s
+	iters: 26900, epoch: 1 | loss: 0.2227903
+	speed: 0.0876s/iter; left time: 13241.6356s
+	iters: 27000, epoch: 1 | loss: 0.1718791
+	speed: 0.0879s/iter; left time: 13272.2930s
+	iters: 27100, epoch: 1 | loss: 0.1504341
+	speed: 0.0878s/iter; left time: 13248.7592s
+	iters: 27200, epoch: 1 | loss: 2.8519266
+	speed: 0.0878s/iter; left time: 13241.8414s
+	iters: 27300, epoch: 1 | loss: 0.2369324
+	speed: 0.0877s/iter; left time: 13226.9091s
+	iters: 27400, epoch: 1 | loss: 0.1833334
+	speed: 0.0878s/iter; left time: 13223.5257s
+	iters: 27500, epoch: 1 | loss: 0.2111382
+	speed: 0.0878s/iter; left time: 13209.6939s
+	iters: 27600, epoch: 1 | loss: 0.1286723
+	speed: 0.0880s/iter; left time: 13238.2126s
+	iters: 27700, epoch: 1 | loss: 0.1656977
+	speed: 0.0880s/iter; left time: 13225.0205s
+	iters: 27800, epoch: 1 | loss: 0.1847611
+	speed: 0.0879s/iter; left time: 13207.9827s
+	iters: 27900, epoch: 1 | loss: 0.2618673
+	speed: 0.0879s/iter; left time: 13201.1180s
+	iters: 28000, epoch: 1 | loss: 0.1530482
+	speed: 0.0878s/iter; left time: 13178.4910s
+	iters: 28100, epoch: 1 | loss: 0.6291653
+	speed: 0.0877s/iter; left time: 13151.5499s
+	iters: 28200, epoch: 1 | loss: 0.1820982
+	speed: 0.0876s/iter; left time: 13118.5546s
+	iters: 28300, epoch: 1 | loss: 0.1957606
+	speed: 0.0875s/iter; left time: 13099.6941s
+	iters: 28400, epoch: 1 | loss: 0.1443934
+	speed: 0.0875s/iter; left time: 13087.2356s
+	iters: 28500, epoch: 1 | loss: 0.1358201
+	speed: 0.0875s/iter; left time: 13088.2743s
+	iters: 28600, epoch: 1 | loss: 0.2038120
+	speed: 0.0877s/iter; left time: 13101.4203s
+	iters: 28700, epoch: 1 | loss: 0.1759776
+	speed: 0.0875s/iter; left time: 13063.8362s
+	iters: 28800, epoch: 1 | loss: 0.6860657
+	speed: 0.0875s/iter; left time: 13052.3667s
+	iters: 28900, epoch: 1 | loss: 0.2947039
+	speed: 0.0874s/iter; left time: 13032.2243s
+	iters: 29000, epoch: 1 | loss: 0.1733625
+	speed: 0.0875s/iter; left time: 13034.6542s
+	iters: 29100, epoch: 1 | loss: 0.2042254
+	speed: 0.0876s/iter; left time: 13041.2261s
+	iters: 29200, epoch: 1 | loss: 0.4023682
+	speed: 0.0875s/iter; left time: 13027.8607s
+	iters: 29300, epoch: 1 | loss: 0.1601564
+	speed: 0.0876s/iter; left time: 13028.7264s
+	iters: 29400, epoch: 1 | loss: 0.1979602
+	speed: 0.0875s/iter; left time: 13002.4394s
+	iters: 29500, epoch: 1 | loss: 0.1803700
+	speed: 0.0876s/iter; left time: 13018.3922s
+	iters: 29600, epoch: 1 | loss: 0.1309163
+	speed: 0.0877s/iter; left time: 13016.1604s
+	iters: 29700, epoch: 1 | loss: 0.1543842
+	speed: 0.0877s/iter; left time: 13003.6512s
+	iters: 29800, epoch: 1 | loss: 0.1844921
+	speed: 0.0877s/iter; left time: 12996.7287s
+	iters: 29900, epoch: 1 | loss: 0.1133732
+	speed: 0.0877s/iter; left time: 12996.8383s
+	iters: 30000, epoch: 1 | loss: 0.1803544
+	speed: 0.0879s/iter; left time: 13013.5058s
+	iters: 30100, epoch: 1 | loss: 0.1525083
+	speed: 0.0879s/iter; left time: 12999.2107s
+	iters: 30200, epoch: 1 | loss: 0.1680422
+	speed: 0.0878s/iter; left time: 12980.4184s
+	iters: 30300, epoch: 1 | loss: 0.1881516
+	speed: 0.0878s/iter; left time: 12968.8527s
+	iters: 30400, epoch: 1 | loss: 0.3865939
+	speed: 0.0878s/iter; left time: 12960.7984s
+	iters: 30500, epoch: 1 | loss: 0.1909889
+	speed: 0.0878s/iter; left time: 12957.5550s
+	iters: 30600, epoch: 1 | loss: 0.1723850
+	speed: 0.0879s/iter; left time: 12952.8021s
+	iters: 30700, epoch: 1 | loss: 0.1225867
+	speed: 0.0878s/iter; left time: 12940.5279s
+	iters: 30800, epoch: 1 | loss: 0.2540712
+	speed: 0.0878s/iter; left time: 12922.9609s
+	iters: 30900, epoch: 1 | loss: 0.1271804
+	speed: 0.0879s/iter; left time: 12929.7951s
+	iters: 31000, epoch: 1 | loss: 0.3655394
+	speed: 0.0878s/iter; left time: 12905.3949s
+	iters: 31100, epoch: 1 | loss: 0.1974450
+	speed: 0.0877s/iter; left time: 12886.3113s
+	iters: 31200, epoch: 1 | loss: 0.1640460
+	speed: 0.0875s/iter; left time: 12847.3126s
+	iters: 31300, epoch: 1 | loss: 0.1503530
+	speed: 0.0874s/iter; left time: 12818.3641s
+	iters: 31400, epoch: 1 | loss: 0.1625159
+	speed: 0.0874s/iter; left time: 12820.3411s
+	iters: 31500, epoch: 1 | loss: 0.2423931
+	speed: 0.0875s/iter; left time: 12816.7136s
+	iters: 31600, epoch: 1 | loss: 0.1938318
+	speed: 0.0875s/iter; left time: 12819.8568s
+	iters: 31700, epoch: 1 | loss: 0.1954450
+	speed: 0.0876s/iter; left time: 12814.5824s
+	iters: 31800, epoch: 1 | loss: 0.2625525
+	speed: 0.0876s/iter; left time: 12804.5184s
+	iters: 31900, epoch: 1 | loss: 0.1655516
+	speed: 0.0875s/iter; left time: 12794.1143s
+	iters: 32000, epoch: 1 | loss: 0.1699480
+	speed: 0.0875s/iter; left time: 12776.9888s
+	iters: 32100, epoch: 1 | loss: 0.2272432
+	speed: 0.0875s/iter; left time: 12774.6727s
+	iters: 32200, epoch: 1 | loss: 0.1234212
+	speed: 0.0875s/iter; left time: 12767.8008s
+	iters: 32300, epoch: 1 | loss: 0.1626561
+	speed: 0.0876s/iter; left time: 12761.4198s
+	iters: 32400, epoch: 1 | loss: 0.1578402
+	speed: 0.0875s/iter; left time: 12748.1813s
+	iters: 32500, epoch: 1 | loss: 0.1909102
+	speed: 0.0876s/iter; left time: 12741.9993s
+	iters: 32600, epoch: 1 | loss: 0.2111242
+	speed: 0.0875s/iter; left time: 12723.5331s
+	iters: 32700, epoch: 1 | loss: 0.2042899
+	speed: 0.0875s/iter; left time: 12710.1580s
+	iters: 32800, epoch: 1 | loss: 0.1524739
+	speed: 0.0875s/iter; left time: 12711.6051s
+	iters: 32900, epoch: 1 | loss: 0.1869028
+	speed: 0.0875s/iter; left time: 12697.8463s
+	iters: 33000, epoch: 1 | loss: 0.1661475
+	speed: 0.0876s/iter; left time: 12702.8060s
+	iters: 33100, epoch: 1 | loss: 0.1777304
+	speed: 0.0879s/iter; left time: 12741.8112s
+	iters: 33200, epoch: 1 | loss: 0.1539787
+	speed: 0.0879s/iter; left time: 12726.8791s
+	iters: 33300, epoch: 1 | loss: 0.2038938
+	speed: 0.0878s/iter; left time: 12711.2001s
+	iters: 33400, epoch: 1 | loss: 0.2213036
+	speed: 0.0878s/iter; left time: 12701.0901s
+	iters: 33500, epoch: 1 | loss: 0.1632248
+	speed: 0.0877s/iter; left time: 12680.6002s
+	iters: 33600, epoch: 1 | loss: 0.2416312
+	speed: 0.0877s/iter; left time: 12669.8957s
+	iters: 33700, epoch: 1 | loss: 0.1560721
+	speed: 0.0878s/iter; left time: 12678.9975s
+	iters: 33800, epoch: 1 | loss: 0.1783726
+	speed: 0.0879s/iter; left time: 12676.4592s
+	iters: 33900, epoch: 1 | loss: 0.2520961
+	speed: 0.0879s/iter; left time: 12664.9433s
+	iters: 34000, epoch: 1 | loss: 0.1471685
+	speed: 0.0878s/iter; left time: 12650.7530s
+	iters: 34100, epoch: 1 | loss: 0.1349968
+	speed: 0.0878s/iter; left time: 12635.3629s
+	iters: 34200, epoch: 1 | loss: 0.1529185
+	speed: 0.0878s/iter; left time: 12626.4373s
+	iters: 34300, epoch: 1 | loss: 0.1856965
+	speed: 0.0876s/iter; left time: 12597.4465s
+	iters: 34400, epoch: 1 | loss: 0.1557943
+	speed: 0.0874s/iter; left time: 12556.3846s
+	iters: 34500, epoch: 1 | loss: 0.3351833
+	speed: 0.0875s/iter; left time: 12554.1730s
+	iters: 34600, epoch: 1 | loss: 0.1377048
+	speed: 0.0875s/iter; left time: 12551.5925s
+	iters: 34700, epoch: 1 | loss: 0.2156314
+	speed: 0.0875s/iter; left time: 12547.6245s
+	iters: 34800, epoch: 1 | loss: 0.1718145
+	speed: 0.0875s/iter; left time: 12537.0875s
+	iters: 34900, epoch: 1 | loss: 0.1369756
+	speed: 0.0875s/iter; left time: 12522.1985s
+	iters: 35000, epoch: 1 | loss: 0.1847797
+	speed: 0.0875s/iter; left time: 12520.4861s
+	iters: 35100, epoch: 1 | loss: 0.1537212
+	speed: 0.0875s/iter; left time: 12513.0103s
+	iters: 35200, epoch: 1 | loss: 0.1117130
+	speed: 0.0874s/iter; left time: 12489.6149s
+	iters: 35300, epoch: 1 | loss: 0.1496299
+	speed: 0.0874s/iter; left time: 12479.0720s
+	iters: 35400, epoch: 1 | loss: 0.1374655
+	speed: 0.0874s/iter; left time: 12472.1615s
+	iters: 35500, epoch: 1 | loss: 0.4220986
+	speed: 0.0875s/iter; left time: 12474.0233s
+	iters: 35600, epoch: 1 | loss: 0.1895465
+	speed: 0.0917s/iter; left time: 13065.8055s
+Epoch: 1 cost time: 3116.045273065567
+Epoch: 1, Steps: 35607 | Train Loss: 0.2766991 Vali Loss: 0.2475769 Test Loss: 0.2087044
+Validation loss decreased (inf --> 0.247577).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 2 | loss: 0.1943892
+	speed: 5.9403s/iter; left time: 845472.9066s
+	iters: 200, epoch: 2 | loss: 0.1588968
+	speed: 0.0875s/iter; left time: 12446.5275s
+	iters: 300, epoch: 2 | loss: 0.1733109
+	speed: 0.0876s/iter; left time: 12451.3679s
+	iters: 400, epoch: 2 | loss: 0.1469382
+	speed: 0.0879s/iter; left time: 12485.5390s
+	iters: 500, epoch: 2 | loss: 0.1789429
+	speed: 0.0880s/iter; left time: 12486.0250s
+	iters: 600, epoch: 2 | loss: 0.1723453
+	speed: 0.0879s/iter; left time: 12464.8950s
+	iters: 700, epoch: 2 | loss: 0.1151087
+	speed: 0.0878s/iter; left time: 12443.4378s
+	iters: 800, epoch: 2 | loss: 0.3317693
+	speed: 0.0878s/iter; left time: 12434.6638s
+	iters: 900, epoch: 2 | loss: 0.2705727
+	speed: 0.0878s/iter; left time: 12420.5031s
+	iters: 1000, epoch: 2 | loss: 0.1759031
+	speed: 0.0877s/iter; left time: 12407.2640s
+	iters: 1100, epoch: 2 | loss: 0.1600251
+	speed: 0.0878s/iter; left time: 12413.3803s
+	iters: 1200, epoch: 2 | loss: 0.2021926
+	speed: 0.0878s/iter; left time: 12396.5286s
+	iters: 1300, epoch: 2 | loss: 0.1984367
+	speed: 0.0878s/iter; left time: 12393.9475s
+	iters: 1400, epoch: 2 | loss: 0.1755933
+	speed: 0.0878s/iter; left time: 12384.1985s
+	iters: 1500, epoch: 2 | loss: 0.1370457
+	speed: 0.0876s/iter; left time: 12352.1249s
+	iters: 1600, epoch: 2 | loss: 0.1458419
+	speed: 0.0876s/iter; left time: 12332.8578s
+	iters: 1700, epoch: 2 | loss: 0.3452901
+	speed: 0.0874s/iter; left time: 12299.5777s
+	iters: 1800, epoch: 2 | loss: 0.1077061
+	speed: 0.0874s/iter; left time: 12297.7531s
+	iters: 1900, epoch: 2 | loss: 0.1145770
+	speed: 0.0875s/iter; left time: 12299.5653s
+	iters: 2000, epoch: 2 | loss: 0.2320188
+	speed: 0.0875s/iter; left time: 12282.3493s
+	iters: 2100, epoch: 2 | loss: 0.1703310
+	speed: 0.0876s/iter; left time: 12293.9031s
+	iters: 2200, epoch: 2 | loss: 0.1658719
+	speed: 0.0875s/iter; left time: 12275.6703s
+	iters: 2300, epoch: 2 | loss: 0.1438822
+	speed: 0.0875s/iter; left time: 12262.0883s
+	iters: 2400, epoch: 2 | loss: 0.9592707
+	speed: 0.0875s/iter; left time: 12248.8808s
+	iters: 2500, epoch: 2 | loss: 0.1318456
+	speed: 0.0875s/iter; left time: 12242.1504s
+	iters: 2600, epoch: 2 | loss: 0.2667321
+	speed: 0.0876s/iter; left time: 12244.2841s
+	iters: 2700, epoch: 2 | loss: 0.1574038
+	speed: 0.0875s/iter; left time: 12225.9197s
+	iters: 2800, epoch: 2 | loss: 0.1637395
+	speed: 0.0874s/iter; left time: 12205.1276s
+	iters: 2900, epoch: 2 | loss: 0.1774199
+	speed: 0.0874s/iter; left time: 12201.7437s
+	iters: 3000, epoch: 2 | loss: 0.1293134
+	speed: 0.0875s/iter; left time: 12196.3130s
+	iters: 3100, epoch: 2 | loss: 0.1966296
+	speed: 0.0874s/iter; left time: 12182.8476s
+	iters: 3200, epoch: 2 | loss: 0.1169670
+	speed: 0.0874s/iter; left time: 12171.2270s
+	iters: 3300, epoch: 2 | loss: 0.1382919
+	speed: 0.0875s/iter; left time: 12169.8050s
+	iters: 3400, epoch: 2 | loss: 0.1016678
+	speed: 0.0878s/iter; left time: 12209.8752s
+	iters: 3500, epoch: 2 | loss: 0.1588482
+	speed: 0.0879s/iter; left time: 12215.5503s
+	iters: 3600, epoch: 2 | loss: 1.5748250
+	speed: 0.0878s/iter; left time: 12193.3633s
+	iters: 3700, epoch: 2 | loss: 0.2673647
+	speed: 0.0878s/iter; left time: 12178.9039s
+	iters: 3800, epoch: 2 | loss: 0.1853385
+	speed: 0.0878s/iter; left time: 12178.1126s
+	iters: 3900, epoch: 2 | loss: 0.1694661
+	speed: 0.0877s/iter; left time: 12152.4572s
+	iters: 4000, epoch: 2 | loss: 0.1819103
+	speed: 0.0878s/iter; left time: 12159.7920s
+	iters: 4100, epoch: 2 | loss: 0.1952885
+	speed: 0.0879s/iter; left time: 12160.5125s
+	iters: 4200, epoch: 2 | loss: 0.1128138
+	speed: 0.0879s/iter; left time: 12151.8289s
+	iters: 4300, epoch: 2 | loss: 0.1136368
+	speed: 0.0878s/iter; left time: 12124.8571s
+	iters: 4400, epoch: 2 | loss: 0.1045298
+	speed: 0.0878s/iter; left time: 12123.5517s
+	iters: 4500, epoch: 2 | loss: 0.1472649
+	speed: 0.0877s/iter; left time: 12102.4938s
+	iters: 4600, epoch: 2 | loss: 0.1267969
+	speed: 0.0877s/iter; left time: 12087.1597s
+	iters: 4700, epoch: 2 | loss: 0.1424619
+	speed: 0.0875s/iter; left time: 12050.5132s
+	iters: 4800, epoch: 2 | loss: 0.1739614
+	speed: 0.0874s/iter; left time: 12034.4605s
+	iters: 4900, epoch: 2 | loss: 0.1121471
+	speed: 0.0875s/iter; left time: 12029.4596s
+	iters: 5000, epoch: 2 | loss: 1.0300517
+	speed: 0.0875s/iter; left time: 12021.9624s
+	iters: 5100, epoch: 2 | loss: 0.1592276
+	speed: 0.0875s/iter; left time: 12010.2093s
+	iters: 5200, epoch: 2 | loss: 0.1456197
+	speed: 0.0874s/iter; left time: 11997.7054s
+	iters: 5300, epoch: 2 | loss: 0.1568186
+	speed: 0.0874s/iter; left time: 11988.8612s
+	iters: 5400, epoch: 2 | loss: 0.1440597
+	speed: 0.0875s/iter; left time: 11986.9345s
+	iters: 5500, epoch: 2 | loss: 0.1081746
+	speed: 0.0874s/iter; left time: 11968.4686s
+	iters: 5600, epoch: 2 | loss: 0.1117605
+	speed: 0.0875s/iter; left time: 11968.5328s
+	iters: 5700, epoch: 2 | loss: 0.1623387
+	speed: 0.0874s/iter; left time: 11951.6859s
+	iters: 5800, epoch: 2 | loss: 0.1749040
+	speed: 0.0873s/iter; left time: 11932.5286s
+	iters: 5900, epoch: 2 | loss: 0.6963291
+	speed: 0.0874s/iter; left time: 11930.1142s
+	iters: 6000, epoch: 2 | loss: 0.1424143
+	speed: 0.0874s/iter; left time: 11929.0085s
+	iters: 6100, epoch: 2 | loss: 0.1401086
+	speed: 0.0874s/iter; left time: 11913.9244s
+	iters: 6200, epoch: 2 | loss: 0.1370990
+	speed: 0.0874s/iter; left time: 11911.1141s
+	iters: 6300, epoch: 2 | loss: 0.2501158
+	speed: 0.0875s/iter; left time: 11906.1936s
+	iters: 6400, epoch: 2 | loss: 0.1359511
+	speed: 0.0875s/iter; left time: 11904.6388s
+	iters: 6500, epoch: 2 | loss: 0.2284468
+	speed: 0.0874s/iter; left time: 11885.2023s
+	iters: 6600, epoch: 2 | loss: 0.1444815
+	speed: 0.0875s/iter; left time: 11885.9132s
+	iters: 6700, epoch: 2 | loss: 0.1101211
+	speed: 0.0875s/iter; left time: 11879.3472s
+	iters: 6800, epoch: 2 | loss: 0.1548211
+	speed: 0.0875s/iter; left time: 11864.1703s
+	iters: 6900, epoch: 2 | loss: 0.1436522
+	speed: 0.0874s/iter; left time: 11841.0013s
+	iters: 7000, epoch: 2 | loss: 0.0990870
+	speed: 0.0875s/iter; left time: 11848.4143s
+	iters: 7100, epoch: 2 | loss: 0.1212935
+	speed: 0.0874s/iter; left time: 11824.2552s
+	iters: 7200, epoch: 2 | loss: 0.1459552
+	speed: 0.0874s/iter; left time: 11822.8926s
+	iters: 7300, epoch: 2 | loss: 0.1539379
+	speed: 0.0876s/iter; left time: 11833.9566s
+	iters: 7400, epoch: 2 | loss: 0.1347880
+	speed: 0.0874s/iter; left time: 11805.1245s
+	iters: 7500, epoch: 2 | loss: 0.2476820
+	speed: 0.0875s/iter; left time: 11804.1267s
+	iters: 7600, epoch: 2 | loss: 0.1729037
+	speed: 0.0875s/iter; left time: 11796.1755s
+	iters: 7700, epoch: 2 | loss: 0.2081067
+	speed: 0.0875s/iter; left time: 11788.9035s
+	iters: 7800, epoch: 2 | loss: 0.1335926
+	speed: 0.0875s/iter; left time: 11779.6006s
+	iters: 7900, epoch: 2 | loss: 0.1036936
+	speed: 0.0874s/iter; left time: 11764.1542s
+	iters: 8000, epoch: 2 | loss: 0.1346187
+	speed: 0.0875s/iter; left time: 11757.2405s
+	iters: 8100, epoch: 2 | loss: 0.3572295
+	speed: 0.0875s/iter; left time: 11756.6853s
+	iters: 8200, epoch: 2 | loss: 0.3031346
+	speed: 0.0874s/iter; left time: 11730.5502s
+	iters: 8300, epoch: 2 | loss: 0.1384839
+	speed: 0.0875s/iter; left time: 11730.9646s
+	iters: 8400, epoch: 2 | loss: 0.1176417
+	speed: 0.0875s/iter; left time: 11729.0224s
+	iters: 8500, epoch: 2 | loss: 0.1839925
+	speed: 0.0879s/iter; left time: 11768.3418s
+	iters: 8600, epoch: 2 | loss: 0.1171781
+	speed: 0.0879s/iter; left time: 11760.5264s
+	iters: 8700, epoch: 2 | loss: 0.1448567
+	speed: 0.0879s/iter; left time: 11748.3807s
+	iters: 8800, epoch: 2 | loss: 0.1844252
+	speed: 0.0878s/iter; left time: 11733.7100s
+	iters: 8900, epoch: 2 | loss: 0.1197092
+	speed: 0.0879s/iter; left time: 11733.5322s
+	iters: 9000, epoch: 2 | loss: 0.1823673
+	speed: 0.0880s/iter; left time: 11735.8893s
+	iters: 9100, epoch: 2 | loss: 0.1183178
+	speed: 0.0880s/iter; left time: 11735.0328s
+	iters: 9200, epoch: 2 | loss: 0.1070804
+	speed: 0.0880s/iter; left time: 11718.2451s
+	iters: 9300, epoch: 2 | loss: 0.1350926
+	speed: 0.0878s/iter; left time: 11692.6436s
+	iters: 9400, epoch: 2 | loss: 0.1953582
+	speed: 0.0879s/iter; left time: 11691.4818s
+	iters: 9500, epoch: 2 | loss: 0.1616697
+	speed: 0.0878s/iter; left time: 11671.6622s
+	iters: 9600, epoch: 2 | loss: 0.1674614
+	speed: 0.0878s/iter; left time: 11658.7870s
+	iters: 9700, epoch: 2 | loss: 0.1168230
+	speed: 0.0878s/iter; left time: 11658.5488s
+	iters: 9800, epoch: 2 | loss: 0.1379801
+	speed: 0.0878s/iter; left time: 11642.2443s
+	iters: 9900, epoch: 2 | loss: 0.1546165
+	speed: 0.0878s/iter; left time: 11631.4121s
+	iters: 10000, epoch: 2 | loss: 0.1407158
+	speed: 0.0878s/iter; left time: 11631.8282s
+	iters: 10100, epoch: 2 | loss: 0.5166661
+	speed: 0.0878s/iter; left time: 11622.3324s
+	iters: 10200, epoch: 2 | loss: 0.1967608
+	speed: 0.0878s/iter; left time: 11613.2560s
+	iters: 10300, epoch: 2 | loss: 0.1806956
+	speed: 0.0875s/iter; left time: 11567.4008s
+	iters: 10400, epoch: 2 | loss: 0.1299741
+	speed: 0.0876s/iter; left time: 11562.6760s
+	iters: 10500, epoch: 2 | loss: 0.1459919
+	speed: 0.0875s/iter; left time: 11547.2122s
+	iters: 10600, epoch: 2 | loss: 0.1598696
+	speed: 0.0875s/iter; left time: 11539.6267s
+	iters: 10700, epoch: 2 | loss: 0.0911085
+	speed: 0.0876s/iter; left time: 11535.2010s
+	iters: 10800, epoch: 2 | loss: 0.1915759
+	speed: 0.0876s/iter; left time: 11525.2225s
+	iters: 10900, epoch: 2 | loss: 0.1880369
+	speed: 0.0875s/iter; left time: 11513.9536s
+	iters: 11000, epoch: 2 | loss: 0.1522242
+	speed: 0.0876s/iter; left time: 11508.8887s
+	iters: 11100, epoch: 2 | loss: 0.1867102
+	speed: 0.0876s/iter; left time: 11499.0890s
+	iters: 11200, epoch: 2 | loss: 0.1405585
+	speed: 0.0874s/iter; left time: 11470.4108s
+	iters: 11300, epoch: 2 | loss: 0.1651317
+	speed: 0.0874s/iter; left time: 11459.3462s
+	iters: 11400, epoch: 2 | loss: 0.1661038
+	speed: 0.0874s/iter; left time: 11456.4072s
+	iters: 11500, epoch: 2 | loss: 0.1067611
+	speed: 0.0874s/iter; left time: 11444.5494s
+	iters: 11600, epoch: 2 | loss: 0.1628801
+	speed: 0.0875s/iter; left time: 11443.7099s
+	iters: 11700, epoch: 2 | loss: 0.2009897
+	speed: 0.0874s/iter; left time: 11429.5754s
+	iters: 11800, epoch: 2 | loss: 0.1527648
+	speed: 0.0874s/iter; left time: 11420.0022s
+	iters: 11900, epoch: 2 | loss: 0.1594098
+	speed: 0.0878s/iter; left time: 11460.6783s
+	iters: 12000, epoch: 2 | loss: 0.1495054
+	speed: 0.0879s/iter; left time: 11464.0336s
+	iters: 12100, epoch: 2 | loss: 0.1510181
+	speed: 0.0878s/iter; left time: 11446.8768s
+	iters: 12200, epoch: 2 | loss: 0.1531160
+	speed: 0.0878s/iter; left time: 11431.6061s
+	iters: 12300, epoch: 2 | loss: 0.1433109
+	speed: 0.0878s/iter; left time: 11422.9813s
+	iters: 12400, epoch: 2 | loss: 0.1357186
+	speed: 0.0879s/iter; left time: 11428.3180s
+	iters: 12500, epoch: 2 | loss: 0.1053417
+	speed: 0.0878s/iter; left time: 11409.5951s
+	iters: 12600, epoch: 2 | loss: 0.1030396
+	speed: 0.0879s/iter; left time: 11410.2319s
+	iters: 12700, epoch: 2 | loss: 0.1115892
+	speed: 0.0879s/iter; left time: 11403.0467s
+	iters: 12800, epoch: 2 | loss: 0.1054685
+	speed: 0.0879s/iter; left time: 11397.5242s
+	iters: 12900, epoch: 2 | loss: 0.1741923
+	speed: 0.0878s/iter; left time: 11369.0620s
+	iters: 13000, epoch: 2 | loss: 0.1705392
+	speed: 0.0878s/iter; left time: 11359.8669s
+	iters: 13100, epoch: 2 | loss: 0.1030168
+	speed: 0.0877s/iter; left time: 11336.2876s
+	iters: 13200, epoch: 2 | loss: 0.1327983
+	speed: 0.0876s/iter; left time: 11315.1206s
+	iters: 13300, epoch: 2 | loss: 0.1455840
+	speed: 0.0875s/iter; left time: 11302.8163s
+	iters: 13400, epoch: 2 | loss: 0.0917198
+	speed: 0.0875s/iter; left time: 11293.8450s
+	iters: 13500, epoch: 2 | loss: 0.3775901
+	speed: 0.0875s/iter; left time: 11279.0712s
+	iters: 13600, epoch: 2 | loss: 0.1993862
+	speed: 0.0875s/iter; left time: 11271.1363s
+	iters: 13700, epoch: 2 | loss: 0.1036366
+	speed: 0.0875s/iter; left time: 11262.2164s
+	iters: 13800, epoch: 2 | loss: 0.1257242
+	speed: 0.0875s/iter; left time: 11260.7809s
+	iters: 13900, epoch: 2 | loss: 0.1446490
+	speed: 0.0875s/iter; left time: 11242.6066s
+	iters: 14000, epoch: 2 | loss: 0.1178202
+	speed: 0.0875s/iter; left time: 11232.7384s
+	iters: 14100, epoch: 2 | loss: 0.1203200
+	speed: 0.0876s/iter; left time: 11240.8396s
+	iters: 14200, epoch: 2 | loss: 0.1343098
+	speed: 0.0875s/iter; left time: 11218.4939s
+	iters: 14300, epoch: 2 | loss: 0.4739034
+	speed: 0.0876s/iter; left time: 11222.8546s
+	iters: 14400, epoch: 2 | loss: 0.0995231
+	speed: 0.0875s/iter; left time: 11208.6842s
+	iters: 14500, epoch: 2 | loss: 0.1556268
+	speed: 0.0875s/iter; left time: 11191.6470s
+	iters: 14600, epoch: 2 | loss: 0.3001981
+	speed: 0.0876s/iter; left time: 11193.3866s
+	iters: 14700, epoch: 2 | loss: 0.0741107
+	speed: 0.0875s/iter; left time: 11180.4410s
+	iters: 14800, epoch: 2 | loss: 0.1378545
+	speed: 0.0875s/iter; left time: 11168.7312s
+	iters: 14900, epoch: 2 | loss: 0.1042416
+	speed: 0.0875s/iter; left time: 11160.7535s
+	iters: 15000, epoch: 2 | loss: 0.4178389
+	speed: 0.0875s/iter; left time: 11152.8217s
+	iters: 15100, epoch: 2 | loss: 0.1314832
+	speed: 0.0876s/iter; left time: 11150.3274s
+	iters: 15200, epoch: 2 | loss: 0.1962654
+	speed: 0.0875s/iter; left time: 11133.5021s
+	iters: 15300, epoch: 2 | loss: 0.1427108
+	speed: 0.0875s/iter; left time: 11126.9797s
+	iters: 15400, epoch: 2 | loss: 0.1311470
+	speed: 0.0875s/iter; left time: 11110.8614s
+	iters: 15500, epoch: 2 | loss: 0.3026808
+	speed: 0.0875s/iter; left time: 11103.0794s
+	iters: 15600, epoch: 2 | loss: 0.1579239
+	speed: 0.0874s/iter; left time: 11084.2465s
+	iters: 15700, epoch: 2 | loss: 0.1541667
+	speed: 0.0875s/iter; left time: 11087.8049s
+	iters: 15800, epoch: 2 | loss: 0.1115914
+	speed: 0.0874s/iter; left time: 11072.4986s
+	iters: 15900, epoch: 2 | loss: 0.1319801
+	speed: 0.0875s/iter; left time: 11071.0371s
+	iters: 16000, epoch: 2 | loss: 0.1164258
+	speed: 0.0875s/iter; left time: 11059.7788s
+	iters: 16100, epoch: 2 | loss: 0.2366254
+	speed: 0.0879s/iter; left time: 11106.8503s
+	iters: 16200, epoch: 2 | loss: 0.1173718
+	speed: 0.0880s/iter; left time: 11103.4869s
+	iters: 16300, epoch: 2 | loss: 0.1111628
+	speed: 0.0879s/iter; left time: 11085.3290s
+	iters: 16400, epoch: 2 | loss: 0.0897329
+	speed: 0.0879s/iter; left time: 11083.7921s
+	iters: 16500, epoch: 2 | loss: 0.1138651
+	speed: 0.0879s/iter; left time: 11067.2609s
+	iters: 16600, epoch: 2 | loss: 0.2382591
+	speed: 0.0877s/iter; left time: 11039.2989s
+	iters: 16700, epoch: 2 | loss: 0.1360028
+	speed: 0.0879s/iter; left time: 11045.3773s
+	iters: 16800, epoch: 2 | loss: 0.1113030
+	speed: 0.0879s/iter; left time: 11047.9474s
+	iters: 16900, epoch: 2 | loss: 0.1777456
+	speed: 0.0879s/iter; left time: 11033.1988s
+	iters: 17000, epoch: 2 | loss: 0.1315095
+	speed: 0.0879s/iter; left time: 11030.9606s
+	iters: 17100, epoch: 2 | loss: 0.0813799
+	speed: 0.0880s/iter; left time: 11023.5928s
+	iters: 17200, epoch: 2 | loss: 0.1633407
+	speed: 0.0877s/iter; left time: 10988.1623s
+	iters: 17300, epoch: 2 | loss: 0.1230554
+	speed: 0.0874s/iter; left time: 10938.7341s
+	iters: 17400, epoch: 2 | loss: 0.5601921
+	speed: 0.0874s/iter; left time: 10925.5440s
+	iters: 17500, epoch: 2 | loss: 0.1211948
+	speed: 0.0874s/iter; left time: 10914.8472s
+	iters: 17600, epoch: 2 | loss: 0.1259791
+	speed: 0.0875s/iter; left time: 10917.2679s
+	iters: 17700, epoch: 2 | loss: 0.2112964
+	speed: 0.0874s/iter; left time: 10903.8602s
+	iters: 17800, epoch: 2 | loss: 0.1387912
+	speed: 0.0875s/iter; left time: 10899.1393s
+	iters: 17900, epoch: 2 | loss: 0.1504794
+	speed: 0.0875s/iter; left time: 10894.3508s
+	iters: 18000, epoch: 2 | loss: 0.1304780
+	speed: 0.0874s/iter; left time: 10875.2136s
+	iters: 18100, epoch: 2 | loss: 0.1566664
+	speed: 0.0874s/iter; left time: 10865.9043s
+	iters: 18200, epoch: 2 | loss: 0.1463527
+	speed: 0.0874s/iter; left time: 10857.0175s
+	iters: 18300, epoch: 2 | loss: 0.1565910
+	speed: 0.0874s/iter; left time: 10845.1034s
+	iters: 18400, epoch: 2 | loss: 0.1443716
+	speed: 0.0874s/iter; left time: 10837.0167s
+	iters: 18500, epoch: 2 | loss: 0.1390724
+	speed: 0.0874s/iter; left time: 10836.5018s
+	iters: 18600, epoch: 2 | loss: 0.1536613
+	speed: 0.0874s/iter; left time: 10826.8534s
+	iters: 18700, epoch: 2 | loss: 0.1230235
+	speed: 0.0875s/iter; left time: 10823.9913s
+	iters: 18800, epoch: 2 | loss: 0.1163074
+	speed: 0.0874s/iter; left time: 10806.7115s
+	iters: 18900, epoch: 2 | loss: 0.1516930
+	speed: 0.0876s/iter; left time: 10820.4418s
+	iters: 19000, epoch: 2 | loss: 0.1158223
+	speed: 0.0875s/iter; left time: 10805.1753s
+	iters: 19100, epoch: 2 | loss: 0.9517245
+	speed: 0.0875s/iter; left time: 10794.5543s
+	iters: 19200, epoch: 2 | loss: 0.1118679
+	speed: 0.0875s/iter; left time: 10782.0906s
+	iters: 19300, epoch: 2 | loss: 0.2458326
+	speed: 0.0876s/iter; left time: 10786.1794s
+	iters: 19400, epoch: 2 | loss: 0.0950235
+	speed: 0.0876s/iter; left time: 10773.5383s
+	iters: 19500, epoch: 2 | loss: 0.1632295
+	speed: 0.0876s/iter; left time: 10767.4034s
+	iters: 19600, epoch: 2 | loss: 0.1252830
+	speed: 0.0875s/iter; left time: 10751.9949s
+	iters: 19700, epoch: 2 | loss: 0.1120873
+	speed: 0.0875s/iter; left time: 10739.9097s
+	iters: 19800, epoch: 2 | loss: 0.1554789
+	speed: 0.0875s/iter; left time: 10734.9444s
+	iters: 19900, epoch: 2 | loss: 0.1187262
+	speed: 0.0875s/iter; left time: 10720.9536s
+	iters: 20000, epoch: 2 | loss: 0.1287736
+	speed: 0.0877s/iter; left time: 10738.0326s
+	iters: 20100, epoch: 2 | loss: 0.1664975
+	speed: 0.0880s/iter; left time: 10761.6414s
+	iters: 20200, epoch: 2 | loss: 0.2652556
+	speed: 0.0880s/iter; left time: 10752.0776s
+	iters: 20300, epoch: 2 | loss: 0.0970170
+	speed: 0.0880s/iter; left time: 10743.4397s
+	iters: 20400, epoch: 2 | loss: 0.1220231
+	speed: 0.0879s/iter; left time: 10724.2811s
+	iters: 20500, epoch: 2 | loss: 0.2767040
+	speed: 0.0878s/iter; left time: 10706.9813s
+	iters: 20600, epoch: 2 | loss: 0.0866870
+	speed: 0.0878s/iter; left time: 10699.6915s
+	iters: 20700, epoch: 2 | loss: 0.2602717
+	speed: 0.0879s/iter; left time: 10701.5762s
+	iters: 20800, epoch: 2 | loss: 0.1196766
+	speed: 0.0880s/iter; left time: 10699.9748s
+	iters: 20900, epoch: 2 | loss: 1.2135317
+	speed: 0.0879s/iter; left time: 10685.3275s
+	iters: 21000, epoch: 2 | loss: 0.1133898
+	speed: 0.0879s/iter; left time: 10678.6850s
+	iters: 21100, epoch: 2 | loss: 0.1097957
+	speed: 0.0879s/iter; left time: 10662.8882s
+	iters: 21200, epoch: 2 | loss: 1.3290936
+	speed: 0.0877s/iter; left time: 10636.9191s
+	iters: 21300, epoch: 2 | loss: 0.1398160
+	speed: 0.0877s/iter; left time: 10621.3781s
+	iters: 21400, epoch: 2 | loss: 0.0834866
+	speed: 0.0874s/iter; left time: 10576.8352s
+	iters: 21500, epoch: 2 | loss: 0.1410549
+	speed: 0.0875s/iter; left time: 10578.1431s
+	iters: 21600, epoch: 2 | loss: 0.1089207
+	speed: 0.0874s/iter; left time: 10558.5539s
+	iters: 21700, epoch: 2 | loss: 0.1360105
+	speed: 0.0875s/iter; left time: 10565.0972s
+	iters: 21800, epoch: 2 | loss: 0.1768013
+	speed: 0.0874s/iter; left time: 10540.9861s
+	iters: 21900, epoch: 2 | loss: 0.1483682
+	speed: 0.0875s/iter; left time: 10545.9470s
+	iters: 22000, epoch: 2 | loss: 0.0742914
+	speed: 0.0876s/iter; left time: 10545.6743s
+	iters: 22100, epoch: 2 | loss: 0.0967387
+	speed: 0.0874s/iter; left time: 10519.9732s
+	iters: 22200, epoch: 2 | loss: 0.0943091
+	speed: 0.0875s/iter; left time: 10518.8918s
+	iters: 22300, epoch: 2 | loss: 0.1707559
+	speed: 0.0874s/iter; left time: 10502.7459s
+	iters: 22400, epoch: 2 | loss: 0.2023628
+	speed: 0.0875s/iter; left time: 10497.9153s
+	iters: 22500, epoch: 2 | loss: 0.0798640
+	speed: 0.0874s/iter; left time: 10485.9120s
+	iters: 22600, epoch: 2 | loss: 0.1338338
+	speed: 0.0874s/iter; left time: 10474.4397s
+	iters: 22700, epoch: 2 | loss: 0.2333787
+	speed: 0.0875s/iter; left time: 10471.5015s
+	iters: 22800, epoch: 2 | loss: 0.0995748
+	speed: 0.0875s/iter; left time: 10464.5789s
+	iters: 22900, epoch: 2 | loss: 0.1229156
+	speed: 0.0875s/iter; left time: 10454.6676s
+	iters: 23000, epoch: 2 | loss: 0.0880058
+	speed: 0.0875s/iter; left time: 10451.2024s
+	iters: 23100, epoch: 2 | loss: 0.0995344
+	speed: 0.0875s/iter; left time: 10438.8280s
+	iters: 23200, epoch: 2 | loss: 0.1641486
+	speed: 0.0880s/iter; left time: 10486.4704s
+	iters: 23300, epoch: 2 | loss: 0.1066832
+	speed: 0.0879s/iter; left time: 10473.7070s
+	iters: 23400, epoch: 2 | loss: 0.1102007
+	speed: 0.0879s/iter; left time: 10459.1985s
+	iters: 23500, epoch: 2 | loss: 0.1477637
+	speed: 0.0879s/iter; left time: 10456.8624s
+	iters: 23600, epoch: 2 | loss: 0.1001113
+	speed: 0.0879s/iter; left time: 10445.7912s
+	iters: 23700, epoch: 2 | loss: 0.1897335
+	speed: 0.0879s/iter; left time: 10431.6723s
+	iters: 23800, epoch: 2 | loss: 0.1627721
+	speed: 0.0880s/iter; left time: 10434.9762s
+	iters: 23900, epoch: 2 | loss: 0.0817352
+	speed: 0.0879s/iter; left time: 10424.1379s
+	iters: 24000, epoch: 2 | loss: 0.3102022
+	speed: 0.0879s/iter; left time: 10409.4929s
+	iters: 24100, epoch: 2 | loss: 0.1394446
+	speed: 0.0879s/iter; left time: 10399.5099s
+	iters: 24200, epoch: 2 | loss: 0.1264931
+	speed: 0.0879s/iter; left time: 10395.3683s
+	iters: 24300, epoch: 2 | loss: 0.1110077
+	speed: 0.0879s/iter; left time: 10381.2716s
+	iters: 24400, epoch: 2 | loss: 0.1550370
+	speed: 0.0878s/iter; left time: 10359.7899s
+	iters: 24500, epoch: 2 | loss: 0.1639915
+	speed: 0.0876s/iter; left time: 10326.7754s
+	iters: 24600, epoch: 2 | loss: 0.1916275
+	speed: 0.0875s/iter; left time: 10305.4036s
+	iters: 24700, epoch: 2 | loss: 0.1262356
+	speed: 0.0875s/iter; left time: 10299.1026s
+	iters: 24800, epoch: 2 | loss: 0.1325050
+	speed: 0.0876s/iter; left time: 10304.7483s
+	iters: 24900, epoch: 2 | loss: 4.8262081
+	speed: 0.0874s/iter; left time: 10276.1010s
+	iters: 25000, epoch: 2 | loss: 0.1196025
+	speed: 0.0875s/iter; left time: 10278.1634s
+	iters: 25100, epoch: 2 | loss: 0.1717010
+	speed: 0.0874s/iter; left time: 10257.6896s
+	iters: 25200, epoch: 2 | loss: 0.1066339
+	speed: 0.0875s/iter; left time: 10258.7525s
+	iters: 25300, epoch: 2 | loss: 0.1234244
+	speed: 0.0875s/iter; left time: 10249.1729s
+	iters: 25400, epoch: 2 | loss: 0.1472210
+	speed: 0.0875s/iter; left time: 10239.7297s
+	iters: 25500, epoch: 2 | loss: 5.4095621
+	speed: 0.0875s/iter; left time: 10234.9225s
+	iters: 25600, epoch: 2 | loss: 0.1359979
+	speed: 0.0875s/iter; left time: 10218.0193s
+	iters: 25700, epoch: 2 | loss: 0.1625959
+	speed: 0.0875s/iter; left time: 10215.9630s
+	iters: 25800, epoch: 2 | loss: 0.1350929
+	speed: 0.0875s/iter; left time: 10203.0293s
+	iters: 25900, epoch: 2 | loss: 0.1486235
+	speed: 0.0874s/iter; left time: 10188.1408s
+	iters: 26000, epoch: 2 | loss: 0.0965824
+	speed: 0.0875s/iter; left time: 10193.3100s
+	iters: 26100, epoch: 2 | loss: 0.0976447
+	speed: 0.0876s/iter; left time: 10190.3782s
+	iters: 26200, epoch: 2 | loss: 0.1266625
+	speed: 0.0876s/iter; left time: 10177.8601s
+	iters: 26300, epoch: 2 | loss: 0.1052087
+	speed: 0.0880s/iter; left time: 10220.3257s
+	iters: 26400, epoch: 2 | loss: 0.1276024
+	speed: 0.0879s/iter; left time: 10197.0309s
+	iters: 26500, epoch: 2 | loss: 0.1673990
+	speed: 0.0879s/iter; left time: 10192.8009s
+	iters: 26600, epoch: 2 | loss: 0.1389921
+	speed: 0.0878s/iter; left time: 10174.3386s
+	iters: 26700, epoch: 2 | loss: 0.1842000
+	speed: 0.0879s/iter; left time: 10175.8895s
+	iters: 26800, epoch: 2 | loss: 0.1297061
+	speed: 0.0878s/iter; left time: 10154.8140s
+	iters: 26900, epoch: 2 | loss: 0.4077221
+	speed: 0.0878s/iter; left time: 10144.6339s
+	iters: 27000, epoch: 2 | loss: 0.1066369
+	speed: 0.0880s/iter; left time: 10152.9345s
+	iters: 27100, epoch: 2 | loss: 0.1302060
+	speed: 0.0879s/iter; left time: 10139.5833s
+	iters: 27200, epoch: 2 | loss: 0.1595726
+	speed: 0.0879s/iter; left time: 10129.5716s
+	iters: 27300, epoch: 2 | loss: 0.1301159
+	speed: 0.0878s/iter; left time: 10109.7000s
+	iters: 27400, epoch: 2 | loss: 0.1172885
+	speed: 0.0879s/iter; left time: 10109.0051s
+	iters: 27500, epoch: 2 | loss: 0.1098148
+	speed: 0.0878s/iter; left time: 10090.4519s
+	iters: 27600, epoch: 2 | loss: 0.1129398
+	speed: 0.0878s/iter; left time: 10081.0044s
+	iters: 27700, epoch: 2 | loss: 0.1339609
+	speed: 0.0876s/iter; left time: 10048.9266s
+	iters: 27800, epoch: 2 | loss: 0.0998301
+	speed: 0.0875s/iter; left time: 10030.7093s
+	iters: 27900, epoch: 2 | loss: 0.1728360
+	speed: 0.0875s/iter; left time: 10025.2987s
+	iters: 28000, epoch: 2 | loss: 0.1490762
+	speed: 0.0876s/iter; left time: 10020.0534s
+	iters: 28100, epoch: 2 | loss: 0.1410579
+	speed: 0.0875s/iter; left time: 10001.2337s
+	iters: 28200, epoch: 2 | loss: 0.1385475
+	speed: 0.0875s/iter; left time: 9997.8557s
+	iters: 28300, epoch: 2 | loss: 0.0901380
+	speed: 0.0876s/iter; left time: 9995.2759s
+	iters: 28400, epoch: 2 | loss: 0.1351086
+	speed: 0.0875s/iter; left time: 9981.9964s
+	iters: 28500, epoch: 2 | loss: 0.1651454
+	speed: 0.0876s/iter; left time: 9976.4023s
+	iters: 28600, epoch: 2 | loss: 0.1426986
+	speed: 0.0874s/iter; left time: 9953.5019s
+	iters: 28700, epoch: 2 | loss: 0.1371100
+	speed: 0.0875s/iter; left time: 9951.6395s
+	iters: 28800, epoch: 2 | loss: 0.1402328
+	speed: 0.0875s/iter; left time: 9940.4837s
+	iters: 28900, epoch: 2 | loss: 0.1828210
+	speed: 0.0875s/iter; left time: 9933.2748s
+	iters: 29000, epoch: 2 | loss: 0.1590344
+	speed: 0.0875s/iter; left time: 9925.7844s
+	iters: 29100, epoch: 2 | loss: 0.1050859
+	speed: 0.0877s/iter; left time: 9933.8625s
+	iters: 29200, epoch: 2 | loss: 0.1349410
+	speed: 0.0876s/iter; left time: 9924.0925s
+	iters: 29300, epoch: 2 | loss: 0.1178759
+	speed: 0.0876s/iter; left time: 9912.7992s
+	iters: 29400, epoch: 2 | loss: 0.1295847
+	speed: 0.0878s/iter; left time: 9927.1573s
+	iters: 29500, epoch: 2 | loss: 0.1127917
+	speed: 0.0880s/iter; left time: 9938.7600s
+	iters: 29600, epoch: 2 | loss: 0.1210071
+	speed: 0.0880s/iter; left time: 9930.9816s
+	iters: 29700, epoch: 2 | loss: 0.1388312
+	speed: 0.0879s/iter; left time: 9912.4249s
+	iters: 29800, epoch: 2 | loss: 0.1275131
+	speed: 0.0879s/iter; left time: 9897.1146s
+	iters: 29900, epoch: 2 | loss: 0.1101389
+	speed: 0.0879s/iter; left time: 9890.1468s
+	iters: 30000, epoch: 2 | loss: 0.1253868
+	speed: 0.0878s/iter; left time: 9876.4246s
+	iters: 30100, epoch: 2 | loss: 0.1474967
+	speed: 0.0879s/iter; left time: 9872.2737s
+	iters: 30200, epoch: 2 | loss: 0.4112384
+	speed: 0.0879s/iter; left time: 9867.0648s
+	iters: 30300, epoch: 2 | loss: 0.1375009
+	speed: 0.0879s/iter; left time: 9856.6192s
+	iters: 30400, epoch: 2 | loss: 0.1196393
+	speed: 0.0879s/iter; left time: 9843.3973s
+	iters: 30500, epoch: 2 | loss: 0.1799667
+	speed: 0.0879s/iter; left time: 9835.6289s
+	iters: 30600, epoch: 2 | loss: 0.1035202
+	speed: 0.0876s/iter; left time: 9799.8454s
+	iters: 30700, epoch: 2 | loss: 0.1357523
+	speed: 0.0875s/iter; left time: 9778.6692s
+	iters: 30800, epoch: 2 | loss: 0.1019463
+	speed: 0.0874s/iter; left time: 9754.5097s
+	iters: 30900, epoch: 2 | loss: 0.1430958
+	speed: 0.0875s/iter; left time: 9757.0546s
+	iters: 31000, epoch: 2 | loss: 0.1701003
+	speed: 0.0874s/iter; left time: 9740.2910s
+	iters: 31100, epoch: 2 | loss: 0.1403092
+	speed: 0.0875s/iter; left time: 9745.1378s
+	iters: 31200, epoch: 2 | loss: 0.1727676
+	speed: 0.0875s/iter; left time: 9737.9644s
+	iters: 31300, epoch: 2 | loss: 0.1293210
+	speed: 0.0876s/iter; left time: 9731.8985s
+	iters: 31400, epoch: 2 | loss: 0.1182884
+	speed: 0.0875s/iter; left time: 9710.7306s
+	iters: 31500, epoch: 2 | loss: 0.1451682
+	speed: 0.0875s/iter; left time: 9701.7483s
+	iters: 31600, epoch: 2 | loss: 0.1410768
+	speed: 0.0874s/iter; left time: 9683.5911s
+	iters: 31700, epoch: 2 | loss: 0.1541252
+	speed: 0.0874s/iter; left time: 9682.6231s
+	iters: 31800, epoch: 2 | loss: 0.1617063
+	speed: 0.0875s/iter; left time: 9676.6727s
+	iters: 31900, epoch: 2 | loss: 0.1954225
+	speed: 0.0874s/iter; left time: 9655.6918s
+	iters: 32000, epoch: 2 | loss: 0.1237629
+	speed: 0.0875s/iter; left time: 9663.9613s
+	iters: 32100, epoch: 2 | loss: 0.1440837
+	speed: 0.0874s/iter; left time: 9647.5105s
+	iters: 32200, epoch: 2 | loss: 0.1550938
+	speed: 0.0876s/iter; left time: 9657.5576s
+	iters: 32300, epoch: 2 | loss: 0.2033033
+	speed: 0.0875s/iter; left time: 9637.4979s
+	iters: 32400, epoch: 2 | loss: 0.1090449
+	speed: 0.0878s/iter; left time: 9660.2888s
+	iters: 32500, epoch: 2 | loss: 0.1400253
+	speed: 0.0879s/iter; left time: 9666.4574s
+	iters: 32600, epoch: 2 | loss: 0.0964199
+	speed: 0.0880s/iter; left time: 9665.4505s
+	iters: 32700, epoch: 2 | loss: 0.1261121
+	speed: 0.0879s/iter; left time: 9649.4839s
+	iters: 32800, epoch: 2 | loss: 0.1637082
+	speed: 0.0880s/iter; left time: 9642.9522s
+	iters: 32900, epoch: 2 | loss: 0.1444356
+	speed: 0.0880s/iter; left time: 9635.4580s
+	iters: 33000, epoch: 2 | loss: 0.1082048
+	speed: 0.0879s/iter; left time: 9622.1887s
+	iters: 33100, epoch: 2 | loss: 0.0831303
+	speed: 0.0879s/iter; left time: 9611.7478s
+	iters: 33200, epoch: 2 | loss: 0.1247567
+	speed: 0.0880s/iter; left time: 9607.6479s
+	iters: 33300, epoch: 2 | loss: 0.1178782
+	speed: 0.0879s/iter; left time: 9588.7660s
+	iters: 33400, epoch: 2 | loss: 0.1395244
+	speed: 0.0879s/iter; left time: 9578.2739s
+	iters: 33500, epoch: 2 | loss: 0.1392161
+	speed: 0.0878s/iter; left time: 9565.3255s
+	iters: 33600, epoch: 2 | loss: 0.1304947
+	speed: 0.0878s/iter; left time: 9552.6486s
+	iters: 33700, epoch: 2 | loss: 0.1243754
+	speed: 0.0878s/iter; left time: 9544.7157s
+	iters: 33800, epoch: 2 | loss: 0.1438342
+	speed: 0.0877s/iter; left time: 9524.5297s
+	iters: 33900, epoch: 2 | loss: 0.1915172
+	speed: 0.0876s/iter; left time: 9507.0387s
+	iters: 34000, epoch: 2 | loss: 0.1500319
+	speed: 0.0876s/iter; left time: 9494.2938s
+	iters: 34100, epoch: 2 | loss: 0.5856382
+	speed: 0.0876s/iter; left time: 9487.0655s
+	iters: 34200, epoch: 2 | loss: 0.1387413
+	speed: 0.0876s/iter; left time: 9482.5967s
+	iters: 34300, epoch: 2 | loss: 0.0791226
+	speed: 0.0876s/iter; left time: 9472.8006s
+	iters: 34400, epoch: 2 | loss: 0.0970839
+	speed: 0.0876s/iter; left time: 9459.3137s
+	iters: 34500, epoch: 2 | loss: 0.3582272
+	speed: 0.0875s/iter; left time: 9447.6100s
+	iters: 34600, epoch: 2 | loss: 0.1388033
+	speed: 0.0875s/iter; left time: 9436.3188s
+	iters: 34700, epoch: 2 | loss: 0.2642704
+	speed: 0.0876s/iter; left time: 9433.1766s
+	iters: 34800, epoch: 2 | loss: 0.1344077
+	speed: 0.0876s/iter; left time: 9426.9837s
+	iters: 34900, epoch: 2 | loss: 0.1014112
+	speed: 0.0876s/iter; left time: 9415.2295s
+	iters: 35000, epoch: 2 | loss: 0.1624020
+	speed: 0.0876s/iter; left time: 9406.4203s
+	iters: 35100, epoch: 2 | loss: 0.1156903
+	speed: 0.0875s/iter; left time: 9389.1377s
+	iters: 35200, epoch: 2 | loss: 0.3615821
+	speed: 0.0876s/iter; left time: 9393.1543s
+	iters: 35300, epoch: 2 | loss: 0.1153412
+	speed: 0.0876s/iter; left time: 9382.1759s
+	iters: 35400, epoch: 2 | loss: 0.2684571
+	speed: 0.0879s/iter; left time: 9412.5512s
+	iters: 35500, epoch: 2 | loss: 0.1193903
+	speed: 0.0880s/iter; left time: 9405.5327s
+	iters: 35600, epoch: 2 | loss: 0.1225361
+	speed: 0.0931s/iter; left time: 9949.5494s
+Epoch: 2 cost time: 3123.0354092121124
+Epoch: 2, Steps: 35607 | Train Loss: 0.2124012 Vali Loss: 0.1758609 Test Loss: 0.1700441
+Validation loss decreased (0.247577 --> 0.175861).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 3 | loss: 0.1123547
+	speed: 6.1652s/iter; left time: 657963.0957s
+	iters: 200, epoch: 3 | loss: 0.1169634
+	speed: 0.0874s/iter; left time: 9322.4269s
+	iters: 300, epoch: 3 | loss: 0.1140513
+	speed: 0.0877s/iter; left time: 9337.8976s
+	iters: 400, epoch: 3 | loss: 0.1165135
+	speed: 0.0877s/iter; left time: 9330.3450s
+	iters: 500, epoch: 3 | loss: 0.1220972
+	speed: 0.0875s/iter; left time: 9305.7294s
+	iters: 600, epoch: 3 | loss: 0.1350529
+	speed: 0.0874s/iter; left time: 9288.3649s
+	iters: 700, epoch: 3 | loss: 0.1455417
+	speed: 0.0873s/iter; left time: 9266.2764s
+	iters: 800, epoch: 3 | loss: 0.1566064
+	speed: 0.0873s/iter; left time: 9260.8927s
+	iters: 900, epoch: 3 | loss: 0.1459918
+	speed: 0.0873s/iter; left time: 9249.6067s
+	iters: 1000, epoch: 3 | loss: 0.0946364
+	speed: 0.0874s/iter; left time: 9244.4985s
+	iters: 1100, epoch: 3 | loss: 0.1058401
+	speed: 0.0874s/iter; left time: 9238.4828s
+	iters: 1200, epoch: 3 | loss: 0.0978464
+	speed: 0.0874s/iter; left time: 9232.9090s
+	iters: 1300, epoch: 3 | loss: 0.0936223
+	speed: 0.0874s/iter; left time: 9221.5224s
+	iters: 1400, epoch: 3 | loss: 0.1051619
+	speed: 0.0875s/iter; left time: 9223.2261s
+	iters: 1500, epoch: 3 | loss: 0.1828939
+	speed: 0.0874s/iter; left time: 9209.7418s
+	iters: 1600, epoch: 3 | loss: 0.1370302
+	speed: 0.0874s/iter; left time: 9199.0422s
+	iters: 1700, epoch: 3 | loss: 0.1747158
+	speed: 0.0875s/iter; left time: 9196.7203s
+	iters: 1800, epoch: 3 | loss: 0.1192388
+	speed: 0.0875s/iter; left time: 9187.8651s
+	iters: 1900, epoch: 3 | loss: 0.1344410
+	speed: 0.0874s/iter; left time: 9169.7603s
+	iters: 2000, epoch: 3 | loss: 0.1667340
+	speed: 0.0875s/iter; left time: 9172.9229s
+	iters: 2100, epoch: 3 | loss: 0.1326980
+	speed: 0.0876s/iter; left time: 9174.4030s
+	iters: 2200, epoch: 3 | loss: 0.1320560
+	speed: 0.0880s/iter; left time: 9210.9964s
+	iters: 2300, epoch: 3 | loss: 0.0934929
+	speed: 0.0879s/iter; left time: 9191.2621s
+	iters: 2400, epoch: 3 | loss: 0.1462741
+	speed: 0.0879s/iter; left time: 9179.8044s
+	iters: 2500, epoch: 3 | loss: 0.1163244
+	speed: 0.0880s/iter; left time: 9175.2324s
+	iters: 2600, epoch: 3 | loss: 0.4118954
+	speed: 0.0879s/iter; left time: 9162.7761s
+	iters: 2700, epoch: 3 | loss: 0.1581781
+	speed: 0.0879s/iter; left time: 9151.8099s
+	iters: 2800, epoch: 3 | loss: 0.1232518
+	speed: 0.0877s/iter; left time: 9118.0024s
+	iters: 2900, epoch: 3 | loss: 0.3406452
+	speed: 0.0874s/iter; left time: 9086.6495s
+	iters: 3000, epoch: 3 | loss: 0.1332157
+	speed: 0.0874s/iter; left time: 9071.7700s
+	iters: 3100, epoch: 3 | loss: 0.0977850
+	speed: 0.0874s/iter; left time: 9068.5451s
+	iters: 3200, epoch: 3 | loss: 0.1230216
+	speed: 0.0874s/iter; left time: 9052.5304s
+	iters: 3300, epoch: 3 | loss: 0.2118765
+	speed: 0.0874s/iter; left time: 9047.2332s
+	iters: 3400, epoch: 3 | loss: 0.1309875
+	speed: 0.0874s/iter; left time: 9043.0157s
+	iters: 3500, epoch: 3 | loss: 0.1034363
+	speed: 0.0874s/iter; left time: 9028.4586s
+	iters: 3600, epoch: 3 | loss: 0.1191085
+	speed: 0.0874s/iter; left time: 9020.1181s
+	iters: 3700, epoch: 3 | loss: 0.1178768
+	speed: 0.0875s/iter; left time: 9020.0024s
+	iters: 3800, epoch: 3 | loss: 0.4304813
+	speed: 0.0874s/iter; left time: 9007.6898s
+	iters: 3900, epoch: 3 | loss: 0.1134221
+	speed: 0.0874s/iter; left time: 8999.6913s
+	iters: 4000, epoch: 3 | loss: 0.1026467
+	speed: 0.0874s/iter; left time: 8986.8164s
+	iters: 4100, epoch: 3 | loss: 0.0986422
+	speed: 0.0874s/iter; left time: 8983.0314s
+	iters: 4200, epoch: 3 | loss: 0.1610753
+	speed: 0.0875s/iter; left time: 8975.6091s
+	iters: 4300, epoch: 3 | loss: 0.1647710
+	speed: 0.0875s/iter; left time: 8967.9156s
+	iters: 4400, epoch: 3 | loss: 0.1967479
+	speed: 0.0875s/iter; left time: 8959.1148s
+	iters: 4500, epoch: 3 | loss: 0.1635321
+	speed: 0.0875s/iter; left time: 8948.0964s
+	iters: 4600, epoch: 3 | loss: 0.1173036
+	speed: 0.0874s/iter; left time: 8934.3532s
+	iters: 4700, epoch: 3 | loss: 0.0848939
+	speed: 0.0874s/iter; left time: 8926.2405s
+	iters: 4800, epoch: 3 | loss: 0.6742265
+	speed: 0.0875s/iter; left time: 8924.7115s
+	iters: 4900, epoch: 3 | loss: 0.1139479
+	speed: 0.0874s/iter; left time: 8903.5296s
+	iters: 5000, epoch: 3 | loss: 0.2029007
+	speed: 0.0875s/iter; left time: 8907.9140s
+	iters: 5100, epoch: 3 | loss: 0.0928152
+	speed: 0.0879s/iter; left time: 8940.2950s
+	iters: 5200, epoch: 3 | loss: 0.1886908
+	speed: 0.0879s/iter; left time: 8929.9852s
+	iters: 5300, epoch: 3 | loss: 0.1279402
+	speed: 0.0879s/iter; left time: 8922.0822s
+	iters: 5400, epoch: 3 | loss: 0.1215288
+	speed: 0.0879s/iter; left time: 8911.6723s
+	iters: 5500, epoch: 3 | loss: 0.1130353
+	speed: 0.0880s/iter; left time: 8912.2553s
+	iters: 5600, epoch: 3 | loss: 0.0823403
+	speed: 0.0879s/iter; left time: 8898.8758s
+	iters: 5700, epoch: 3 | loss: 0.3658560
+	speed: 0.0877s/iter; left time: 8869.9499s
+	iters: 5800, epoch: 3 | loss: 0.1377406
+	speed: 0.0875s/iter; left time: 8838.3354s
+	iters: 5900, epoch: 3 | loss: 0.1135430
+	speed: 0.0875s/iter; left time: 8832.3665s
+	iters: 6000, epoch: 3 | loss: 0.1190547
+	speed: 0.0874s/iter; left time: 8809.0801s
+	iters: 6100, epoch: 3 | loss: 0.4118690
+	speed: 0.0874s/iter; left time: 8805.0780s
+	iters: 6200, epoch: 3 | loss: 0.1282897
+	speed: 0.0874s/iter; left time: 8790.2032s
+	iters: 6300, epoch: 3 | loss: 0.1915142
+	speed: 0.0874s/iter; left time: 8786.9139s
+	iters: 6400, epoch: 3 | loss: 0.1245063
+	speed: 0.0874s/iter; left time: 8778.5466s
+	iters: 6500, epoch: 3 | loss: 0.1345873
+	speed: 0.0874s/iter; left time: 8768.0720s
+	iters: 6600, epoch: 3 | loss: 0.1001905
+	speed: 0.0874s/iter; left time: 8759.4958s
+	iters: 6700, epoch: 3 | loss: 0.0931047
+	speed: 0.0875s/iter; left time: 8761.2255s
+	iters: 6800, epoch: 3 | loss: 0.1607553
+	speed: 0.0875s/iter; left time: 8754.1700s
+	iters: 6900, epoch: 3 | loss: 0.1647243
+	speed: 0.0877s/iter; left time: 8762.7970s
+	iters: 7000, epoch: 3 | loss: 0.1033833
+	speed: 0.0875s/iter; left time: 8738.1327s
+	iters: 7100, epoch: 3 | loss: 0.1711002
+	speed: 0.0876s/iter; left time: 8733.8208s
+	iters: 7200, epoch: 3 | loss: 0.2765436
+	speed: 0.0876s/iter; left time: 8726.8418s
+	iters: 7300, epoch: 3 | loss: 0.1643600
+	speed: 0.0875s/iter; left time: 8703.3110s
+	iters: 7400, epoch: 3 | loss: 0.1411499
+	speed: 0.0878s/iter; left time: 8725.7896s
+	iters: 7500, epoch: 3 | loss: 0.0859408
+	speed: 0.0879s/iter; left time: 8733.9731s
+	iters: 7600, epoch: 3 | loss: 0.1498149
+	speed: 0.0878s/iter; left time: 8715.4669s
+	iters: 7700, epoch: 3 | loss: 0.2505474
+	speed: 0.0880s/iter; left time: 8720.7201s
+	iters: 7800, epoch: 3 | loss: 0.1148431
+	speed: 0.0880s/iter; left time: 8712.5407s
+	iters: 7900, epoch: 3 | loss: 0.0905998
+	speed: 0.0880s/iter; left time: 8706.6499s
+	iters: 8000, epoch: 3 | loss: 0.1198685
+	speed: 0.0880s/iter; left time: 8698.7533s
+	iters: 8100, epoch: 3 | loss: 0.2825737
+	speed: 0.0881s/iter; left time: 8695.4797s
+	iters: 8200, epoch: 3 | loss: 0.0999290
+	speed: 0.0879s/iter; left time: 8665.6771s
+	iters: 8300, epoch: 3 | loss: 0.1243078
+	speed: 0.0879s/iter; left time: 8661.1603s
+	iters: 8400, epoch: 3 | loss: 0.1249988
+	speed: 0.0879s/iter; left time: 8648.0475s
+	iters: 8500, epoch: 3 | loss: 0.1159235
+	speed: 0.0874s/iter; left time: 8591.0122s
+	iters: 8600, epoch: 3 | loss: 0.0974106
+	speed: 0.0873s/iter; left time: 8578.0186s
+	iters: 8700, epoch: 3 | loss: 0.1156915
+	speed: 0.0873s/iter; left time: 8562.1085s
+	iters: 8800, epoch: 3 | loss: 0.1547887
+	speed: 0.0874s/iter; left time: 8563.8879s
+	iters: 8900, epoch: 3 | loss: 0.1267372
+	speed: 0.0874s/iter; left time: 8554.3252s
+	iters: 9000, epoch: 3 | loss: 0.0935178
+	speed: 0.0874s/iter; left time: 8547.5473s
+	iters: 9100, epoch: 3 | loss: 0.0845738
+	speed: 0.0874s/iter; left time: 8544.4428s
+	iters: 9200, epoch: 3 | loss: 0.1375496
+	speed: 0.0874s/iter; left time: 8533.5437s
+	iters: 9300, epoch: 3 | loss: 0.1061427
+	speed: 0.0875s/iter; left time: 8532.7783s
+	iters: 9400, epoch: 3 | loss: 0.1032924
+	speed: 0.0876s/iter; left time: 8530.6852s
+	iters: 9500, epoch: 3 | loss: 0.0891473
+	speed: 0.0877s/iter; left time: 8539.7924s
+	iters: 9600, epoch: 3 | loss: 0.1176185
+	speed: 0.0880s/iter; left time: 8551.0841s
+	iters: 9700, epoch: 3 | loss: 0.1363785
+	speed: 0.0879s/iter; left time: 8538.5497s
+	iters: 9800, epoch: 3 | loss: 0.1098334
+	speed: 0.0879s/iter; left time: 8531.1262s
+	iters: 9900, epoch: 3 | loss: 0.0807516
+	speed: 0.0879s/iter; left time: 8523.4870s
+	iters: 10000, epoch: 3 | loss: 0.0837513
+	speed: 0.0879s/iter; left time: 8513.0231s
+	iters: 10100, epoch: 3 | loss: 0.1052983
+	speed: 0.0878s/iter; left time: 8495.7353s
+	iters: 10200, epoch: 3 | loss: 0.3490851
+	speed: 0.0879s/iter; left time: 8493.2581s
+	iters: 10300, epoch: 3 | loss: 0.0736664
+	speed: 0.0875s/iter; left time: 8441.0605s
+	iters: 10400, epoch: 3 | loss: 0.1368784
+	speed: 0.0874s/iter; left time: 8431.6153s
+	iters: 10500, epoch: 3 | loss: 0.3057624
+	speed: 0.0874s/iter; left time: 8422.3098s
+	iters: 10600, epoch: 3 | loss: 0.1468428
+	speed: 0.0874s/iter; left time: 8406.6484s
+	iters: 10700, epoch: 3 | loss: 0.1009156
+	speed: 0.0874s/iter; left time: 8398.2855s
+	iters: 10800, epoch: 3 | loss: 0.1506411
+	speed: 0.0874s/iter; left time: 8390.8899s
+	iters: 10900, epoch: 3 | loss: 0.0900978
+	speed: 0.0874s/iter; left time: 8384.2694s
+	iters: 11000, epoch: 3 | loss: 0.0909785
+	speed: 0.0874s/iter; left time: 8379.5212s
+	iters: 11100, epoch: 3 | loss: 0.1399982
+	speed: 0.0876s/iter; left time: 8387.4098s
+	iters: 11200, epoch: 3 | loss: 0.1221877
+	speed: 0.0877s/iter; left time: 8386.8703s
+	iters: 11300, epoch: 3 | loss: 0.1485278
+	speed: 0.0877s/iter; left time: 8374.3627s
+	iters: 11400, epoch: 3 | loss: 0.1079652
+	speed: 0.0878s/iter; left time: 8378.7896s
+	iters: 11500, epoch: 3 | loss: 0.0897044
+	speed: 0.0879s/iter; left time: 8382.8402s
+	iters: 11600, epoch: 3 | loss: 0.1150614
+	speed: 0.0879s/iter; left time: 8374.5352s
+	iters: 11700, epoch: 3 | loss: 0.1502381
+	speed: 0.0878s/iter; left time: 8352.9258s
+	iters: 11800, epoch: 3 | loss: 0.1262688
+	speed: 0.0879s/iter; left time: 8351.1782s
+	iters: 11900, epoch: 3 | loss: 0.1227808
+	speed: 0.0878s/iter; left time: 8336.6471s
+	iters: 12000, epoch: 3 | loss: 0.2578080
+	speed: 0.0877s/iter; left time: 8314.1895s
+	iters: 12100, epoch: 3 | loss: 0.0862519
+	speed: 0.0877s/iter; left time: 8309.3283s
+	iters: 12200, epoch: 3 | loss: 0.1256683
+	speed: 0.0878s/iter; left time: 8308.2851s
+	iters: 12300, epoch: 3 | loss: 0.2071116
+	speed: 0.0880s/iter; left time: 8317.8138s
+	iters: 12400, epoch: 3 | loss: 0.1327370
+	speed: 0.0879s/iter; left time: 8301.6050s
+	iters: 12500, epoch: 3 | loss: 0.1224215
+	speed: 0.0879s/iter; left time: 8286.8291s
+	iters: 12600, epoch: 3 | loss: 0.1062100
+	speed: 0.0880s/iter; left time: 8289.8138s
+	iters: 12700, epoch: 3 | loss: 0.1204299
+	speed: 0.0880s/iter; left time: 8279.8853s
+	iters: 12800, epoch: 3 | loss: 0.1320031
+	speed: 0.0880s/iter; left time: 8270.1307s
+	iters: 12900, epoch: 3 | loss: 0.1326578
+	speed: 0.0880s/iter; left time: 8264.4133s
+	iters: 13000, epoch: 3 | loss: 1.3973994
+	speed: 0.0880s/iter; left time: 8253.1694s
+	iters: 13100, epoch: 3 | loss: 0.1450627
+	speed: 0.0879s/iter; left time: 8241.5893s
+	iters: 13200, epoch: 3 | loss: 0.1355473
+	speed: 0.0876s/iter; left time: 8198.5245s
+	iters: 13300, epoch: 3 | loss: 0.1224569
+	speed: 0.0875s/iter; left time: 8181.7011s
+	iters: 13400, epoch: 3 | loss: 0.1690435
+	speed: 0.0874s/iter; left time: 8169.7373s
+	iters: 13500, epoch: 3 | loss: 0.1387715
+	speed: 0.0874s/iter; left time: 8160.0185s
+	iters: 13600, epoch: 3 | loss: 0.1487452
+	speed: 0.0874s/iter; left time: 8149.2949s
+	iters: 13700, epoch: 3 | loss: 0.1579555
+	speed: 0.0874s/iter; left time: 8142.2368s
+	iters: 13800, epoch: 3 | loss: 0.1172562
+	speed: 0.0875s/iter; left time: 8135.4760s
+	iters: 13900, epoch: 3 | loss: 0.1470369
+	speed: 0.0874s/iter; left time: 8123.1873s
+	iters: 14000, epoch: 3 | loss: 0.1242833
+	speed: 0.0875s/iter; left time: 8119.6611s
+	iters: 14100, epoch: 3 | loss: 0.1204803
+	speed: 0.0875s/iter; left time: 8117.7559s
+	iters: 14200, epoch: 3 | loss: 0.1243146
+	speed: 0.0876s/iter; left time: 8114.0898s
+	iters: 14300, epoch: 3 | loss: 0.1377638
+	speed: 0.0875s/iter; left time: 8095.0079s
+	iters: 14400, epoch: 3 | loss: 0.1887338
+	speed: 0.0874s/iter; left time: 8081.0593s
+	iters: 14500, epoch: 3 | loss: 0.1043256
+	speed: 0.0876s/iter; left time: 8085.6256s
+	iters: 14600, epoch: 3 | loss: 0.1275742
+	speed: 0.0875s/iter; left time: 8066.7082s
+	iters: 14700, epoch: 3 | loss: 0.1378446
+	speed: 0.0874s/iter; left time: 8051.6607s
+	iters: 14800, epoch: 3 | loss: 0.1234460
+	speed: 0.0874s/iter; left time: 8040.8801s
+	iters: 14900, epoch: 3 | loss: 0.1138956
+	speed: 0.0873s/iter; left time: 8028.4545s
+	iters: 15000, epoch: 3 | loss: 0.1345094
+	speed: 0.0874s/iter; left time: 8025.0197s
+	iters: 15100, epoch: 3 | loss: 0.1312887
+	speed: 0.0874s/iter; left time: 8017.0115s
+	iters: 15200, epoch: 3 | loss: 0.1195162
+	speed: 0.0874s/iter; left time: 8005.2907s
+	iters: 15300, epoch: 3 | loss: 0.2195955
+	speed: 0.0874s/iter; left time: 7998.4828s
+	iters: 15400, epoch: 3 | loss: 0.1141706
+	speed: 0.0874s/iter; left time: 7992.0444s
+	iters: 15500, epoch: 3 | loss: 0.1028442
+	speed: 0.0875s/iter; left time: 7988.2436s
+	iters: 15600, epoch: 3 | loss: 0.0794374
+	speed: 0.0876s/iter; left time: 7987.7583s
+	iters: 15700, epoch: 3 | loss: 0.1390698
+	speed: 0.0875s/iter; left time: 7971.0114s
+	iters: 15800, epoch: 3 | loss: 0.1684872
+	speed: 0.0878s/iter; left time: 7991.7025s
+	iters: 15900, epoch: 3 | loss: 0.1683916
+	speed: 0.0879s/iter; left time: 7991.2567s
+	iters: 16000, epoch: 3 | loss: 0.0960015
+	speed: 0.0879s/iter; left time: 7981.7562s
+	iters: 16100, epoch: 3 | loss: 0.1180886
+	speed: 0.0880s/iter; left time: 7981.6667s
+	iters: 16200, epoch: 3 | loss: 0.1335233
+	speed: 0.0879s/iter; left time: 7963.6063s
+	iters: 16300, epoch: 3 | loss: 0.1226066
+	speed: 0.0879s/iter; left time: 7957.1050s
+	iters: 16400, epoch: 3 | loss: 0.0774789
+	speed: 0.0880s/iter; left time: 7957.3427s
+	iters: 16500, epoch: 3 | loss: 0.0861615
+	speed: 0.0879s/iter; left time: 7943.2125s
+	iters: 16600, epoch: 3 | loss: 0.1792869
+	speed: 0.0878s/iter; left time: 7925.7464s
+	iters: 16700, epoch: 3 | loss: 0.1514870
+	speed: 0.0879s/iter; left time: 7918.7057s
+	iters: 16800, epoch: 3 | loss: 0.1213685
+	speed: 0.0875s/iter; left time: 7876.0163s
+	iters: 16900, epoch: 3 | loss: 0.1085585
+	speed: 0.0874s/iter; left time: 7857.6750s
+	iters: 17000, epoch: 3 | loss: 0.1323717
+	speed: 0.0874s/iter; left time: 7853.8020s
+	iters: 17100, epoch: 3 | loss: 0.1358631
+	speed: 0.0875s/iter; left time: 7847.1029s
+	iters: 17200, epoch: 3 | loss: 0.0792939
+	speed: 0.0875s/iter; left time: 7839.5570s
+	iters: 17300, epoch: 3 | loss: 0.1050332
+	speed: 0.0874s/iter; left time: 7824.0493s
+	iters: 17400, epoch: 3 | loss: 4.7837353
+	speed: 0.0873s/iter; left time: 7806.8555s
+	iters: 17500, epoch: 3 | loss: 0.1378020
+	speed: 0.0874s/iter; left time: 7807.5800s
+	iters: 17600, epoch: 3 | loss: 0.2953115
+	speed: 0.0874s/iter; left time: 7799.1107s
+	iters: 17700, epoch: 3 | loss: 0.1244054
+	speed: 0.0873s/iter; left time: 7777.3100s
+	iters: 17800, epoch: 3 | loss: 0.1946907
+	speed: 0.0874s/iter; left time: 7784.1509s
+	iters: 17900, epoch: 3 | loss: 0.1548509
+	speed: 0.0873s/iter; left time: 7765.5895s
+	iters: 18000, epoch: 3 | loss: 0.8987584
+	speed: 0.0874s/iter; left time: 7765.3339s
+	iters: 18100, epoch: 3 | loss: 0.1224576
+	speed: 0.0874s/iter; left time: 7756.1567s
+	iters: 18200, epoch: 3 | loss: 0.1314322
+	speed: 0.0874s/iter; left time: 7743.6420s
+	iters: 18300, epoch: 3 | loss: 0.0895764
+	speed: 0.0876s/iter; left time: 7757.2475s
+	iters: 18400, epoch: 3 | loss: 0.1589398
+	speed: 0.0879s/iter; left time: 7775.8057s
+	iters: 18500, epoch: 3 | loss: 0.1670288
+	speed: 0.0877s/iter; left time: 7744.9103s
+	iters: 18600, epoch: 3 | loss: 0.1252257
+	speed: 0.0880s/iter; left time: 7765.9853s
+	iters: 18700, epoch: 3 | loss: 0.1496596
+	speed: 0.0882s/iter; left time: 7776.2571s
+	iters: 18800, epoch: 3 | loss: 0.1157272
+	speed: 0.0880s/iter; left time: 7745.4961s
+	iters: 18900, epoch: 3 | loss: 0.1332616
+	speed: 0.0879s/iter; left time: 7726.0331s
+	iters: 19000, epoch: 3 | loss: 0.0755637
+	speed: 0.0879s/iter; left time: 7717.2256s
+	iters: 19100, epoch: 3 | loss: 0.1251809
+	speed: 0.0879s/iter; left time: 7709.4392s
+	iters: 19200, epoch: 3 | loss: 0.1024459
+	speed: 0.0878s/iter; left time: 7695.1770s
+	iters: 19300, epoch: 3 | loss: 0.2552339
+	speed: 0.0878s/iter; left time: 7682.0035s
+	iters: 19400, epoch: 3 | loss: 0.0793556
+	speed: 0.0878s/iter; left time: 7678.2111s
+	iters: 19500, epoch: 3 | loss: 0.0894237
+	speed: 0.0879s/iter; left time: 7672.4773s
+	iters: 19600, epoch: 3 | loss: 0.0711810
+	speed: 0.0876s/iter; left time: 7639.6783s
+	iters: 19700, epoch: 3 | loss: 0.1037490
+	speed: 0.0876s/iter; left time: 7628.9640s
+	iters: 19800, epoch: 3 | loss: 0.4828124
+	speed: 0.0875s/iter; left time: 7613.2723s
+	iters: 19900, epoch: 3 | loss: 0.1013176
+	speed: 0.0875s/iter; left time: 7605.7749s
+	iters: 20000, epoch: 3 | loss: 0.2837473
+	speed: 0.0876s/iter; left time: 7604.1437s
+	iters: 20100, epoch: 3 | loss: 0.0815636
+	speed: 0.0876s/iter; left time: 7596.7037s
+	iters: 20200, epoch: 3 | loss: 0.1571449
+	speed: 0.0876s/iter; left time: 7588.5987s
+	iters: 20300, epoch: 3 | loss: 0.1317031
+	speed: 0.0875s/iter; left time: 7572.2122s
+	iters: 20400, epoch: 3 | loss: 0.1858615
+	speed: 0.0874s/iter; left time: 7556.8742s
+	iters: 20500, epoch: 3 | loss: 0.1343386
+	speed: 0.0875s/iter; left time: 7549.0035s
+	iters: 20600, epoch: 3 | loss: 0.1591102
+	speed: 0.0874s/iter; left time: 7534.8975s
+	iters: 20700, epoch: 3 | loss: 0.1089964
+	speed: 0.0874s/iter; left time: 7530.3633s
+	iters: 20800, epoch: 3 | loss: 0.0871146
+	speed: 0.0874s/iter; left time: 7521.4548s
+	iters: 20900, epoch: 3 | loss: 0.1141382
+	speed: 0.0874s/iter; left time: 7510.8310s
+	iters: 21000, epoch: 3 | loss: 0.1583132
+	speed: 0.0875s/iter; left time: 7505.5788s
+	iters: 21100, epoch: 3 | loss: 0.1463436
+	speed: 0.0874s/iter; left time: 7495.0585s
+	iters: 21200, epoch: 3 | loss: 0.1350261
+	speed: 0.0874s/iter; left time: 7482.9415s
+	iters: 21300, epoch: 3 | loss: 0.1164935
+	speed: 0.0873s/iter; left time: 7470.2261s
+	iters: 21400, epoch: 3 | loss: 4.8021049
+	speed: 0.0874s/iter; left time: 7464.0458s
+	iters: 21500, epoch: 3 | loss: 0.2768743
+	speed: 0.0874s/iter; left time: 7455.0494s
+	iters: 21600, epoch: 3 | loss: 0.1137831
+	speed: 0.0874s/iter; left time: 7447.3017s
+	iters: 21700, epoch: 3 | loss: 0.0858522
+	speed: 0.0874s/iter; left time: 7437.5244s
+	iters: 21800, epoch: 3 | loss: 0.1420303
+	speed: 0.0879s/iter; left time: 7469.3348s
+	iters: 21900, epoch: 3 | loss: 1.9229881
+	speed: 0.0880s/iter; left time: 7470.8333s
+	iters: 22000, epoch: 3 | loss: 0.1603576
+	speed: 0.0880s/iter; left time: 7464.8302s
+	iters: 22100, epoch: 3 | loss: 0.0987304
+	speed: 0.0880s/iter; left time: 7457.3951s
+	iters: 22200, epoch: 3 | loss: 0.1147553
+	speed: 0.0880s/iter; left time: 7447.3721s
+	iters: 22300, epoch: 3 | loss: 0.1293148
+	speed: 0.0880s/iter; left time: 7437.7822s
+	iters: 22400, epoch: 3 | loss: 0.1102676
+	speed: 0.0880s/iter; left time: 7426.8406s
+	iters: 22500, epoch: 3 | loss: 0.1097883
+	speed: 0.0875s/iter; left time: 7374.7221s
+	iters: 22600, epoch: 3 | loss: 0.1687972
+	speed: 0.0873s/iter; left time: 7355.1053s
+	iters: 22700, epoch: 3 | loss: 0.1469389
+	speed: 0.0873s/iter; left time: 7344.8111s
+	iters: 22800, epoch: 3 | loss: 0.1065032
+	speed: 0.0874s/iter; left time: 7341.3072s
+	iters: 22900, epoch: 3 | loss: 0.1159692
+	speed: 0.0873s/iter; left time: 7322.9315s
+	iters: 23000, epoch: 3 | loss: 0.1277330
+	speed: 0.0874s/iter; left time: 7324.2112s
+	iters: 23100, epoch: 3 | loss: 0.1255232
+	speed: 0.0873s/iter; left time: 7312.9635s
+	iters: 23200, epoch: 3 | loss: 0.1281174
+	speed: 0.0875s/iter; left time: 7314.6039s
+	iters: 23300, epoch: 3 | loss: 0.1135586
+	speed: 0.0875s/iter; left time: 7310.1613s
+	iters: 23400, epoch: 3 | loss: 0.1248188
+	speed: 0.0874s/iter; left time: 7294.9598s
+	iters: 23500, epoch: 3 | loss: 0.2888376
+	speed: 0.0875s/iter; left time: 7291.0469s
+	iters: 23600, epoch: 3 | loss: 0.1149765
+	speed: 0.0876s/iter; left time: 7287.4632s
+	iters: 23700, epoch: 3 | loss: 0.1313699
+	speed: 0.0875s/iter; left time: 7276.0819s
+	iters: 23800, epoch: 3 | loss: 0.1611418
+	speed: 0.0875s/iter; left time: 7264.7831s
+	iters: 23900, epoch: 3 | loss: 0.1330450
+	speed: 0.0874s/iter; left time: 7249.3517s
+	iters: 24000, epoch: 3 | loss: 0.1975797
+	speed: 0.0875s/iter; left time: 7243.0366s
+	iters: 24100, epoch: 3 | loss: 0.1131305
+	speed: 0.0874s/iter; left time: 7231.7725s
+	iters: 24200, epoch: 3 | loss: 0.1254654
+	speed: 0.0874s/iter; left time: 7217.3277s
+	iters: 24300, epoch: 3 | loss: 0.1268887
+	speed: 0.0873s/iter; left time: 7206.1607s
+	iters: 24400, epoch: 3 | loss: 0.2020006
+	speed: 0.0874s/iter; left time: 7200.3370s
+	iters: 24500, epoch: 3 | loss: 0.4917086
+	speed: 0.0874s/iter; left time: 7194.5805s
+	iters: 24600, epoch: 3 | loss: 0.1274809
+	speed: 0.0874s/iter; left time: 7190.0060s
+	iters: 24700, epoch: 3 | loss: 0.1471815
+	speed: 0.0875s/iter; left time: 7182.6490s
+	iters: 24800, epoch: 3 | loss: 0.1462755
+	speed: 0.0875s/iter; left time: 7177.3474s
+	iters: 24900, epoch: 3 | loss: 0.1195787
+	speed: 0.0875s/iter; left time: 7170.2223s
+	iters: 25000, epoch: 3 | loss: 0.1162790
+	speed: 0.0874s/iter; left time: 7149.7401s
+	iters: 25100, epoch: 3 | loss: 0.0980352
+	speed: 0.0874s/iter; left time: 7145.7362s
+	iters: 25200, epoch: 3 | loss: 0.1259579
+	speed: 0.0875s/iter; left time: 7141.5874s
+	iters: 25300, epoch: 3 | loss: 0.1811763
+	speed: 0.0874s/iter; left time: 7127.4836s
+	iters: 25400, epoch: 3 | loss: 0.1142963
+	speed: 0.0875s/iter; left time: 7126.4125s
+	iters: 25500, epoch: 3 | loss: 0.1464336
+	speed: 0.0877s/iter; left time: 7130.8224s
+	iters: 25600, epoch: 3 | loss: 0.1024525
+	speed: 0.0879s/iter; left time: 7137.3473s
+	iters: 25700, epoch: 3 | loss: 0.4433881
+	speed: 0.0879s/iter; left time: 7134.4697s
+	iters: 25800, epoch: 3 | loss: 0.1785310
+	speed: 0.0879s/iter; left time: 7124.4028s
+	iters: 25900, epoch: 3 | loss: 0.1443034
+	speed: 0.0879s/iter; left time: 7113.5942s
+	iters: 26000, epoch: 3 | loss: 0.0771430
+	speed: 0.0880s/iter; left time: 7110.0213s
+	iters: 26100, epoch: 3 | loss: 0.1207629
+	speed: 0.0880s/iter; left time: 7100.0179s
+	iters: 26200, epoch: 3 | loss: 0.1429649
+	speed: 0.0879s/iter; left time: 7087.8067s
+	iters: 26300, epoch: 3 | loss: 0.1079446
+	speed: 0.0879s/iter; left time: 7076.4764s
+	iters: 26400, epoch: 3 | loss: 0.1481663
+	speed: 0.0874s/iter; left time: 7027.8771s
+	iters: 26500, epoch: 3 | loss: 0.1599219
+	speed: 0.0875s/iter; left time: 7028.8744s
+	iters: 26600, epoch: 3 | loss: 0.0714723
+	speed: 0.0874s/iter; left time: 7014.3687s
+	iters: 26700, epoch: 3 | loss: 1.1632330
+	speed: 0.0875s/iter; left time: 7008.6587s
+	iters: 26800, epoch: 3 | loss: 0.1094629
+	speed: 0.0875s/iter; left time: 7000.6189s
+	iters: 26900, epoch: 3 | loss: 0.1404023
+	speed: 0.0875s/iter; left time: 6991.1081s
+	iters: 27000, epoch: 3 | loss: 0.1095600
+	speed: 0.0876s/iter; left time: 6990.0435s
+	iters: 27100, epoch: 3 | loss: 0.1754098
+	speed: 0.0875s/iter; left time: 6979.3959s
+	iters: 27200, epoch: 3 | loss: 0.0749295
+	speed: 0.0875s/iter; left time: 6969.1810s
+	iters: 27300, epoch: 3 | loss: 0.1274279
+	speed: 0.0877s/iter; left time: 6974.1431s
+	iters: 27400, epoch: 3 | loss: 0.0985538
+	speed: 0.0877s/iter; left time: 6962.1244s
+	iters: 27500, epoch: 3 | loss: 0.8284165
+	speed: 0.0876s/iter; left time: 6945.5240s
+	iters: 27600, epoch: 3 | loss: 0.1239433
+	speed: 0.0875s/iter; left time: 6930.9251s
+	iters: 27700, epoch: 3 | loss: 0.1194152
+	speed: 0.0875s/iter; left time: 6919.4667s
+	iters: 27800, epoch: 3 | loss: 0.1474434
+	speed: 0.0874s/iter; left time: 6909.0549s
+	iters: 27900, epoch: 3 | loss: 0.0882528
+	speed: 0.0875s/iter; left time: 6907.9697s
+	iters: 28000, epoch: 3 | loss: 0.1492320
+	speed: 0.0879s/iter; left time: 6926.9718s
+	iters: 28100, epoch: 3 | loss: 0.1353855
+	speed: 0.0879s/iter; left time: 6921.4534s
+	iters: 28200, epoch: 3 | loss: 0.2634059
+	speed: 0.0879s/iter; left time: 6909.2739s
+	iters: 28300, epoch: 3 | loss: 0.0666848
+	speed: 0.0879s/iter; left time: 6900.1555s
+	iters: 28400, epoch: 3 | loss: 0.1123562
+	speed: 0.0880s/iter; left time: 6899.7142s
+	iters: 28500, epoch: 3 | loss: 0.1361916
+	speed: 0.0880s/iter; left time: 6892.0301s
+	iters: 28600, epoch: 3 | loss: 0.2564455
+	speed: 0.0880s/iter; left time: 6879.7919s
+	iters: 28700, epoch: 3 | loss: 0.1010604
+	speed: 0.0880s/iter; left time: 6876.9334s
+	iters: 28800, epoch: 3 | loss: 0.1119351
+	speed: 0.0880s/iter; left time: 6863.4911s
+	iters: 28900, epoch: 3 | loss: 0.1441098
+	speed: 0.0879s/iter; left time: 6848.7246s
+	iters: 29000, epoch: 3 | loss: 0.1025984
+	speed: 0.0878s/iter; left time: 6833.9038s
+	iters: 29100, epoch: 3 | loss: 0.1288501
+	speed: 0.0878s/iter; left time: 6826.7013s
+	iters: 29200, epoch: 3 | loss: 0.1273852
+	speed: 0.0879s/iter; left time: 6819.8941s
+	iters: 29300, epoch: 3 | loss: 0.1155346
+	speed: 0.0876s/iter; left time: 6791.6789s
+	iters: 29400, epoch: 3 | loss: 0.0983932
+	speed: 0.0873s/iter; left time: 6759.3127s
+	iters: 29500, epoch: 3 | loss: 0.1056577
+	speed: 0.0874s/iter; left time: 6757.5800s
+	iters: 29600, epoch: 3 | loss: 0.1008179
+	speed: 0.0874s/iter; left time: 6752.8007s
+	iters: 29700, epoch: 3 | loss: 0.1116404
+	speed: 0.0875s/iter; left time: 6744.8533s
+	iters: 29800, epoch: 3 | loss: 0.1269898
+	speed: 0.0875s/iter; left time: 6737.8669s
+	iters: 29900, epoch: 3 | loss: 0.1989981
+	speed: 0.0874s/iter; left time: 6726.4846s
+	iters: 30000, epoch: 3 | loss: 0.1337138
+	speed: 0.0874s/iter; left time: 6717.5345s
+	iters: 30100, epoch: 3 | loss: 0.2654872
+	speed: 0.0875s/iter; left time: 6715.5112s
+	iters: 30200, epoch: 3 | loss: 0.1903709
+	speed: 0.0878s/iter; left time: 6729.5475s
+	iters: 30300, epoch: 3 | loss: 0.1339704
+	speed: 0.0881s/iter; left time: 6738.5184s
+	iters: 30400, epoch: 3 | loss: 0.1062925
+	speed: 0.0880s/iter; left time: 6722.1901s
+	iters: 30500, epoch: 3 | loss: 0.7048905
+	speed: 0.0879s/iter; left time: 6710.1127s
+	iters: 30600, epoch: 3 | loss: 0.3969516
+	speed: 0.0880s/iter; left time: 6705.6222s
+	iters: 30700, epoch: 3 | loss: 0.1174164
+	speed: 0.0880s/iter; left time: 6696.9926s
+	iters: 30800, epoch: 3 | loss: 0.0959913
+	speed: 0.0879s/iter; left time: 6682.7439s
+	iters: 30900, epoch: 3 | loss: 0.0919887
+	speed: 0.0879s/iter; left time: 6670.8251s
+	iters: 31000, epoch: 3 | loss: 0.0898169
+	speed: 0.0878s/iter; left time: 6659.4938s
+	iters: 31100, epoch: 3 | loss: 0.2168823
+	speed: 0.0876s/iter; left time: 6635.3360s
+	iters: 31200, epoch: 3 | loss: 0.0945225
+	speed: 0.0876s/iter; left time: 6624.9343s
+	iters: 31300, epoch: 3 | loss: 0.1081965
+	speed: 0.0874s/iter; left time: 6600.3236s
+	iters: 31400, epoch: 3 | loss: 0.1136806
+	speed: 0.0874s/iter; left time: 6593.2764s
+	iters: 31500, epoch: 3 | loss: 0.1510198
+	speed: 0.0875s/iter; left time: 6590.9327s
+	iters: 31600, epoch: 3 | loss: 0.1368360
+	speed: 0.0874s/iter; left time: 6577.7831s
+	iters: 31700, epoch: 3 | loss: 0.2649373
+	speed: 0.0875s/iter; left time: 6573.1408s
+	iters: 31800, epoch: 3 | loss: 0.1029562
+	speed: 0.0874s/iter; left time: 6558.1688s
+	iters: 31900, epoch: 3 | loss: 0.0939247
+	speed: 0.0876s/iter; left time: 6561.3586s
+	iters: 32000, epoch: 3 | loss: 0.6231624
+	speed: 0.0875s/iter; left time: 6550.5024s
+	iters: 32100, epoch: 3 | loss: 0.1395730
+	speed: 0.0875s/iter; left time: 6537.0772s
+	iters: 32200, epoch: 3 | loss: 0.1049718
+	speed: 0.0875s/iter; left time: 6530.0877s
+	iters: 32300, epoch: 3 | loss: 0.1567393
+	speed: 0.0875s/iter; left time: 6523.5125s
+	iters: 32400, epoch: 3 | loss: 0.1282995
+	speed: 0.0877s/iter; left time: 6524.5109s
+	iters: 32500, epoch: 3 | loss: 0.1001414
+	speed: 0.0877s/iter; left time: 6516.3748s
+	iters: 32600, epoch: 3 | loss: 0.2077740
+	speed: 0.0876s/iter; left time: 6504.1024s
+	iters: 32700, epoch: 3 | loss: 2.8262401
+	speed: 0.0876s/iter; left time: 6494.1541s
+	iters: 32800, epoch: 3 | loss: 0.1366922
+	speed: 0.0876s/iter; left time: 6486.2556s
+	iters: 32900, epoch: 3 | loss: 0.1017243
+	speed: 0.0877s/iter; left time: 6484.8381s
+	iters: 33000, epoch: 3 | loss: 0.1611262
+	speed: 0.0875s/iter; left time: 6461.1615s
+	iters: 33100, epoch: 3 | loss: 0.1840117
+	speed: 0.0875s/iter; left time: 6449.5666s
+	iters: 33200, epoch: 3 | loss: 0.0951818
+	speed: 0.0874s/iter; left time: 6436.5852s
+	iters: 33300, epoch: 3 | loss: 0.0889702
+	speed: 0.0875s/iter; left time: 6429.7111s
+	iters: 33400, epoch: 3 | loss: 0.0673661
+	speed: 0.0875s/iter; left time: 6422.0116s
+	iters: 33500, epoch: 3 | loss: 0.1694827
+	speed: 0.0875s/iter; left time: 6416.6106s
+	iters: 33600, epoch: 3 | loss: 0.0891991
+	speed: 0.0879s/iter; left time: 6436.3828s
+	iters: 33700, epoch: 3 | loss: 0.1193841
+	speed: 0.0879s/iter; left time: 6425.3833s
+	iters: 33800, epoch: 3 | loss: 0.1743711
+	speed: 0.0880s/iter; left time: 6423.0043s
+	iters: 33900, epoch: 3 | loss: 0.1685650
+	speed: 0.0879s/iter; left time: 6412.7123s
+	iters: 34000, epoch: 3 | loss: 0.1049013
+	speed: 0.0879s/iter; left time: 6399.5075s
+	iters: 34100, epoch: 3 | loss: 0.1284243
+	speed: 0.0879s/iter; left time: 6395.6132s
+	iters: 34200, epoch: 3 | loss: 0.1103801
+	speed: 0.0875s/iter; left time: 6356.0380s
+	iters: 34300, epoch: 3 | loss: 0.8167683
+	speed: 0.0874s/iter; left time: 6336.8883s
+	iters: 34400, epoch: 3 | loss: 0.1326370
+	speed: 0.0875s/iter; left time: 6333.3506s
+	iters: 34500, epoch: 3 | loss: 0.0950898
+	speed: 0.0874s/iter; left time: 6318.4250s
+	iters: 34600, epoch: 3 | loss: 0.1535478
+	speed: 0.0874s/iter; left time: 6309.0503s
+	iters: 34700, epoch: 3 | loss: 0.0983515
+	speed: 0.0874s/iter; left time: 6302.7774s
+	iters: 34800, epoch: 3 | loss: 0.1038260
+	speed: 0.0873s/iter; left time: 6287.3942s
+	iters: 34900, epoch: 3 | loss: 0.1320902
+	speed: 0.0874s/iter; left time: 6285.3996s
+	iters: 35000, epoch: 3 | loss: 0.1262501
+	speed: 0.0874s/iter; left time: 6279.2634s
+	iters: 35100, epoch: 3 | loss: 0.1013747
+	speed: 0.0874s/iter; left time: 6265.4927s
+	iters: 35200, epoch: 3 | loss: 0.1376595
+	speed: 0.0874s/iter; left time: 6262.1196s
+	iters: 35300, epoch: 3 | loss: 0.0986647
+	speed: 0.0874s/iter; left time: 6249.9606s
+	iters: 35400, epoch: 3 | loss: 0.1742942
+	speed: 0.0873s/iter; left time: 6238.4521s
+	iters: 35500, epoch: 3 | loss: 0.0868742
+	speed: 0.0874s/iter; left time: 6233.3877s
+	iters: 35600, epoch: 3 | loss: 0.1021580
+	speed: 0.0914s/iter; left time: 6506.9478s
+Epoch: 3 cost time: 3121.77147769928
+Epoch: 3, Steps: 35607 | Train Loss: 0.1990055 Vali Loss: 0.1456048 Test Loss: 0.1610473
+Validation loss decreased (0.175861 --> 0.145605).  Saving model ...
+Updating learning rate to 0.0001
+	iters: 100, epoch: 4 | loss: 0.1291806
+	speed: 6.1546s/iter; left time: 437684.9391s
+	iters: 200, epoch: 4 | loss: 0.1023257
+	speed: 0.0879s/iter; left time: 6241.3628s
+	iters: 300, epoch: 4 | loss: 0.1586449
+	speed: 0.0877s/iter; left time: 6217.0896s
+	iters: 400, epoch: 4 | loss: 0.1047616
+	speed: 0.0876s/iter; left time: 6206.2075s
+	iters: 500, epoch: 4 | loss: 0.1199275
+	speed: 0.0875s/iter; left time: 6187.7491s
+	iters: 600, epoch: 4 | loss: 0.0754336
+	speed: 0.0874s/iter; left time: 6171.6879s
+	iters: 700, epoch: 4 | loss: 0.1081317
+	speed: 0.0873s/iter; left time: 6153.2753s
+	iters: 800, epoch: 4 | loss: 0.1075600
+	speed: 0.0873s/iter; left time: 6145.8418s
+	iters: 900, epoch: 4 | loss: 0.2679047
+	speed: 0.0874s/iter; left time: 6146.4175s
+	iters: 1000, epoch: 4 | loss: 0.0988360
+	speed: 0.0873s/iter; left time: 6131.4066s
+	iters: 1100, epoch: 4 | loss: 0.1504515
+	speed: 0.0877s/iter; left time: 6146.2888s
+	iters: 1200, epoch: 4 | loss: 0.0594470
+	speed: 0.0878s/iter; left time: 6146.2259s
+	iters: 1300, epoch: 4 | loss: 0.1526322
+	speed: 0.0878s/iter; left time: 6138.7388s
+	iters: 1400, epoch: 4 | loss: 0.1614099
+	speed: 0.0879s/iter; left time: 6136.7683s
+	iters: 1500, epoch: 4 | loss: 0.1057528
+	speed: 0.0879s/iter; left time: 6127.0577s
+	iters: 1600, epoch: 4 | loss: 0.2125155
+	speed: 0.0880s/iter; left time: 6123.8162s
+	iters: 1700, epoch: 4 | loss: 0.1133063
+	speed: 0.0879s/iter; left time: 6112.8245s
+	iters: 1800, epoch: 4 | loss: 0.1316002
+	speed: 0.0874s/iter; left time: 6069.7581s
+	iters: 1900, epoch: 4 | loss: 0.1024147
+	speed: 0.0875s/iter; left time: 6066.8647s
+	iters: 2000, epoch: 4 | loss: 0.1510744
+	speed: 0.0875s/iter; left time: 6056.7364s
+	iters: 2100, epoch: 4 | loss: 0.1195287
+	speed: 0.0874s/iter; left time: 6039.3046s
+	iters: 2200, epoch: 4 | loss: 0.1067666
+	speed: 0.0875s/iter; left time: 6035.7572s
+	iters: 2300, epoch: 4 | loss: 0.1008917
+	speed: 0.0874s/iter; left time: 6026.2381s
+	iters: 2400, epoch: 4 | loss: 0.1412964
+	speed: 0.0874s/iter; left time: 6011.2724s
+	iters: 2500, epoch: 4 | loss: 0.1974969
+	speed: 0.0874s/iter; left time: 6007.8632s
+	iters: 2600, epoch: 4 | loss: 0.1089622
+	speed: 0.0874s/iter; left time: 5997.1460s
+	iters: 2700, epoch: 4 | loss: 0.1177185
+	speed: 0.0874s/iter; left time: 5987.7953s
+	iters: 2800, epoch: 4 | loss: 0.1443383
+	speed: 0.0874s/iter; left time: 5977.8746s
+	iters: 2900, epoch: 4 | loss: 0.1414894
+	speed: 0.0874s/iter; left time: 5970.9963s
+	iters: 3000, epoch: 4 | loss: 0.1374481
+	speed: 0.0876s/iter; left time: 5973.1471s
+	iters: 3100, epoch: 4 | loss: 0.1056309
+	speed: 0.0875s/iter; left time: 5961.1174s
+	iters: 3200, epoch: 4 | loss: 0.2760654
+	speed: 0.0875s/iter; left time: 5950.0032s
+	iters: 3300, epoch: 4 | loss: 0.1096768
+	speed: 0.0875s/iter; left time: 5942.8842s
+	iters: 3400, epoch: 4 | loss: 0.0813851
+	speed: 0.0874s/iter; left time: 5927.6520s
+	iters: 3500, epoch: 4 | loss: 0.1429432
+	speed: 0.0874s/iter; left time: 5917.1804s
+	iters: 3600, epoch: 4 | loss: 0.0760716
+	speed: 0.0874s/iter; left time: 5908.0800s
+	iters: 3700, epoch: 4 | loss: 0.1083709
+	speed: 0.0874s/iter; left time: 5897.8073s
+	iters: 3800, epoch: 4 | loss: 0.1017241
+	speed: 0.0874s/iter; left time: 5889.9878s
+	iters: 3900, epoch: 4 | loss: 0.1251360
+	speed: 0.0875s/iter; left time: 5887.5181s
+	iters: 4000, epoch: 4 | loss: 3.4681392
+	speed: 0.0879s/iter; left time: 5910.5109s
+	iters: 4100, epoch: 4 | loss: 0.0605021
+	speed: 0.0879s/iter; left time: 5900.1482s
+	iters: 4200, epoch: 4 | loss: 0.1653229
+	speed: 0.0879s/iter; left time: 5891.8785s
+	iters: 4300, epoch: 4 | loss: 0.6288816
+	speed: 0.0879s/iter; left time: 5881.6780s
+	iters: 4400, epoch: 4 | loss: 0.1107998
+	speed: 0.0880s/iter; left time: 5878.2014s
+	iters: 4500, epoch: 4 | loss: 0.7006407
+	speed: 0.0879s/iter; left time: 5865.9095s
+	iters: 4600, epoch: 4 | loss: 0.1437692
+	speed: 0.0878s/iter; left time: 5851.6239s
+	iters: 4700, epoch: 4 | loss: 0.1428567
+	speed: 0.0879s/iter; left time: 5847.7551s
+	iters: 4800, epoch: 4 | loss: 0.0916096
+	speed: 0.0874s/iter; left time: 5807.3825s
+	iters: 4900, epoch: 4 | loss: 0.1213968
+	speed: 0.0874s/iter; left time: 5796.7068s
+	iters: 5000, epoch: 4 | loss: 0.1268695
+	speed: 0.0874s/iter; left time: 5787.5273s
+	iters: 5100, epoch: 4 | loss: 0.1633684
+	speed: 0.0873s/iter; left time: 5774.1389s
+	iters: 5200, epoch: 4 | loss: 0.0966642
+	speed: 0.0874s/iter; left time: 5771.8423s
+	iters: 5300, epoch: 4 | loss: 0.1183133
+	speed: 0.0874s/iter; left time: 5759.8426s
+	iters: 5400, epoch: 4 | loss: 0.1405027
+	speed: 0.0875s/iter; left time: 5757.6171s
+	iters: 5500, epoch: 4 | loss: 0.1620788
+	speed: 0.0875s/iter; left time: 5752.9505s
+	iters: 5600, epoch: 4 | loss: 0.1629696
+	speed: 0.0876s/iter; left time: 5745.0578s
+	iters: 5700, epoch: 4 | loss: 0.1122080
+	speed: 0.0875s/iter; left time: 5734.8338s
+	iters: 5800, epoch: 4 | loss: 0.0704416
+	speed: 0.0875s/iter; left time: 5724.8412s
+	iters: 5900, epoch: 4 | loss: 0.6816246
+	speed: 0.0876s/iter; left time: 5718.8159s
+	iters: 6000, epoch: 4 | loss: 0.1536446
+	speed: 0.0876s/iter; left time: 5712.5048s
+	iters: 6100, epoch: 4 | loss: 0.1001190
+	speed: 0.0879s/iter; left time: 5721.3450s
+	iters: 6200, epoch: 4 | loss: 0.0936782
+	speed: 0.0879s/iter; left time: 5715.4819s
+	iters: 6300, epoch: 4 | loss: 0.1023186
+	speed: 0.0879s/iter; left time: 5707.7229s
+	iters: 6400, epoch: 4 | loss: 0.1559476
+	speed: 0.0879s/iter; left time: 5696.1408s
+	iters: 6500, epoch: 4 | loss: 0.1040841
+	speed: 0.0879s/iter; left time: 5687.7390s
+	iters: 6600, epoch: 4 | loss: 0.1241550
+	speed: 0.0880s/iter; left time: 5683.4457s
+	iters: 6700, epoch: 4 | loss: 0.1610735
+	speed: 0.0879s/iter; left time: 5673.9073s
+	iters: 6800, epoch: 4 | loss: 0.1021565
+	speed: 0.0880s/iter; left time: 5666.8501s
+	iters: 6900, epoch: 4 | loss: 0.1358988
+	speed: 0.0878s/iter; left time: 5645.8681s
+	iters: 7000, epoch: 4 | loss: 0.0844476
+	speed: 0.0875s/iter; left time: 5618.9255s
+	iters: 7100, epoch: 4 | loss: 0.1257355
+	speed: 0.0875s/iter; left time: 5609.4911s
+	iters: 7200, epoch: 4 | loss: 1.9457917
+	speed: 0.0875s/iter; left time: 5599.7899s
+	iters: 7300, epoch: 4 | loss: 0.1414282
+	speed: 0.0874s/iter; left time: 5585.7158s
+	iters: 7400, epoch: 4 | loss: 0.1535438
+	speed: 0.0875s/iter; left time: 5583.5181s
+	iters: 7500, epoch: 4 | loss: 0.1103969
+	speed: 0.0876s/iter; left time: 5578.3273s
+	iters: 7600, epoch: 4 | loss: 0.1057708
+	speed: 0.0877s/iter; left time: 5579.4206s
+	iters: 7700, epoch: 4 | loss: 0.1514125
+	speed: 0.0877s/iter; left time: 5572.9622s
+	iters: 7800, epoch: 4 | loss: 0.1216430
+	speed: 0.0875s/iter; left time: 5549.4369s
+	iters: 7900, epoch: 4 | loss: 0.1056155
+	speed: 0.0876s/iter; left time: 5546.3707s
+	iters: 8000, epoch: 4 | loss: 0.1582430
+	speed: 0.0876s/iter; left time: 5535.4727s
+	iters: 8100, epoch: 4 | loss: 0.0900947
+	speed: 0.0876s/iter; left time: 5527.0774s
+	iters: 8200, epoch: 4 | loss: 0.1259665
+	speed: 0.0875s/iter; left time: 5513.2369s
+	iters: 8300, epoch: 4 | loss: 0.0903715
+	speed: 0.0874s/iter; left time: 5497.0259s
+	iters: 8400, epoch: 4 | loss: 0.1363029
+	speed: 0.0878s/iter; left time: 5515.1661s
+	iters: 8500, epoch: 4 | loss: 0.0955341
+	speed: 0.0879s/iter; left time: 5509.6451s
+	iters: 8600, epoch: 4 | loss: 0.1990192
+	speed: 0.0878s/iter; left time: 5496.0290s
+	iters: 8700, epoch: 4 | loss: 0.1363462
+	speed: 0.0880s/iter; left time: 5498.4536s
+	iters: 8800, epoch: 4 | loss: 0.1383999
+	speed: 0.0879s/iter; left time: 5484.9914s
+	iters: 8900, epoch: 4 | loss: 0.1321628
+	speed: 0.0879s/iter; left time: 5476.0408s
+	iters: 9000, epoch: 4 | loss: 0.1187024
+	speed: 0.0880s/iter; left time: 5471.8833s
+	iters: 9100, epoch: 4 | loss: 0.1137249
+	speed: 0.0880s/iter; left time: 5464.6347s
+	iters: 9200, epoch: 4 | loss: 0.1180323
+	speed: 0.0880s/iter; left time: 5455.1472s
+	iters: 9300, epoch: 4 | loss: 0.0793970
+	speed: 0.0879s/iter; left time: 5443.0639s
+	iters: 9400, epoch: 4 | loss: 0.1773038
+	speed: 0.0875s/iter; left time: 5410.7499s
+	iters: 9500, epoch: 4 | loss: 0.1020925
+	speed: 0.0875s/iter; left time: 5400.5897s
+	iters: 9600, epoch: 4 | loss: 0.1220624
+	speed: 0.0875s/iter; left time: 5389.6958s
+	iters: 9700, epoch: 4 | loss: 0.1162780
+	speed: 0.0875s/iter; left time: 5379.8269s
+	iters: 9800, epoch: 4 | loss: 0.3236541
+	speed: 0.0875s/iter; left time: 5372.7206s
+	iters: 9900, epoch: 4 | loss: 0.1313084
+	speed: 0.0875s/iter; left time: 5367.0889s
+	iters: 10000, epoch: 4 | loss: 0.0975693
+	speed: 0.0875s/iter; left time: 5355.2109s
+	iters: 10100, epoch: 4 | loss: 0.1417087
+	speed: 0.0875s/iter; left time: 5346.2099s
+	iters: 10200, epoch: 4 | loss: 0.1100541
+	speed: 0.0875s/iter; left time: 5335.8497s
+	iters: 10300, epoch: 4 | loss: 0.1678863
+	speed: 0.0875s/iter; left time: 5331.8972s
+	iters: 10400, epoch: 4 | loss: 0.1477877
+	speed: 0.0875s/iter; left time: 5322.3846s
+	iters: 10500, epoch: 4 | loss: 0.1621777
+	speed: 0.0878s/iter; left time: 5330.7906s
+	iters: 10600, epoch: 4 | loss: 0.1383267
+	speed: 0.0878s/iter; left time: 5324.6583s
+	iters: 10700, epoch: 4 | loss: 7.3172603
+	speed: 0.0876s/iter; left time: 5301.1126s
+	iters: 10800, epoch: 4 | loss: 0.1395761
+	speed: 0.0875s/iter; left time: 5283.3271s
+	iters: 10900, epoch: 4 | loss: 0.0876989
+	speed: 0.0875s/iter; left time: 5277.1256s
+	iters: 11000, epoch: 4 | loss: 0.1491101
+	speed: 0.0875s/iter; left time: 5265.9435s
+	iters: 11100, epoch: 4 | loss: 0.1151079
+	speed: 0.0875s/iter; left time: 5257.0793s
+	iters: 11200, epoch: 4 | loss: 0.1248709
+	speed: 0.0874s/iter; left time: 5244.8325s
+	iters: 11300, epoch: 4 | loss: 0.1502671
+	speed: 0.0874s/iter; left time: 5234.1980s
+	iters: 11400, epoch: 4 | loss: 0.1441952
+	speed: 0.0874s/iter; left time: 5226.9890s
+	iters: 11500, epoch: 4 | loss: 0.1136087
+	speed: 0.0875s/iter; left time: 5226.7083s
+	iters: 11600, epoch: 4 | loss: 0.1534751
+	speed: 0.0874s/iter; left time: 5208.4420s
+	iters: 11700, epoch: 4 | loss: 0.1172073
+	speed: 0.0876s/iter; left time: 5212.0495s
+	iters: 11800, epoch: 4 | loss: 0.1107313
+	speed: 0.0875s/iter; left time: 5201.0164s
+	iters: 11900, epoch: 4 | loss: 0.1204271
+	speed: 0.0875s/iter; left time: 5190.0351s
+	iters: 12000, epoch: 4 | loss: 0.1233713
+	speed: 0.0875s/iter; left time: 5183.5224s
+	iters: 12100, epoch: 4 | loss: 0.0824271
+	speed: 0.0875s/iter; left time: 5172.8758s
+	iters: 12200, epoch: 4 | loss: 0.1101181
+	speed: 0.0876s/iter; left time: 5169.6970s
+	iters: 12300, epoch: 4 | loss: 0.1450318
+	speed: 0.0875s/iter; left time: 5157.6740s
+	iters: 12400, epoch: 4 | loss: 0.4615816
+	speed: 0.0876s/iter; left time: 5149.8648s
+	iters: 12500, epoch: 4 | loss: 0.1755688
+	speed: 0.0876s/iter; left time: 5143.3592s
+	iters: 12600, epoch: 4 | loss: 0.1061711
+	speed: 0.0876s/iter; left time: 5134.9418s
+	iters: 12700, epoch: 4 | loss: 0.1662182
+	speed: 0.0875s/iter; left time: 5121.5209s
+	iters: 12800, epoch: 4 | loss: 0.0946206
+	speed: 0.0876s/iter; left time: 5115.4699s
+	iters: 12900, epoch: 4 | loss: 0.1154616
+	speed: 0.0875s/iter; left time: 5103.6482s
+	iters: 13000, epoch: 4 | loss: 0.1339459
+	speed: 0.0875s/iter; left time: 5095.9115s
+	iters: 13100, epoch: 4 | loss: 0.1011580
+	speed: 0.0875s/iter; left time: 5086.6458s
+	iters: 13200, epoch: 4 | loss: 0.3021176
+	speed: 0.0874s/iter; left time: 5073.4102s
+	iters: 13300, epoch: 4 | loss: 0.1031154
+	speed: 0.0875s/iter; left time: 5066.8388s
+	iters: 13400, epoch: 4 | loss: 0.0850162
+	speed: 0.0876s/iter; left time: 5062.1414s
+	iters: 13500, epoch: 4 | loss: 0.0872197
+	speed: 0.0874s/iter; left time: 5046.3853s
+	iters: 13600, epoch: 4 | loss: 0.1760329
+	speed: 0.0875s/iter; left time: 5040.9008s
+	iters: 13700, epoch: 4 | loss: 0.1121266
+	speed: 0.0875s/iter; left time: 5031.0928s
+	iters: 13800, epoch: 4 | loss: 0.2075834
+	speed: 0.0875s/iter; left time: 5024.5631s
+	iters: 13900, epoch: 4 | loss: 0.1016294
+	speed: 0.0875s/iter; left time: 5015.3491s
+	iters: 14000, epoch: 4 | loss: 0.1209719
+	speed: 0.0875s/iter; left time: 5008.9765s
+	iters: 14100, epoch: 4 | loss: 0.1193049
+	speed: 0.0875s/iter; left time: 4997.0457s
+	iters: 14200, epoch: 4 | loss: 0.1629774
+	speed: 0.0876s/iter; left time: 4991.7959s
+	iters: 14300, epoch: 4 | loss: 0.1331853
+	speed: 0.0875s/iter; left time: 4982.6601s
+	iters: 14400, epoch: 4 | loss: 0.0881749
+	speed: 0.0875s/iter; left time: 4971.0371s
+	iters: 14500, epoch: 4 | loss: 0.1493794
+	speed: 0.0875s/iter; left time: 4963.0644s
+	iters: 14600, epoch: 4 | loss: 0.1647470
+	speed: 0.0875s/iter; left time: 4951.0777s
+	iters: 14700, epoch: 4 | loss: 0.1124405
+	speed: 0.0875s/iter; left time: 4945.8152s
+	iters: 14800, epoch: 4 | loss: 0.1544514
+	speed: 0.0875s/iter; left time: 4934.9566s
+	iters: 14900, epoch: 4 | loss: 0.0941981
+	speed: 0.0875s/iter; left time: 4925.6030s
+	iters: 15000, epoch: 4 | loss: 0.1747291
+	speed: 0.0876s/iter; left time: 4922.8733s
+	iters: 15100, epoch: 4 | loss: 0.1290410
+	speed: 0.0876s/iter; left time: 4916.8816s
+	iters: 15200, epoch: 4 | loss: 0.1989858
+	speed: 0.0876s/iter; left time: 4904.2861s
+	iters: 15300, epoch: 4 | loss: 0.0978043
+	speed: 0.0875s/iter; left time: 4891.0351s
+	iters: 15400, epoch: 4 | loss: 0.0918729
+	speed: 0.0875s/iter; left time: 4883.2022s
+	iters: 15500, epoch: 4 | loss: 0.1401584
+	speed: 0.0876s/iter; left time: 4879.7764s
+	iters: 15600, epoch: 4 | loss: 0.0856763
+	speed: 0.0875s/iter; left time: 4865.0044s
+	iters: 15700, epoch: 4 | loss: 0.1523951
+	speed: 0.0875s/iter; left time: 4856.0487s
+	iters: 15800, epoch: 4 | loss: 4.8326287
+	speed: 0.0875s/iter; left time: 4848.3448s
+	iters: 15900, epoch: 4 | loss: 2.6476581
+	speed: 0.0875s/iter; left time: 4837.3020s
+	iters: 16000, epoch: 4 | loss: 0.0983451
+	speed: 0.0874s/iter; left time: 4827.8429s
+	iters: 16100, epoch: 4 | loss: 0.1200279
+	speed: 0.0874s/iter; left time: 4819.4300s
+	iters: 16200, epoch: 4 | loss: 0.1286612
+	speed: 0.0874s/iter; left time: 4808.5833s
+	iters: 16300, epoch: 4 | loss: 0.0932745
+	speed: 0.0874s/iter; left time: 4800.1383s
+	iters: 16400, epoch: 4 | loss: 0.1094252
+	speed: 0.0874s/iter; left time: 4790.2012s
+	iters: 16500, epoch: 4 | loss: 0.1098759
+	speed: 0.0874s/iter; left time: 4779.4656s
+	iters: 16600, epoch: 4 | loss: 0.0973217
+	speed: 0.0875s/iter; left time: 4778.5608s
+	iters: 16700, epoch: 4 | loss: 0.2290452
+	speed: 0.0874s/iter; left time: 4766.1239s
+	iters: 16800, epoch: 4 | loss: 0.1103293
+	speed: 0.0874s/iter; left time: 4754.9797s
+	iters: 16900, epoch: 4 | loss: 0.1500839
+	speed: 0.0874s/iter; left time: 4748.3305s
+	iters: 17000, epoch: 4 | loss: 0.1051823
+	speed: 0.0874s/iter; left time: 4739.8516s
+	iters: 17100, epoch: 4 | loss: 0.0981222
+	speed: 0.0874s/iter; left time: 4728.2031s
+	iters: 17200, epoch: 4 | loss: 0.1547129
+	speed: 0.0874s/iter; left time: 4720.0085s
+	iters: 17300, epoch: 4 | loss: 0.1022974
+	speed: 0.0874s/iter; left time: 4710.8075s
+	iters: 17400, epoch: 4 | loss: 0.1180513
+	speed: 0.0874s/iter; left time: 4701.8062s
+	iters: 17500, epoch: 4 | loss: 0.1284700
+	speed: 0.0875s/iter; left time: 4697.7672s
+	iters: 17600, epoch: 4 | loss: 0.1539321
+	speed: 0.0874s/iter; left time: 4684.7954s
+	iters: 17700, epoch: 4 | loss: 0.1091411
+	speed: 0.0875s/iter; left time: 4681.2696s
+	iters: 17800, epoch: 4 | loss: 0.3858320
+	speed: 0.0874s/iter; left time: 4670.2431s
+	iters: 17900, epoch: 4 | loss: 0.3955995
+	speed: 0.0875s/iter; left time: 4662.4938s
+	iters: 18000, epoch: 4 | loss: 0.1331071
+	speed: 0.0875s/iter; left time: 4655.8447s
+	iters: 18100, epoch: 4 | loss: 0.1759215
+	speed: 0.0874s/iter; left time: 4642.5708s
+	iters: 18200, epoch: 4 | loss: 0.0978644
+	speed: 0.0875s/iter; left time: 4637.5901s
+	iters: 18300, epoch: 4 | loss: 0.1315836
+	speed: 0.0875s/iter; left time: 4629.1166s
+	iters: 18400, epoch: 4 | loss: 0.1082134
+	speed: 0.0874s/iter; left time: 4617.5931s
+	iters: 18500, epoch: 4 | loss: 0.1106593
+	speed: 0.0876s/iter; left time: 4616.2703s
+	iters: 18600, epoch: 4 | loss: 0.1042709
+	speed: 0.0875s/iter; left time: 4605.5845s
+	iters: 18700, epoch: 4 | loss: 0.1169522
+	speed: 0.0874s/iter; left time: 4592.2565s
+	iters: 18800, epoch: 4 | loss: 0.2495090
+	speed: 0.0875s/iter; left time: 4586.6863s
+	iters: 18900, epoch: 4 | loss: 0.1473562
+	speed: 0.0874s/iter; left time: 4574.6977s
+	iters: 19000, epoch: 4 | loss: 0.0554059
+	speed: 0.0874s/iter; left time: 4565.9338s
+	iters: 19100, epoch: 4 | loss: 0.0954701
+	speed: 0.0874s/iter; left time: 4556.2677s
+	iters: 19200, epoch: 4 | loss: 0.1563306
+	speed: 0.0874s/iter; left time: 4547.9692s
+	iters: 19300, epoch: 4 | loss: 0.1980014
+	speed: 0.0874s/iter; left time: 4539.3238s
+	iters: 19400, epoch: 4 | loss: 0.1318806
+	speed: 0.0874s/iter; left time: 4530.0098s
+	iters: 19500, epoch: 4 | loss: 0.0947937
+	speed: 0.0874s/iter; left time: 4519.5831s
+	iters: 19600, epoch: 4 | loss: 0.1346889
+	speed: 0.0874s/iter; left time: 4510.0266s
+	iters: 19700, epoch: 4 | loss: 0.1325307
+	speed: 0.0874s/iter; left time: 4504.6141s
+	iters: 19800, epoch: 4 | loss: 0.1156954
+	speed: 0.0873s/iter; left time: 4489.1917s
+	iters: 19900, epoch: 4 | loss: 0.1258976
+	speed: 0.0874s/iter; left time: 4483.0920s
+	iters: 20000, epoch: 4 | loss: 0.1549468
+	speed: 0.0874s/iter; left time: 4477.3957s
+	iters: 20100, epoch: 4 | loss: 0.1092263
+	speed: 0.0873s/iter; left time: 4464.7771s
+	iters: 20200, epoch: 4 | loss: 0.1407067
+	speed: 0.0874s/iter; left time: 4458.5082s
+	iters: 20300, epoch: 4 | loss: 0.1293271
+	speed: 0.0875s/iter; left time: 4452.9034s
+	iters: 20400, epoch: 4 | loss: 0.0982091
+	speed: 0.0874s/iter; left time: 4443.4056s
+	iters: 20500, epoch: 4 | loss: 0.0945533
+	speed: 0.0874s/iter; left time: 4433.9850s
+	iters: 20600, epoch: 4 | loss: 0.1402083
+	speed: 0.0874s/iter; left time: 4424.0811s
+	iters: 20700, epoch: 4 | loss: 0.1048698
+	speed: 0.0875s/iter; left time: 4418.7394s
+	iters: 20800, epoch: 4 | loss: 0.0953357
+	speed: 0.0875s/iter; left time: 4411.7922s
+	iters: 20900, epoch: 4 | loss: 0.1257569
+	speed: 0.0875s/iter; left time: 4404.6253s
+	iters: 21000, epoch: 4 | loss: 0.1013192
+	speed: 0.0875s/iter; left time: 4394.6977s
+	iters: 21100, epoch: 4 | loss: 0.1364492
+	speed: 0.0875s/iter; left time: 4383.5275s
+	iters: 21200, epoch: 4 | loss: 0.1675948
+	speed: 0.0876s/iter; left time: 4379.9997s
+	iters: 21300, epoch: 4 | loss: 0.0956740
+	speed: 0.0876s/iter; left time: 4371.8212s
+	iters: 21400, epoch: 4 | loss: 0.1780414
+	speed: 0.0875s/iter; left time: 4360.2777s
+	iters: 21500, epoch: 4 | loss: 0.1594581
+	speed: 0.0879s/iter; left time: 4368.1285s
+	iters: 21600, epoch: 4 | loss: 0.1249023
+	speed: 0.0877s/iter; left time: 4353.4675s
+	iters: 21700, epoch: 4 | loss: 0.0984052
+	speed: 0.0877s/iter; left time: 4343.3435s
+	iters: 21800, epoch: 4 | loss: 0.1357698
+	speed: 0.0877s/iter; left time: 4334.0103s
+	iters: 21900, epoch: 4 | loss: 0.1124761
+	speed: 0.0877s/iter; left time: 4324.4762s
+	iters: 22000, epoch: 4 | loss: 0.1004938
+	speed: 0.0875s/iter; left time: 4307.0134s
+	iters: 22100, epoch: 4 | loss: 0.1080944
+	speed: 0.0875s/iter; left time: 4299.7160s
+	iters: 22200, epoch: 4 | loss: 0.3441772
+	speed: 0.0875s/iter; left time: 4290.4463s
+	iters: 22300, epoch: 4 | loss: 0.1269596
+	speed: 0.0876s/iter; left time: 4282.5866s
+	iters: 22400, epoch: 4 | loss: 0.1047044
+	speed: 0.0874s/iter; left time: 4268.2064s
+	iters: 22500, epoch: 4 | loss: 0.2066810
+	speed: 0.0874s/iter; left time: 4257.3132s
+	iters: 22600, epoch: 4 | loss: 0.1626933
+	speed: 0.0874s/iter; left time: 4249.3347s
+	iters: 22700, epoch: 4 | loss: 0.1604756
+	speed: 0.0874s/iter; left time: 4241.2592s
+	iters: 22800, epoch: 4 | loss: 0.0890613
+	speed: 0.0875s/iter; left time: 4234.2873s
+	iters: 22900, epoch: 4 | loss: 0.0929868
+	speed: 0.0874s/iter; left time: 4225.0390s
+	iters: 23000, epoch: 4 | loss: 0.1240992
+	speed: 0.0874s/iter; left time: 4214.1335s
+	iters: 23100, epoch: 4 | loss: 0.0922133
+	speed: 0.0874s/iter; left time: 4206.0920s
+	iters: 23200, epoch: 4 | loss: 0.1068881
+	speed: 0.0875s/iter; left time: 4201.2699s
+	iters: 23300, epoch: 4 | loss: 0.1751428
+	speed: 0.0874s/iter; left time: 4189.5866s
+	iters: 23400, epoch: 4 | loss: 0.2478146
+	speed: 0.0874s/iter; left time: 4178.8293s
+	iters: 23500, epoch: 4 | loss: 0.2714047
+	speed: 0.0874s/iter; left time: 4171.0119s
+	iters: 23600, epoch: 4 | loss: 0.1460549
+	speed: 0.0874s/iter; left time: 4163.4241s
+	iters: 23700, epoch: 4 | loss: 1.4342399
+	speed: 0.0874s/iter; left time: 4155.0309s
+	iters: 23800, epoch: 4 | loss: 0.1498972
+	speed: 0.0874s/iter; left time: 4145.1123s
+	iters: 23900, epoch: 4 | loss: 0.0921004
+	speed: 0.0874s/iter; left time: 4135.6947s
+	iters: 24000, epoch: 4 | loss: 0.0933592
+	speed: 0.0875s/iter; left time: 4130.9604s
+	iters: 24100, epoch: 4 | loss: 0.1246317
+	speed: 0.0875s/iter; left time: 4124.2685s
+	iters: 24200, epoch: 4 | loss: 0.0975760
+	speed: 0.0875s/iter; left time: 4114.9669s
+	iters: 24300, epoch: 4 | loss: 0.1706467
+	speed: 0.0875s/iter; left time: 4104.2639s
+	iters: 24400, epoch: 4 | loss: 0.3057093
+	speed: 0.0875s/iter; left time: 4095.5748s
+	iters: 24500, epoch: 4 | loss: 0.1111589
+	speed: 0.0875s/iter; left time: 4085.6360s
+	iters: 24600, epoch: 4 | loss: 0.0921771
+	speed: 0.0875s/iter; left time: 4077.6725s
+	iters: 24700, epoch: 4 | loss: 0.1262507
+	speed: 0.0875s/iter; left time: 4069.7815s
+	iters: 24800, epoch: 4 | loss: 0.1101460
+	speed: 0.0875s/iter; left time: 4061.6141s
+	iters: 24900, epoch: 4 | loss: 0.1095909
+	speed: 0.0875s/iter; left time: 4050.7458s
+	iters: 25000, epoch: 4 | loss: 0.1344045
+	speed: 0.0875s/iter; left time: 4042.7622s
+	iters: 25100, epoch: 4 | loss: 0.1459940
+	speed: 0.0874s/iter; left time: 4031.9085s
+	iters: 25200, epoch: 4 | loss: 0.1010199
+	speed: 0.0874s/iter; left time: 4022.4829s
+	iters: 25300, epoch: 4 | loss: 0.0796731
+	speed: 0.0874s/iter; left time: 4014.1320s
+	iters: 25400, epoch: 4 | loss: 0.1213653
+	speed: 0.0875s/iter; left time: 4007.9762s
+	iters: 25500, epoch: 4 | loss: 0.0969779
+	speed: 0.0874s/iter; left time: 3995.7842s
+	iters: 25600, epoch: 4 | loss: 1.5087012
+	speed: 0.0876s/iter; left time: 3994.5669s
+	iters: 25700, epoch: 4 | loss: 0.1193486
+	speed: 0.0876s/iter; left time: 3984.8524s
+	iters: 25800, epoch: 4 | loss: 0.0850091
+	speed: 0.0875s/iter; left time: 3975.3803s
+	iters: 25900, epoch: 4 | loss: 0.1004931
+	speed: 0.0875s/iter; left time: 3966.5875s
+	iters: 26000, epoch: 4 | loss: 0.1216493
+	speed: 0.0874s/iter; left time: 3952.2083s
+	iters: 26100, epoch: 4 | loss: 0.1051065
+	speed: 0.0875s/iter; left time: 3947.0024s
+	iters: 26200, epoch: 4 | loss: 0.2224109
+	speed: 0.0875s/iter; left time: 3940.1753s
+	iters: 26300, epoch: 4 | loss: 0.1298637
+	speed: 0.0875s/iter; left time: 3929.0273s
+	iters: 26400, epoch: 4 | loss: 0.1363326
+	speed: 0.0875s/iter; left time: 3922.2507s
+	iters: 26500, epoch: 4 | loss: 0.1060399
+	speed: 0.0876s/iter; left time: 3915.9424s
+	iters: 26600, epoch: 4 | loss: 0.1054107
+	speed: 0.0874s/iter; left time: 3899.7109s
+	iters: 26700, epoch: 4 | loss: 0.2993256
+	speed: 0.0875s/iter; left time: 3894.0925s
+	iters: 26800, epoch: 4 | loss: 2.6024854
+	speed: 0.0875s/iter; left time: 3885.1999s
+	iters: 26900, epoch: 4 | loss: 0.1473843
+	speed: 0.0874s/iter; left time: 3875.2183s
+	iters: 27000, epoch: 4 | loss: 0.0973038
+	speed: 0.0875s/iter; left time: 3867.5574s
+	iters: 27100, epoch: 4 | loss: 0.1076167
+	speed: 0.0874s/iter; left time: 3855.9496s
+	iters: 27200, epoch: 4 | loss: 0.0912878
+	speed: 0.0874s/iter; left time: 3848.0123s
+	iters: 27300, epoch: 4 | loss: 0.1922265
+	speed: 0.0874s/iter; left time: 3839.6111s
+	iters: 27400, epoch: 4 | loss: 0.1267244
+	speed: 0.0874s/iter; left time: 3829.0523s
+	iters: 27500, epoch: 4 | loss: 0.1369743
+	speed: 0.0874s/iter; left time: 3821.6522s
+	iters: 27600, epoch: 4 | loss: 0.1135449
+	speed: 0.0875s/iter; left time: 3816.4656s
+	iters: 27700, epoch: 4 | loss: 0.0787341
+	speed: 0.0875s/iter; left time: 3807.3720s
+	iters: 27800, epoch: 4 | loss: 0.1286393
+	speed: 0.0875s/iter; left time: 3800.3441s
+	iters: 27900, epoch: 4 | loss: 2.7073221
+	speed: 0.0874s/iter; left time: 3786.9094s
+	iters: 28000, epoch: 4 | loss: 0.1388493
+	speed: 0.0874s/iter; left time: 3778.1673s
+	iters: 28100, epoch: 4 | loss: 0.1419675
+	speed: 0.0874s/iter; left time: 3767.5171s
+	iters: 28200, epoch: 4 | loss: 0.1807676
+	speed: 0.0874s/iter; left time: 3757.6235s
+	iters: 28300, epoch: 4 | loss: 0.1050970
+	speed: 0.0874s/iter; left time: 3752.7693s
+	iters: 28400, epoch: 4 | loss: 0.1374221
+	speed: 0.0874s/iter; left time: 3743.5213s
+	iters: 28500, epoch: 4 | loss: 0.1929972
+	speed: 0.0873s/iter; left time: 3728.8342s
+	iters: 28600, epoch: 4 | loss: 0.1449905
+	speed: 0.0874s/iter; left time: 3726.3927s
+	iters: 28700, epoch: 4 | loss: 0.1799678
+	speed: 0.0874s/iter; left time: 3717.7509s
+	iters: 28800, epoch: 4 | loss: 0.0702232
+	speed: 0.0874s/iter; left time: 3708.8279s
+	iters: 28900, epoch: 4 | loss: 0.2701194
+	speed: 0.0875s/iter; left time: 3703.1141s
+	iters: 29000, epoch: 4 | loss: 0.1500057
+	speed: 0.0873s/iter; left time: 3687.0547s
+	iters: 29100, epoch: 4 | loss: 0.1259603
+	speed: 0.0874s/iter; left time: 3682.5198s
+	iters: 29200, epoch: 4 | loss: 0.0826668
+	speed: 0.0874s/iter; left time: 3674.1738s
+	iters: 29300, epoch: 4 | loss: 0.1170249
+	speed: 0.0875s/iter; left time: 3667.2501s
+	iters: 29400, epoch: 4 | loss: 0.0865405
+	speed: 0.0874s/iter; left time: 3653.8015s
+	iters: 29500, epoch: 4 | loss: 0.1537106
+	speed: 0.0874s/iter; left time: 3646.2686s
+	iters: 29600, epoch: 4 | loss: 0.0982533
+	speed: 0.0874s/iter; left time: 3635.9353s
+	iters: 29700, epoch: 4 | loss: 0.1231359
+	speed: 0.0874s/iter; left time: 3627.0902s
+	iters: 29800, epoch: 4 | loss: 0.0997752
+	speed: 0.0873s/iter; left time: 3616.8227s
+	iters: 29900, epoch: 4 | loss: 0.1447082
+	speed: 0.0875s/iter; left time: 3615.5752s
+	iters: 30000, epoch: 4 | loss: 0.0915361
+	speed: 0.0875s/iter; left time: 3606.9230s
+	iters: 30100, epoch: 4 | loss: 0.1354689
+	speed: 0.0876s/iter; left time: 3601.6383s
+	iters: 30200, epoch: 4 | loss: 0.1210634
+	speed: 0.0875s/iter; left time: 3588.4987s
+	iters: 30300, epoch: 4 | loss: 0.1355151
+	speed: 0.0875s/iter; left time: 3579.6876s
+	iters: 30400, epoch: 4 | loss: 0.1577980
+	speed: 0.0875s/iter; left time: 3570.7878s
+	iters: 30500, epoch: 4 | loss: 0.1843874
+	speed: 0.0876s/iter; left time: 3566.9698s
+	iters: 30600, epoch: 4 | loss: 0.1518931
+	speed: 0.0876s/iter; left time: 3556.7925s
+	iters: 30700, epoch: 4 | loss: 0.2869419
+	speed: 0.0876s/iter; left time: 3547.7084s
+	iters: 30800, epoch: 4 | loss: 0.1605907
+	speed: 0.0876s/iter; left time: 3541.6794s
+	iters: 30900, epoch: 4 | loss: 0.0923413
+	speed: 0.0875s/iter; left time: 3528.7730s
+	iters: 31000, epoch: 4 | loss: 0.1632472
+	speed: 0.0875s/iter; left time: 3517.7656s
+	iters: 31100, epoch: 4 | loss: 0.0969468
+	speed: 0.0875s/iter; left time: 3510.1355s
+	iters: 31200, epoch: 4 | loss: 0.1092296
+	speed: 0.0875s/iter; left time: 3501.0541s
+	iters: 31300, epoch: 4 | loss: 0.3404789
+	speed: 0.0875s/iter; left time: 3491.1155s
+	iters: 31400, epoch: 4 | loss: 0.1883964
+	speed: 0.0874s/iter; left time: 3479.5225s
+	iters: 31500, epoch: 4 | loss: 0.1841415
+	speed: 0.0874s/iter; left time: 3472.1938s
+	iters: 31600, epoch: 4 | loss: 2.9547727
+	speed: 0.0875s/iter; left time: 3466.0168s
+	iters: 31700, epoch: 4 | loss: 0.0959433
+	speed: 0.0875s/iter; left time: 3456.5997s
+	iters: 31800, epoch: 4 | loss: 0.1090812
+	speed: 0.0875s/iter; left time: 3447.0475s
+	iters: 31900, epoch: 4 | loss: 0.1010315
+	speed: 0.0876s/iter; left time: 3445.9015s
+	iters: 32000, epoch: 4 | loss: 0.1219234
+	speed: 0.0876s/iter; left time: 3435.7874s
+	iters: 32100, epoch: 4 | loss: 0.1689630
+	speed: 0.0877s/iter; left time: 3428.5368s
+	iters: 32200, epoch: 4 | loss: 0.0921028
+	speed: 0.0876s/iter; left time: 3418.1062s
+	iters: 32300, epoch: 4 | loss: 0.1223287
+	speed: 0.0875s/iter; left time: 3406.3755s
+	iters: 32400, epoch: 4 | loss: 0.1979084
+	speed: 0.0875s/iter; left time: 3397.3465s
+	iters: 32500, epoch: 4 | loss: 0.1288241
+	speed: 0.0876s/iter; left time: 3390.0973s
+	iters: 32600, epoch: 4 | loss: 0.1232469
+	speed: 0.0875s/iter; left time: 3377.8210s
+	iters: 32700, epoch: 4 | loss: 0.1596183
+	speed: 0.0875s/iter; left time: 3369.6357s
+	iters: 32800, epoch: 4 | loss: 0.2553184
+	speed: 0.0875s/iter; left time: 3360.0611s
+	iters: 32900, epoch: 4 | loss: 0.1129038
+	speed: 0.0875s/iter; left time: 3354.1885s
+	iters: 33000, epoch: 4 | loss: 0.1215512
+	speed: 0.0875s/iter; left time: 3344.2782s
+	iters: 33100, epoch: 4 | loss: 0.1007151
+	speed: 0.0874s/iter; left time: 3333.0408s
+	iters: 33200, epoch: 4 | loss: 0.1489688
+	speed: 0.0874s/iter; left time: 3323.0425s
+	iters: 33300, epoch: 4 | loss: 0.0989763
+	speed: 0.0875s/iter; left time: 3315.8450s
+	iters: 33400, epoch: 4 | loss: 0.1302860
+	speed: 0.0873s/iter; left time: 3302.4480s
+	iters: 33500, epoch: 4 | loss: 0.1136091
+	speed: 0.0874s/iter; left time: 3296.0618s
+	iters: 33600, epoch: 4 | loss: 0.1365130
+	speed: 0.0875s/iter; left time: 3290.7370s
+	iters: 33700, epoch: 4 | loss: 0.1087303
+	speed: 0.0875s/iter; left time: 3283.1382s
+	iters: 33800, epoch: 4 | loss: 0.0737818
+	speed: 0.0874s/iter; left time: 3270.3173s
+	iters: 33900, epoch: 4 | loss: 0.1220209
+	speed: 0.0874s/iter; left time: 3260.1698s
+	iters: 34000, epoch: 4 | loss: 0.1096997
+	speed: 0.0875s/iter; left time: 3254.9204s
+	iters: 34100, epoch: 4 | loss: 0.1962216
+	speed: 0.0874s/iter; left time: 3245.4696s
+	iters: 34200, epoch: 4 | loss: 0.1241279
+	speed: 0.0874s/iter; left time: 3233.9973s
+	iters: 34300, epoch: 4 | loss: 0.1522494
+	speed: 0.0875s/iter; left time: 3228.6785s
+	iters: 34400, epoch: 4 | loss: 0.1554953
+	speed: 0.0875s/iter; left time: 3219.8139s
+	iters: 34500, epoch: 4 | loss: 0.1188292
+	speed: 0.0874s/iter; left time: 3209.7279s
+	iters: 34600, epoch: 4 | loss: 0.1021873
+	speed: 0.0874s/iter; left time: 3201.4274s
+	iters: 34700, epoch: 4 | loss: 0.1087692
+	speed: 0.0875s/iter; left time: 3193.6452s
+	iters: 34800, epoch: 4 | loss: 0.1308115
+	speed: 0.0875s/iter; left time: 3185.7795s
+	iters: 34900, epoch: 4 | loss: 0.1197154
+	speed: 0.0875s/iter; left time: 3177.7837s
+	iters: 35000, epoch: 4 | loss: 0.1339705
+	speed: 0.0874s/iter; left time: 3166.8914s
+	iters: 35100, epoch: 4 | loss: 0.0978221
+	speed: 0.0876s/iter; left time: 3162.7542s
+	iters: 35200, epoch: 4 | loss: 0.1063702
+	speed: 0.0875s/iter; left time: 3152.0066s
+	iters: 35300, epoch: 4 | loss: 0.1023437
+	speed: 0.0875s/iter; left time: 3143.2645s
+	iters: 35400, epoch: 4 | loss: 0.0966589
+	speed: 0.0876s/iter; left time: 3138.8367s
+	iters: 35500, epoch: 4 | loss: 0.0905884
+	speed: 0.0875s/iter; left time: 3125.6328s
+	iters: 35600, epoch: 4 | loss: 0.1105924
+	speed: 0.0915s/iter; left time: 3257.8141s
+Epoch: 4 cost time: 3118.9325840473175
+Epoch: 4, Steps: 35607 | Train Loss: 0.1939468 Vali Loss: 0.1496704 Test Loss: 0.1596308
+EarlyStopping counter: 1 out of 100
+Updating learning rate to 9e-05
+	iters: 100, epoch: 5 | loss: 0.0942669
+	speed: 6.0940s/iter; left time: 216385.1769s
+	iters: 200, epoch: 5 | loss: 0.0707987
+	speed: 0.0876s/iter; left time: 3100.4301s
+	iters: 300, epoch: 5 | loss: 1.0157840
+	speed: 0.0876s/iter; left time: 3093.8250s
+	iters: 400, epoch: 5 | loss: 0.1183787
+	speed: 0.0876s/iter; left time: 3085.7139s
+	iters: 500, epoch: 5 | loss: 0.2188997
+	speed: 0.0876s/iter; left time: 3073.8925s
+	iters: 600, epoch: 5 | loss: 0.1404553
+	speed: 0.0874s/iter; left time: 3060.6987s
+	iters: 700, epoch: 5 | loss: 0.0979558
+	speed: 0.0874s/iter; left time: 3050.6087s
+	iters: 800, epoch: 5 | loss: 0.1460689
+	speed: 0.0873s/iter; left time: 3038.4063s
+	iters: 900, epoch: 5 | loss: 0.1079419
+	speed: 0.0874s/iter; left time: 3032.4866s
+	iters: 1000, epoch: 5 | loss: 0.0858247
+	speed: 0.0874s/iter; left time: 3023.1158s
+	iters: 1100, epoch: 5 | loss: 1.3169811
+	speed: 0.0873s/iter; left time: 3014.1414s
+	iters: 1200, epoch: 5 | loss: 0.1359102
+	speed: 0.0874s/iter; left time: 3007.9846s
+	iters: 1300, epoch: 5 | loss: 0.1233700
+	speed: 0.0875s/iter; left time: 3000.9370s
+	iters: 1400, epoch: 5 | loss: 0.0911454
+	speed: 0.0874s/iter; left time: 2991.4221s
+	iters: 1500, epoch: 5 | loss: 0.1168509
+	speed: 0.0874s/iter; left time: 2982.2412s
+	iters: 1600, epoch: 5 | loss: 0.1890334
+	speed: 0.0874s/iter; left time: 2973.6845s
+	iters: 1700, epoch: 5 | loss: 0.1115979
+	speed: 0.0875s/iter; left time: 2967.4623s
+	iters: 1800, epoch: 5 | loss: 0.4093669
+	speed: 0.0875s/iter; left time: 2959.0822s
+	iters: 1900, epoch: 5 | loss: 0.1228306
+	speed: 0.0874s/iter; left time: 2947.4856s
+	iters: 2000, epoch: 5 | loss: 0.1177233
+	speed: 0.0875s/iter; left time: 2940.5799s
+	iters: 2100, epoch: 5 | loss: 0.1244337
+	speed: 0.0875s/iter; left time: 2932.7148s
+	iters: 2200, epoch: 5 | loss: 0.1392824
+	speed: 0.0874s/iter; left time: 2920.9363s
+	iters: 2300, epoch: 5 | loss: 0.1179031
+	speed: 0.0874s/iter; left time: 2911.8569s
+	iters: 2400, epoch: 5 | loss: 0.1851476
+	speed: 0.0874s/iter; left time: 2903.1563s
+	iters: 2500, epoch: 5 | loss: 0.1248101
+	speed: 0.0874s/iter; left time: 2892.5819s
+	iters: 2600, epoch: 5 | loss: 0.3878226
+	speed: 0.0874s/iter; left time: 2885.0531s
+	iters: 2700, epoch: 5 | loss: 0.0877580
+	speed: 0.0874s/iter; left time: 2875.1358s
+	iters: 2800, epoch: 5 | loss: 0.1349609
+	speed: 0.0875s/iter; left time: 2871.6939s
+	iters: 2900, epoch: 5 | loss: 0.1006762
+	speed: 0.0875s/iter; left time: 2860.5707s
+	iters: 3000, epoch: 5 | loss: 0.1090532
+	speed: 0.0875s/iter; left time: 2851.9920s
+	iters: 3100, epoch: 5 | loss: 0.1219050
+	speed: 0.0875s/iter; left time: 2844.3648s
+	iters: 3200, epoch: 5 | loss: 0.3023826
+	speed: 0.0875s/iter; left time: 2835.9324s
+	iters: 3300, epoch: 5 | loss: 0.1212242
+	speed: 0.0873s/iter; left time: 2819.8481s
+	iters: 3400, epoch: 5 | loss: 0.5693776
+	speed: 0.0874s/iter; left time: 2814.1491s
+	iters: 3500, epoch: 5 | loss: 0.8379164
+	speed: 0.0875s/iter; left time: 2809.0945s
+	iters: 3600, epoch: 5 | loss: 0.0970462
+	speed: 0.0875s/iter; left time: 2800.2137s
+	iters: 3700, epoch: 5 | loss: 0.0893992
+	speed: 0.0874s/iter; left time: 2789.8117s
+	iters: 3800, epoch: 5 | loss: 0.1448655
+	speed: 0.0875s/iter; left time: 2781.9111s
+	iters: 3900, epoch: 5 | loss: 0.1385491
+	speed: 0.0876s/iter; left time: 2776.1414s
+	iters: 4000, epoch: 5 | loss: 0.1043715
+	speed: 0.0874s/iter; left time: 2763.0148s
+	iters: 4100, epoch: 5 | loss: 0.1150189
+	speed: 0.0875s/iter; left time: 2755.4465s
+	iters: 4200, epoch: 5 | loss: 0.1185632
+	speed: 0.0875s/iter; left time: 2747.7062s
+	iters: 4300, epoch: 5 | loss: 0.8630212
+	speed: 0.0875s/iter; left time: 2738.3168s
+	iters: 4400, epoch: 5 | loss: 0.2935371
+	speed: 0.0875s/iter; left time: 2730.2819s
+	iters: 4500, epoch: 5 | loss: 0.0837483
+	speed: 0.0875s/iter; left time: 2721.0476s
+	iters: 4600, epoch: 5 | loss: 0.0984951
+	speed: 0.0875s/iter; left time: 2712.9075s
+	iters: 4700, epoch: 5 | loss: 0.1011745
+	speed: 0.0874s/iter; left time: 2700.0689s
+	iters: 4800, epoch: 5 | loss: 0.0979160
+	speed: 0.0874s/iter; left time: 2692.1570s
+	iters: 4900, epoch: 5 | loss: 0.1579510
+	speed: 0.0874s/iter; left time: 2684.5002s
+	iters: 5000, epoch: 5 | loss: 0.1520827
+	speed: 0.0875s/iter; left time: 2678.0796s
+	iters: 5100, epoch: 5 | loss: 0.0972217
+	speed: 0.0875s/iter; left time: 2669.5370s
+	iters: 5200, epoch: 5 | loss: 0.1787078
+	speed: 0.0874s/iter; left time: 2658.4250s
+	iters: 5300, epoch: 5 | loss: 0.1649599
+	speed: 0.0875s/iter; left time: 2651.2277s
+	iters: 5400, epoch: 5 | loss: 0.0758466
+	speed: 0.0874s/iter; left time: 2641.6009s
+	iters: 5500, epoch: 5 | loss: 0.1144052
+	speed: 0.0875s/iter; left time: 2634.2911s
+	iters: 5600, epoch: 5 | loss: 0.0851834
+	speed: 0.0875s/iter; left time: 2626.3629s
+	iters: 5700, epoch: 5 | loss: 0.1440762
+	speed: 0.0874s/iter; left time: 2614.5560s
+	iters: 5800, epoch: 5 | loss: 0.2181572
+	speed: 0.0875s/iter; left time: 2608.9923s
+	iters: 5900, epoch: 5 | loss: 0.3004655
+	speed: 0.0875s/iter; left time: 2599.5780s
+	iters: 6000, epoch: 5 | loss: 0.0922937
+	speed: 0.0874s/iter; left time: 2588.4765s
+	iters: 6100, epoch: 5 | loss: 0.1364623
+	speed: 0.0874s/iter; left time: 2579.5437s
+	iters: 6200, epoch: 5 | loss: 0.1663553
+	speed: 0.0874s/iter; left time: 2571.2717s
+	iters: 6300, epoch: 5 | loss: 0.1229628
+	speed: 0.0874s/iter; left time: 2562.8071s
+	iters: 6400, epoch: 5 | loss: 0.1491790
+	speed: 0.0875s/iter; left time: 2556.1758s
+	iters: 6500, epoch: 5 | loss: 0.2137419
+	speed: 0.0875s/iter; left time: 2548.1194s
+	iters: 6600, epoch: 5 | loss: 0.0870874
+	speed: 0.0875s/iter; left time: 2537.6824s
+	iters: 6700, epoch: 5 | loss: 0.1717979
+	speed: 0.0875s/iter; left time: 2529.1898s
+	iters: 6800, epoch: 5 | loss: 0.0800604
+	speed: 0.0875s/iter; left time: 2519.8314s
+	iters: 6900, epoch: 5 | loss: 1.9363923
+	speed: 0.0875s/iter; left time: 2510.8745s
+	iters: 7000, epoch: 5 | loss: 0.0672871
+	speed: 0.0876s/iter; left time: 2505.1847s
+	iters: 7100, epoch: 5 | loss: 0.0732034
+	speed: 0.0875s/iter; left time: 2493.5080s
+	iters: 7200, epoch: 5 | loss: 0.0834260
+	speed: 0.0875s/iter; left time: 2485.6911s
+	iters: 7300, epoch: 5 | loss: 0.1430195
+	speed: 0.0875s/iter; left time: 2475.5441s
+	iters: 7400, epoch: 5 | loss: 5.5797472
+	speed: 0.0874s/iter; left time: 2466.4783s
+	iters: 7500, epoch: 5 | loss: 0.1213135
+	speed: 0.0875s/iter; left time: 2459.8627s
+	iters: 7600, epoch: 5 | loss: 0.1043612
+	speed: 0.0875s/iter; left time: 2449.5929s
+	iters: 7700, epoch: 5 | loss: 0.3404717
+	speed: 0.0875s/iter; left time: 2440.7167s
+	iters: 7800, epoch: 5 | loss: 0.1246721
+	speed: 0.0875s/iter; left time: 2432.8785s
+	iters: 7900, epoch: 5 | loss: 0.0967798
+	speed: 0.0874s/iter; left time: 2422.7385s
+	iters: 8000, epoch: 5 | loss: 0.1236377
+	speed: 0.0875s/iter; left time: 2416.2244s
+	iters: 8100, epoch: 5 | loss: 0.1013436
+	speed: 0.0875s/iter; left time: 2406.8137s
+	iters: 8200, epoch: 5 | loss: 0.1088370
+	speed: 0.0874s/iter; left time: 2395.1452s
+	iters: 8300, epoch: 5 | loss: 0.0828784
+	speed: 0.0876s/iter; left time: 2391.5207s
+	iters: 8400, epoch: 5 | loss: 0.1059246
+	speed: 0.0875s/iter; left time: 2380.5173s
+	iters: 8500, epoch: 5 | loss: 0.1335611
+	speed: 0.0874s/iter; left time: 2369.9503s
+	iters: 8600, epoch: 5 | loss: 0.1088767
+	speed: 0.0875s/iter; left time: 2362.2744s
+	iters: 8700, epoch: 5 | loss: 0.0893665
+	speed: 0.0874s/iter; left time: 2351.8413s
+	iters: 8800, epoch: 5 | loss: 0.0873707
+	speed: 0.0874s/iter; left time: 2344.1403s
+	iters: 8900, epoch: 5 | loss: 0.0660981
+	speed: 0.0875s/iter; left time: 2335.8391s
+	iters: 9000, epoch: 5 | loss: 0.1302444
+	speed: 0.0874s/iter; left time: 2325.8165s
+	iters: 9100, epoch: 5 | loss: 0.0981271
+	speed: 0.0875s/iter; left time: 2318.3336s
+	iters: 9200, epoch: 5 | loss: 0.1699907
+	speed: 0.0874s/iter; left time: 2308.4980s
+	iters: 9300, epoch: 5 | loss: 0.1333482
+	speed: 0.0874s/iter; left time: 2299.5549s
+	iters: 9400, epoch: 5 | loss: 0.6133882
+	speed: 0.0874s/iter; left time: 2291.5708s
+	iters: 9500, epoch: 5 | loss: 0.0856791
+	speed: 0.0875s/iter; left time: 2284.0472s
+	iters: 9600, epoch: 5 | loss: 0.2682453
+	speed: 0.0874s/iter; left time: 2274.1431s
+	iters: 9700, epoch: 5 | loss: 0.0980709
+	speed: 0.0875s/iter; left time: 2265.9598s
+	iters: 9800, epoch: 5 | loss: 0.1003690
+	speed: 0.0874s/iter; left time: 2255.7015s
+	iters: 9900, epoch: 5 | loss: 0.1119217
+	speed: 0.0875s/iter; left time: 2248.4102s
+	iters: 10000, epoch: 5 | loss: 0.1482340
+	speed: 0.0875s/iter; left time: 2241.4414s
+	iters: 10100, epoch: 5 | loss: 0.1222178
+	speed: 0.0874s/iter; left time: 2228.8882s
+	iters: 10200, epoch: 5 | loss: 0.1144967
+	speed: 0.0874s/iter; left time: 2221.1432s
+	iters: 10300, epoch: 5 | loss: 0.1417733
+	speed: 0.0874s/iter; left time: 2212.9556s
+	iters: 10400, epoch: 5 | loss: 0.0864622
+	speed: 0.0874s/iter; left time: 2203.5776s
+	iters: 10500, epoch: 5 | loss: 0.1632906
+	speed: 0.0874s/iter; left time: 2195.6611s
+	iters: 10600, epoch: 5 | loss: 0.6229055
+	speed: 0.0874s/iter; left time: 2185.6733s
+	iters: 10700, epoch: 5 | loss: 0.1036369
+	speed: 0.0875s/iter; left time: 2178.8992s
+	iters: 10800, epoch: 5 | loss: 0.1058469
+	speed: 0.0874s/iter; left time: 2168.5859s
+	iters: 10900, epoch: 5 | loss: 0.1051514
+	speed: 0.0874s/iter; left time: 2158.5773s
+	iters: 11000, epoch: 5 | loss: 0.7421932
+	speed: 0.0874s/iter; left time: 2151.9669s
+	iters: 11100, epoch: 5 | loss: 0.0852758
+	speed: 0.0875s/iter; left time: 2145.3421s
+	iters: 11200, epoch: 5 | loss: 0.2037642
+	speed: 0.0874s/iter; left time: 2133.1362s
+	iters: 11300, epoch: 5 | loss: 0.1136320
+	speed: 0.0875s/iter; left time: 2126.4358s
+	iters: 11400, epoch: 5 | loss: 0.1236777
+	speed: 0.0875s/iter; left time: 2118.0044s
+	iters: 11500, epoch: 5 | loss: 0.1149226
+	speed: 0.0875s/iter; left time: 2109.8530s
+	iters: 11600, epoch: 5 | loss: 0.0683316
+	speed: 0.0875s/iter; left time: 2101.6893s
+	iters: 11700, epoch: 5 | loss: 0.1074104
+	speed: 0.0875s/iter; left time: 2093.0954s
+	iters: 11800, epoch: 5 | loss: 0.1357705
+	speed: 0.0876s/iter; left time: 2084.6874s
+	iters: 11900, epoch: 5 | loss: 0.1157012
+	speed: 0.0875s/iter; left time: 2075.5316s
+	iters: 12000, epoch: 5 | loss: 0.2576295
+	speed: 0.0875s/iter; left time: 2064.6314s
+	iters: 12100, epoch: 5 | loss: 0.1016153
+	speed: 0.0876s/iter; left time: 2058.6036s
+	iters: 12200, epoch: 5 | loss: 0.1642142
+	speed: 0.0875s/iter; left time: 2048.9052s
+	iters: 12300, epoch: 5 | loss: 0.1024320
+	speed: 0.0874s/iter; left time: 2038.1953s
+	iters: 12400, epoch: 5 | loss: 0.1277887
+	speed: 0.0876s/iter; left time: 2031.9503s
+	iters: 12500, epoch: 5 | loss: 0.1015583
+	speed: 0.0874s/iter; left time: 2020.1822s
+	iters: 12600, epoch: 5 | loss: 0.2764458
+	speed: 0.0875s/iter; left time: 2013.6961s
+	iters: 12700, epoch: 5 | loss: 0.1067562
+	speed: 0.0875s/iter; left time: 2004.5406s
+	iters: 12800, epoch: 5 | loss: 0.0780781
+	speed: 0.0874s/iter; left time: 1994.2831s
+	iters: 12900, epoch: 5 | loss: 0.0908825
+	speed: 0.0875s/iter; left time: 1987.2753s
+	iters: 13000, epoch: 5 | loss: 0.0848936
+	speed: 0.0875s/iter; left time: 1979.2477s
+	iters: 13100, epoch: 5 | loss: 0.1208111
+	speed: 0.0874s/iter; left time: 1968.2495s
+	iters: 13200, epoch: 5 | loss: 0.1260763
+	speed: 0.0875s/iter; left time: 1960.9185s
+	iters: 13300, epoch: 5 | loss: 0.1556870
+	speed: 0.0875s/iter; left time: 1950.9259s
+	iters: 13400, epoch: 5 | loss: 0.1354965
+	speed: 0.0875s/iter; left time: 1943.0694s
+	iters: 13500, epoch: 5 | loss: 0.0670522
+	speed: 0.0874s/iter; left time: 1931.5308s
+	iters: 13600, epoch: 5 | loss: 0.1181411
+	speed: 0.0873s/iter; left time: 1922.2511s
+	iters: 13700, epoch: 5 | loss: 0.1709164
+	speed: 0.0875s/iter; left time: 1916.6609s
+	iters: 13800, epoch: 5 | loss: 0.1233816
+	speed: 0.0875s/iter; left time: 1907.5356s
+	iters: 13900, epoch: 5 | loss: 0.1298760
+	speed: 0.0873s/iter; left time: 1895.7205s
+	iters: 14000, epoch: 5 | loss: 0.1389827
+	speed: 0.0874s/iter; left time: 1889.3429s
+	iters: 14100, epoch: 5 | loss: 0.0930037
+	speed: 0.0875s/iter; left time: 1881.3575s
+	iters: 14200, epoch: 5 | loss: 0.1126857
+	speed: 0.0874s/iter; left time: 1870.8384s
+	iters: 14300, epoch: 5 | loss: 0.1170192
+	speed: 0.0875s/iter; left time: 1864.1284s
+	iters: 14400, epoch: 5 | loss: 0.1065395
+	speed: 0.0874s/iter; left time: 1853.5822s
+	iters: 14500, epoch: 5 | loss: 0.0998436
+	speed: 0.0875s/iter; left time: 1845.9021s
+	iters: 14600, epoch: 5 | loss: 0.0946826
+	speed: 0.0875s/iter; left time: 1839.2186s
+	iters: 14700, epoch: 5 | loss: 0.0942909
+	speed: 0.0875s/iter; left time: 1829.9927s
+	iters: 14800, epoch: 5 | loss: 0.1321297
+	speed: 0.0875s/iter; left time: 1819.6720s
+	iters: 14900, epoch: 5 | loss: 0.1081916
+	speed: 0.0875s/iter; left time: 1811.8724s
+	iters: 15000, epoch: 5 | loss: 0.1110899
+	speed: 0.0875s/iter; left time: 1803.2433s
+	iters: 15100, epoch: 5 | loss: 0.0969701
+	speed: 0.0875s/iter; left time: 1793.9045s
+	iters: 15200, epoch: 5 | loss: 0.1440335
+	speed: 0.0876s/iter; left time: 1787.7632s
+	iters: 15300, epoch: 5 | loss: 0.1068990
+	speed: 0.0876s/iter; left time: 1778.2775s
+	iters: 15400, epoch: 5 | loss: 0.1037499
+	speed: 0.0877s/iter; left time: 1771.3069s
+	iters: 15500, epoch: 5 | loss: 0.1046066
+	speed: 0.0876s/iter; left time: 1762.4462s
+	iters: 15600, epoch: 5 | loss: 0.0692735
+	speed: 0.0876s/iter; left time: 1752.2532s
+	iters: 15700, epoch: 5 | loss: 0.1930399
+	speed: 0.0877s/iter; left time: 1745.3632s
+	iters: 15800, epoch: 5 | loss: 0.0643133
+	speed: 0.0876s/iter; left time: 1734.4004s
+	iters: 15900, epoch: 5 | loss: 0.0847561
+	speed: 0.0876s/iter; left time: 1725.7640s
+	iters: 16000, epoch: 5 | loss: 0.0803433
+	speed: 0.0877s/iter; left time: 1718.9646s
+	iters: 16100, epoch: 5 | loss: 0.0836623
+	speed: 0.0876s/iter; left time: 1709.3164s
+	iters: 16200, epoch: 5 | loss: 0.2044393
+	speed: 0.0876s/iter; left time: 1699.6397s
+	iters: 16300, epoch: 5 | loss: 0.3036796
+	speed: 0.0874s/iter; left time: 1688.0349s
+	iters: 16400, epoch: 5 | loss: 0.1086426
+	speed: 0.0874s/iter; left time: 1679.1931s
+	iters: 16500, epoch: 5 | loss: 0.0897966
+	speed: 0.0875s/iter; left time: 1671.7257s
+	iters: 16600, epoch: 5 | loss: 0.1843463
+	speed: 0.0875s/iter; left time: 1662.5573s
+	iters: 16700, epoch: 5 | loss: 0.1062870
+	speed: 0.0874s/iter; left time: 1653.3276s
+	iters: 16800, epoch: 5 | loss: 0.0854748
+	speed: 0.0876s/iter; left time: 1647.2674s
+	iters: 16900, epoch: 5 | loss: 0.0850926
+	speed: 0.0876s/iter; left time: 1639.1083s
+	iters: 17000, epoch: 5 | loss: 0.0664828
+	speed: 0.0876s/iter; left time: 1629.6028s
+	iters: 17100, epoch: 5 | loss: 0.1735623
+	speed: 0.0877s/iter; left time: 1623.7525s
+	iters: 17200, epoch: 5 | loss: 0.1129501
+	speed: 0.0878s/iter; left time: 1616.0856s
+	iters: 17300, epoch: 5 | loss: 0.1275449
+	speed: 0.0879s/iter; left time: 1609.7291s
+	iters: 17400, epoch: 5 | loss: 0.0763918
+	speed: 0.0880s/iter; left time: 1601.8116s
+	iters: 17500, epoch: 5 | loss: 0.1078302
+	speed: 0.0879s/iter; left time: 1592.2449s
+	iters: 17600, epoch: 5 | loss: 0.0831204
+	speed: 0.0879s/iter; left time: 1583.3703s
+	iters: 17700, epoch: 5 | loss: 0.0864654
+	speed: 0.0878s/iter; left time: 1572.1072s
+	iters: 17800, epoch: 5 | loss: 0.1232930
+	speed: 0.0878s/iter; left time: 1562.8891s
+	iters: 17900, epoch: 5 | loss: 0.1229386
+	speed: 0.0879s/iter; left time: 1555.6907s
+	iters: 18000, epoch: 5 | loss: 0.0801852
+	speed: 0.0878s/iter; left time: 1546.3839s
+	iters: 18100, epoch: 5 | loss: 0.2100989
+	speed: 0.0878s/iter; left time: 1537.6730s
+	iters: 18200, epoch: 5 | loss: 0.0826024
+	speed: 0.0878s/iter; left time: 1529.2486s
+	iters: 18300, epoch: 5 | loss: 0.0808212
+	speed: 0.0879s/iter; left time: 1520.6369s
+	iters: 18400, epoch: 5 | loss: 1.1474873
+	speed: 0.0879s/iter; left time: 1512.2101s
+	iters: 18500, epoch: 5 | loss: 0.0969069
+	speed: 0.0878s/iter; left time: 1501.5871s
+	iters: 18600, epoch: 5 | loss: 0.1041972
+	speed: 0.0878s/iter; left time: 1493.9679s
+	iters: 18700, epoch: 5 | loss: 0.1940449
+	speed: 0.0878s/iter; left time: 1485.1605s
+	iters: 18800, epoch: 5 | loss: 0.0930444
+	speed: 0.0879s/iter; left time: 1477.1775s
+	iters: 18900, epoch: 5 | loss: 0.2208655
+	speed: 0.0879s/iter; left time: 1468.4700s
+	iters: 19000, epoch: 5 | loss: 0.0918722
+	speed: 0.0879s/iter; left time: 1459.8061s
+	iters: 19100, epoch: 5 | loss: 0.1027138
+	speed: 0.0878s/iter; left time: 1449.8459s
+	iters: 19200, epoch: 5 | loss: 0.0801728
+	speed: 0.0879s/iter; left time: 1442.2150s
+	iters: 19300, epoch: 5 | loss: 0.0854540
+	speed: 0.0879s/iter; left time: 1433.7343s
+	iters: 19400, epoch: 5 | loss: 0.0949466
+	speed: 0.0879s/iter; left time: 1425.0751s
+	iters: 19500, epoch: 5 | loss: 0.1407037
+	speed: 0.0879s/iter; left time: 1415.1071s
+	iters: 19600, epoch: 5 | loss: 0.1092274
+	speed: 0.0878s/iter; left time: 1405.1823s
+	iters: 19700, epoch: 5 | loss: 0.1287526
+	speed: 0.0878s/iter; left time: 1396.6330s
+	iters: 19800, epoch: 5 | loss: 0.2329100
+	speed: 0.0878s/iter; left time: 1388.1619s
+	iters: 19900, epoch: 5 | loss: 0.4435073
+	speed: 0.0878s/iter; left time: 1379.5839s
+	iters: 20000, epoch: 5 | loss: 0.1311106
+	speed: 0.0878s/iter; left time: 1370.3245s
+	iters: 20100, epoch: 5 | loss: 0.0834590
+	speed: 0.0878s/iter; left time: 1360.9963s
+	iters: 20200, epoch: 5 | loss: 0.0955515
+	speed: 0.0877s/iter; left time: 1351.6936s
+	iters: 20300, epoch: 5 | loss: 0.0879886
+	speed: 0.0878s/iter; left time: 1344.1941s
+	iters: 20400, epoch: 5 | loss: 0.0819847
+	speed: 0.0878s/iter; left time: 1334.8265s
+	iters: 20500, epoch: 5 | loss: 0.1529273
+	speed: 0.0878s/iter; left time: 1326.2794s
+	iters: 20600, epoch: 5 | loss: 0.1009344
+	speed: 0.0878s/iter; left time: 1318.2018s
+	iters: 20700, epoch: 5 | loss: 0.1225712
+	speed: 0.0878s/iter; left time: 1309.0366s
+	iters: 20800, epoch: 5 | loss: 0.0932493
+	speed: 0.0878s/iter; left time: 1300.2926s
+	iters: 20900, epoch: 5 | loss: 0.1632969
+	speed: 0.0878s/iter; left time: 1291.9363s
+	iters: 21000, epoch: 5 | loss: 0.0952195
+	speed: 0.0878s/iter; left time: 1282.5233s
+	iters: 21100, epoch: 5 | loss: 0.1044726
+	speed: 0.0878s/iter; left time: 1274.2495s
+	iters: 21200, epoch: 5 | loss: 0.1646453
+	speed: 0.0878s/iter; left time: 1265.0829s
+	iters: 21300, epoch: 5 | loss: 0.1268880
+	speed: 0.0878s/iter; left time: 1256.3613s
+	iters: 21400, epoch: 5 | loss: 0.1143467
+	speed: 0.0878s/iter; left time: 1247.2176s
+	iters: 21500, epoch: 5 | loss: 0.0993431
+	speed: 0.0878s/iter; left time: 1238.8865s
+	iters: 21600, epoch: 5 | loss: 0.1326215
+	speed: 0.0879s/iter; left time: 1231.0527s
+	iters: 21700, epoch: 5 | loss: 0.0723571
+	speed: 0.0879s/iter; left time: 1222.3047s
+	iters: 21800, epoch: 5 | loss: 0.1013025
+	speed: 0.0879s/iter; left time: 1213.9547s
+	iters: 21900, epoch: 5 | loss: 0.0908620
+	speed: 0.0878s/iter; left time: 1204.0605s
+	iters: 22000, epoch: 5 | loss: 0.1174317
+	speed: 0.0879s/iter; left time: 1195.9500s
+	iters: 22100, epoch: 5 | loss: 0.1101264
+	speed: 0.0879s/iter; left time: 1187.8612s
+	iters: 22200, epoch: 5 | loss: 0.0955517
+	speed: 0.0879s/iter; left time: 1178.8022s
+	iters: 22300, epoch: 5 | loss: 0.1139069
+	speed: 0.0879s/iter; left time: 1169.2344s
+	iters: 22400, epoch: 5 | loss: 0.1225679
+	speed: 0.0879s/iter; left time: 1160.5865s
+	iters: 22500, epoch: 5 | loss: 0.0887874
+	speed: 0.0879s/iter; left time: 1151.6694s
+	iters: 22600, epoch: 5 | loss: 0.1352928
+	speed: 0.0877s/iter; left time: 1141.2088s
+	iters: 22700, epoch: 5 | loss: 0.0880388
+	speed: 0.0878s/iter; left time: 1133.0159s
+	iters: 22800, epoch: 5 | loss: 0.1313694
+	speed: 0.0878s/iter; left time: 1124.1678s
+	iters: 22900, epoch: 5 | loss: 0.1382181
+	speed: 0.0877s/iter; left time: 1114.3911s
+	iters: 23000, epoch: 5 | loss: 2.6826677
+	speed: 0.0877s/iter; left time: 1106.2848s
+	iters: 23100, epoch: 5 | loss: 0.1031715
+	speed: 0.0878s/iter; left time: 1097.8408s
+	iters: 23200, epoch: 5 | loss: 0.2490728
+	speed: 0.0878s/iter; left time: 1089.2063s
+	iters: 23300, epoch: 5 | loss: 0.0846171
+	speed: 0.0878s/iter; left time: 1080.6053s
+	iters: 23400, epoch: 5 | loss: 0.1295579
+	speed: 0.0879s/iter; left time: 1072.8174s
+	iters: 23500, epoch: 5 | loss: 0.2391786
+	speed: 0.0879s/iter; left time: 1064.4931s
+	iters: 23600, epoch: 5 | loss: 0.1470679
+	speed: 0.0879s/iter; left time: 1055.4615s
+	iters: 23700, epoch: 5 | loss: 1.4572206
+	speed: 0.0879s/iter; left time: 1046.2058s
+	iters: 23800, epoch: 5 | loss: 0.1800175
+	speed: 0.0879s/iter; left time: 1037.5340s
+	iters: 23900, epoch: 5 | loss: 0.1141653
+	speed: 0.0879s/iter; left time: 1028.8888s
+	iters: 24000, epoch: 5 | loss: 0.0865278
+	speed: 0.0878s/iter; left time: 1019.3735s
+	iters: 24100, epoch: 5 | loss: 0.1391413
+	speed: 0.0879s/iter; left time: 1011.4815s
+	iters: 24200, epoch: 5 | loss: 0.1379675
+	speed: 0.0879s/iter; left time: 1002.8860s
+	iters: 24300, epoch: 5 | loss: 0.9190844
+	speed: 0.0879s/iter; left time: 993.8825s
+	iters: 24400, epoch: 5 | loss: 0.2637714
+	speed: 0.0879s/iter; left time: 984.9793s
+	iters: 24500, epoch: 5 | loss: 0.1203102
+	speed: 0.0878s/iter; left time: 974.9570s
+	iters: 24600, epoch: 5 | loss: 0.1051959
+	speed: 0.0878s/iter; left time: 966.7651s
+	iters: 24700, epoch: 5 | loss: 0.1425090
+	speed: 0.0878s/iter; left time: 957.7643s
+	iters: 24800, epoch: 5 | loss: 0.0990679
+	speed: 0.0877s/iter; left time: 948.2287s
+	iters: 24900, epoch: 5 | loss: 0.1231261
+	speed: 0.0878s/iter; left time: 940.4265s
+	iters: 25000, epoch: 5 | loss: 0.0854115
+	speed: 0.0878s/iter; left time: 930.8602s
+	iters: 25100, epoch: 5 | loss: 0.1256633
+	speed: 0.0877s/iter; left time: 921.9409s
+	iters: 25200, epoch: 5 | loss: 0.1410190
+	speed: 0.0877s/iter; left time: 913.1172s
+	iters: 25300, epoch: 5 | loss: 0.1535005
+	speed: 0.0877s/iter; left time: 904.1957s
+	iters: 25400, epoch: 5 | loss: 0.2738288
+	speed: 0.0877s/iter; left time: 895.7027s
+	iters: 25500, epoch: 5 | loss: 0.1437255
+	speed: 0.0878s/iter; left time: 887.1552s
+	iters: 25600, epoch: 5 | loss: 0.0878557
+	speed: 0.0878s/iter; left time: 878.2385s
+	iters: 25700, epoch: 5 | loss: 0.1799392
+	speed: 0.0878s/iter; left time: 869.8730s
+	iters: 25800, epoch: 5 | loss: 0.0944666
+	speed: 0.0878s/iter; left time: 861.2907s
+	iters: 25900, epoch: 5 | loss: 0.1536426
+	speed: 0.0878s/iter; left time: 852.7468s
+	iters: 26000, epoch: 5 | loss: 0.1118258
+	speed: 0.0879s/iter; left time: 844.3331s
+	iters: 26100, epoch: 5 | loss: 0.1168710
+	speed: 0.0878s/iter; left time: 835.1473s
+	iters: 26200, epoch: 5 | loss: 0.0770209
+	speed: 0.0879s/iter; left time: 826.7173s
+	iters: 26300, epoch: 5 | loss: 0.1437834
+	speed: 0.0878s/iter; left time: 817.6712s
+	iters: 26400, epoch: 5 | loss: 0.1036977
+	speed: 0.0879s/iter; left time: 808.9952s
+	iters: 26500, epoch: 5 | loss: 0.0721401
+	speed: 0.0879s/iter; left time: 800.6616s
+	iters: 26600, epoch: 5 | loss: 0.0768867
+	speed: 0.0879s/iter; left time: 791.9598s
+	iters: 26700, epoch: 5 | loss: 0.0952886
+	speed: 0.0878s/iter; left time: 782.3126s
+	iters: 26800, epoch: 5 | loss: 0.0732811
+	speed: 0.0879s/iter; left time: 774.5164s
+	iters: 26900, epoch: 5 | loss: 0.1020693
+	speed: 0.0879s/iter; left time: 765.5396s
+	iters: 27000, epoch: 5 | loss: 0.1473492
+	speed: 0.0879s/iter; left time: 756.9862s
+	iters: 27100, epoch: 5 | loss: 0.1967562
+	speed: 0.0879s/iter; left time: 748.0166s
+	iters: 27200, epoch: 5 | loss: 0.0814039
+	speed: 0.0879s/iter; left time: 738.8279s
+	iters: 27300, epoch: 5 | loss: 0.1044302
+	speed: 0.0878s/iter; left time: 729.5840s
+	iters: 27400, epoch: 5 | loss: 0.1297498
+	speed: 0.0879s/iter; left time: 721.1806s
+	iters: 27500, epoch: 5 | loss: 0.1479769
+	speed: 0.0879s/iter; left time: 712.4793s
+	iters: 27600, epoch: 5 | loss: 0.1727399
+	speed: 0.0878s/iter; left time: 702.9493s
+	iters: 27700, epoch: 5 | loss: 0.1008280
+	speed: 0.0879s/iter; left time: 695.2063s
+	iters: 27800, epoch: 5 | loss: 0.1266047
+	speed: 0.0879s/iter; left time: 685.9589s
+	iters: 27900, epoch: 5 | loss: 0.0954715
+	speed: 0.0878s/iter; left time: 676.9746s
+	iters: 28000, epoch: 5 | loss: 0.1526868
+	speed: 0.0878s/iter; left time: 667.9162s
+	iters: 28100, epoch: 5 | loss: 0.1330057
+	speed: 0.0878s/iter; left time: 659.0780s
+	iters: 28200, epoch: 5 | loss: 0.1126498
+	speed: 0.0878s/iter; left time: 650.2177s
+	iters: 28300, epoch: 5 | loss: 0.1060184
+	speed: 0.0877s/iter; left time: 640.9721s
+	iters: 28400, epoch: 5 | loss: 0.0960007
+	speed: 0.0877s/iter; left time: 632.1695s
+	iters: 28500, epoch: 5 | loss: 0.1390132
+	speed: 0.0877s/iter; left time: 623.5245s
+	iters: 28600, epoch: 5 | loss: 0.1345026
+	speed: 0.0877s/iter; left time: 614.5586s
+	iters: 28700, epoch: 5 | loss: 0.0872312
+	speed: 0.0877s/iter; left time: 605.9279s
+	iters: 28800, epoch: 5 | loss: 0.1175075
+	speed: 0.0877s/iter; left time: 597.1384s
+	iters: 28900, epoch: 5 | loss: 0.0835147
+	speed: 0.0877s/iter; left time: 588.3140s
+	iters: 29000, epoch: 5 | loss: 0.1285066
+	speed: 0.0877s/iter; left time: 579.8223s
+	iters: 29100, epoch: 5 | loss: 0.1102922
+	speed: 0.0878s/iter; left time: 571.5825s
+	iters: 29200, epoch: 5 | loss: 0.1229270
+	speed: 0.0879s/iter; left time: 563.2175s
+	iters: 29300, epoch: 5 | loss: 0.1399531
+	speed: 0.0879s/iter; left time: 554.4174s
+	iters: 29400, epoch: 5 | loss: 0.1406736
+	speed: 0.0878s/iter; left time: 545.3697s
+	iters: 29500, epoch: 5 | loss: 0.1621211
+	speed: 0.0879s/iter; left time: 536.7633s
+	iters: 29600, epoch: 5 | loss: 0.3009564
+	speed: 0.0879s/iter; left time: 528.1472s
+	iters: 29700, epoch: 5 | loss: 0.1237420
+	speed: 0.0879s/iter; left time: 519.0529s
+	iters: 29800, epoch: 5 | loss: 0.1038719
+	speed: 0.0878s/iter; left time: 510.1336s
+	iters: 29900, epoch: 5 | loss: 0.1255571
+	speed: 0.0878s/iter; left time: 501.2339s
+	iters: 30000, epoch: 5 | loss: 0.0829131
+	speed: 0.0878s/iter; left time: 492.2754s
+	iters: 30100, epoch: 5 | loss: 0.0833389
+	speed: 0.0878s/iter; left time: 483.5174s
+	iters: 30200, epoch: 5 | loss: 0.1341902
+	speed: 0.0878s/iter; left time: 474.8360s
+	iters: 30300, epoch: 5 | loss: 0.1565618
+	speed: 0.0878s/iter; left time: 465.8729s
+	iters: 30400, epoch: 5 | loss: 0.1220140
+	speed: 0.0879s/iter; left time: 457.7348s
+	iters: 30500, epoch: 5 | loss: 0.0939824
+	speed: 0.0878s/iter; left time: 448.3459s
+	iters: 30600, epoch: 5 | loss: 0.0999803
+	speed: 0.0878s/iter; left time: 439.9368s
+	iters: 30700, epoch: 5 | loss: 0.1004942
+	speed: 0.0878s/iter; left time: 431.0455s
+	iters: 30800, epoch: 5 | loss: 0.1556712
+	speed: 0.0877s/iter; left time: 421.8544s
+	iters: 30900, epoch: 5 | loss: 0.1276150
+	speed: 0.0879s/iter; left time: 413.6136s
+	iters: 31000, epoch: 5 | loss: 0.1165470
+	speed: 0.0878s/iter; left time: 404.7353s
+	iters: 31100, epoch: 5 | loss: 0.2244752
+	speed: 0.0878s/iter; left time: 395.7608s
+	iters: 31200, epoch: 5 | loss: 0.1469425
+	speed: 0.0878s/iter; left time: 386.8406s
+	iters: 31300, epoch: 5 | loss: 0.1083580
+	speed: 0.0878s/iter; left time: 378.2031s
+	iters: 31400, epoch: 5 | loss: 0.0884707
+	speed: 0.0878s/iter; left time: 369.5429s
+	iters: 31500, epoch: 5 | loss: 0.1893829
+	speed: 0.0878s/iter; left time: 360.6730s
+	iters: 31600, epoch: 5 | loss: 0.1036331
+	speed: 0.0878s/iter; left time: 351.8264s
+	iters: 31700, epoch: 5 | loss: 0.1305810
+	speed: 0.0878s/iter; left time: 343.1207s
+	iters: 31800, epoch: 5 | loss: 0.1496509
+	speed: 0.0879s/iter; left time: 334.5594s
+	iters: 31900, epoch: 5 | loss: 0.1153535
+	speed: 0.0879s/iter; left time: 325.9706s
+	iters: 32000, epoch: 5 | loss: 0.1063540
+	speed: 0.0879s/iter; left time: 317.1194s
+	iters: 32100, epoch: 5 | loss: 0.1307478
+	speed: 0.0879s/iter; left time: 308.2022s
+	iters: 32200, epoch: 5 | loss: 0.1394406
+	speed: 0.0877s/iter; left time: 298.8872s
+	iters: 32300, epoch: 5 | loss: 0.0898811
+	speed: 0.0877s/iter; left time: 290.2398s
+	iters: 32400, epoch: 5 | loss: 0.1054875
+	speed: 0.0877s/iter; left time: 281.3291s
+	iters: 32500, epoch: 5 | loss: 0.0712521
+	speed: 0.0877s/iter; left time: 272.6138s
+	iters: 32600, epoch: 5 | loss: 2.9312549
+	speed: 0.0877s/iter; left time: 263.9265s
+	iters: 32700, epoch: 5 | loss: 0.8500422
+	speed: 0.0877s/iter; left time: 255.0091s
+	iters: 32800, epoch: 5 | loss: 0.1210242
+	speed: 0.0877s/iter; left time: 246.2724s
+	iters: 32900, epoch: 5 | loss: 0.1000406
+	speed: 0.0877s/iter; left time: 237.3890s
+	iters: 33000, epoch: 5 | loss: 0.3268981
+	speed: 0.0877s/iter; left time: 228.7038s
+	iters: 33100, epoch: 5 | loss: 0.1667641
+	speed: 0.0877s/iter; left time: 219.9547s
+	iters: 33200, epoch: 5 | loss: 0.1017664
+	speed: 0.0878s/iter; left time: 211.3186s
+	iters: 33300, epoch: 5 | loss: 0.1433879
+	speed: 0.0877s/iter; left time: 202.3173s
+	iters: 33400, epoch: 5 | loss: 0.1289761
+	speed: 0.0876s/iter; left time: 193.5191s
+	iters: 33500, epoch: 5 | loss: 0.4932116
+	speed: 0.0876s/iter; left time: 184.6332s
+	iters: 33600, epoch: 5 | loss: 0.0951284
+	speed: 0.0876s/iter; left time: 175.9270s
+	iters: 33700, epoch: 5 | loss: 0.1097170
+	speed: 0.0877s/iter; left time: 167.2623s
+	iters: 33800, epoch: 5 | loss: 0.1954617
+	speed: 0.0877s/iter; left time: 158.4825s
+	iters: 33900, epoch: 5 | loss: 0.1164984
+	speed: 0.0876s/iter; left time: 149.7011s
+	iters: 34000, epoch: 5 | loss: 0.1020580
+	speed: 0.0876s/iter; left time: 140.9196s
+	iters: 34100, epoch: 5 | loss: 0.0996801
+	speed: 0.0877s/iter; left time: 132.2404s
+	iters: 34200, epoch: 5 | loss: 4.4284549
+	speed: 0.0876s/iter; left time: 123.3915s
+	iters: 34300, epoch: 5 | loss: 0.0933088
+	speed: 0.0876s/iter; left time: 114.5451s
+	iters: 34400, epoch: 5 | loss: 0.4285769
+	speed: 0.0876s/iter; left time: 105.7959s
+	iters: 34500, epoch: 5 | loss: 1.1374111
+	speed: 0.0876s/iter; left time: 97.0884s
+	iters: 34600, epoch: 5 | loss: 0.1276647
+	speed: 0.0876s/iter; left time: 88.3508s
+	iters: 34700, epoch: 5 | loss: 0.2158541
+	speed: 0.0878s/iter; left time: 79.6799s
+	iters: 34800, epoch: 5 | loss: 0.1079267
+	speed: 0.0878s/iter; left time: 70.9422s
+	iters: 34900, epoch: 5 | loss: 0.1111635
+	speed: 0.0879s/iter; left time: 62.2201s
+	iters: 35000, epoch: 5 | loss: 0.1119196
+	speed: 0.0879s/iter; left time: 53.4245s
+	iters: 35100, epoch: 5 | loss: 0.2893036
+	speed: 0.0879s/iter; left time: 44.6336s
+	iters: 35200, epoch: 5 | loss: 0.1150986
+	speed: 0.0879s/iter; left time: 35.8590s
+	iters: 35300, epoch: 5 | loss: 0.1170722
+	speed: 0.0878s/iter; left time: 27.0562s
+	iters: 35400, epoch: 5 | loss: 0.1067956
+	speed: 0.0878s/iter; left time: 18.2652s
+	iters: 35500, epoch: 5 | loss: 0.1046615
+	speed: 0.0879s/iter; left time: 9.4879s
+	iters: 35600, epoch: 5 | loss: 0.1357038
+	speed: 0.0922s/iter; left time: 0.7374s
+Epoch: 5 cost time: 3123.401477575302
+Epoch: 5, Steps: 35607 | Train Loss: 0.1910009 Vali Loss: 0.1454465 Test Loss: 0.1581621
+Validation loss decreased (0.145605 --> 0.145446).  Saving model ...
+Updating learning rate to 8.1e-05
+>>>>>>>testing : 336_48_PatchTST_NLR_ftM_sl336_ll48_pl48_dm16_nh2_el2_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Added 3 new tokens
+Added 63 new tokens
+test 1302266
