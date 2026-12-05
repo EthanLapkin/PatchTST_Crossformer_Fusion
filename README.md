@@ -24,12 +24,28 @@ Additionally, to run the training without any modification, you would need to do
 9. Click save, and wait for the runtime to connect, this can take a while, especially if the requested GPU is unavailable
 10. If it takes more than 5 minutes to connect, refresh the page and try again or open in another browser, I have also seen online that some adblockers can cause issues
 11. Once you are finally connected, run the code tabs starting from the top. You will need to enable permissions to Google Drive when you click the first tab and again every time you open a new session which is a bit annoying
-12. You will then have to wait a significant amount of time...you can see the progress live however by downloading the log file
+12. You will then have to wait a significant amount of time for the training to complete, it took 15 hours total for me, you can see the progress live however by downloading the log file from Colab during the process
 13. The log file is found in the files section on the left, with a folder symbol: Go to PatchTST_Crossformer_Fusion/logs/LongForecasting and look for the one with the name matching your current configurations, it should also have the same name as the files in the final results folder
+14. Once training with a variant of the prediction length is done, the log file will be uploaded to your Google Drive in a folder named logs
 
 ### Original Model
 
+These steps are very similar to the other set but have a couple of name changes
 
+1. Open Google Colab and press the Upload notebook button near the top
+2. Press the GitHub category on the window that opens up
+3. In the text field that is presented, paste https://github.com/EthanLapkin/PatchTST_supervised and click on the run2.ipynb text in the middle of the window when it appears
+4. This will open up the notebook in the window, start by going over to the word Connect in the top right and click on the down arrow next to the word, not the word itself
+5. This will open up a menu, from which you should click change runtime type, opening a window over the tab
+6. Ensure that the runtime type field in this window is python 3, and then below that see the various compute units you can select
+7. Select either L4 or T4 GPU, you can try to select A100 but from my experience there is basically zero chance of you accessing those without the $130 package, you may not even get the L4 if you're unlucky
+8. Before clicking save, ensure you enable the High RAM option, this is essential, if you do not do this you must change the options again
+9. Click save, and wait for the runtime to connect, this can take a while, especially if the requested GPU is unavailable
+10. If it takes more than 5 minutes to connect, refresh the page and try again or open in another browser, I have also seen online that some adblockers can cause issues
+11. Once you are finally connected, run the code tabs starting from the top. You will need to enable permissions to Google Drive when you click the first tab and again every time you open a new session which is a bit annoying
+12. You will then have to wait a significant (but lesser) amount of time for the training to complete, it took 6.5 hours total for me, you can see the progress live however by downloading the log file from Colab during the process
+13. The log file is found in the files section on the left, with a folder symbol: Go to PatchTST_supervised/logs/LongForecasting and look for the one with the name matching your current configurations, it should also have the same name as the files in the final results folder
+14. Once training with a variant of the prediction length is done, the log file will be uploaded to your Google Drive in a folder named logs
 
 ## Acknowledgement
 
