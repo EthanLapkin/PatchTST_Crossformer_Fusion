@@ -2,7 +2,11 @@
 
 ### This is an unofficial, modified implementation of PatchTST: [A Time Series is Worth 64 Words: Long-term Forecasting with Transformers](https://arxiv.org/abs/2211.14730). 
 
+### Any file with the text "THIS FILE WAS ALTERED" has been altered in some way, any without it have not been
 
+The files that have been altered: data_loader.py, exp_main.py, PatchTST_backbone.py, tools.py
+New files: run.ipynb, test.py, data_trimmer.py, CustomTokenizer.py, nlr.sh
+New folders with data: audit, final results
 
 
 ## Getting Started
