@@ -91,7 +91,6 @@ class CustomTokenizer:
                 new_tokens += [self.split]
 
         new_tokens = [token for token in new_tokens if token != '']
-        #if(len(new_tokens) > 1): print(new_tokens) this didnt work...
         return new_tokens
 
     def fit_on_texts(self, lines: typing.List[str]):
@@ -174,7 +173,7 @@ class CustomTokenizer:
             if include_start_end:
                 sequence = [self.word_index[self.start_token]] + sequence + [self.word_index[self.end_token]]
             else:
-                sequence = sequence[0]#hacky solution to it giving me lists instead of numbers
+                sequence = sequence[0]#bit of a hacky solution to it giving me lists with a single number instead of the numbers themselves
 
             sequences.append(sequence)
 
