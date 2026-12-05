@@ -287,8 +287,8 @@ class TwoStageAttentionLayer(nn.Module):
         #changed to account for possibility of residuals
         if self.res_attention:
             dim_send = rearrange(dim_in, '(b ts_d) seg_num d_model -> (b seg_num) ts_d d_model', b = batch)
-            batch_router = repeat(self.router, 'seg_num factor d_model -> (repeat seg_num) factor d_model', repeat = batch)
-            scores_rearranged = rearrange(scores, '(b ts_d) n_heads seg_num d_model -> (b seg_num) n_heads ts_d d_model', b = batch)
+            batch_router = repeat(self.router, 'seg_num factor d_model -> (repeat seg_num) factor d_model', repeat = batch)#generate a differently shaped layer of data for dimension sender
+            scores_rearranged = rearrange(scores, '(b ts_d) n_heads seg_num d_model -> (b seg_num) n_heads ts_d d_model', b = batch)#reshape scores to match data shape
             dim_buffer, attn2, scores = self.dim_sender(batch_router, dim_send, dim_send, prev=None, key_padding_mask=key_padding_mask, attn_mask=attn_mask)#had to remove residual here due to shape change
             dim_receive, attn3, scores = self.dim_receiver(dim_send, dim_buffer, dim_buffer, prev=scores_rearranged, key_padding_mask=key_padding_mask, attn_mask=attn_mask)
             dim_enc = dim_send + self.dropout(dim_receive)
